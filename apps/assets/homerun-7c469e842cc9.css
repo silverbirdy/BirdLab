@@ -1,0 +1,157 @@
+.homerun-campaign {
+  --stadium:#112637;
+  --scoreboard:#091c2b;
+  --line:#42647b;
+  --gold:#ffd47b;
+  --white:#f7f5e8;
+  --muted:#bbd0dc;
+  width:min(100%,75rem);
+  margin:.5rem auto 2rem;
+  color:var(--white);
+  background:var(--stadium);
+}
+.homerun-header,
+.homerun-practice-header,
+.homerun-handoff { display:flex; justify-content:space-between; align-items:center; gap:.7rem; }
+.homerun-header {
+  padding:.5rem clamp(1rem,4vw,3.1rem);
+  background:var(--scoreboard);
+  border-bottom:2px solid var(--gold);
+}
+.homerun-header div { display:flex; align-items:center; gap:.55rem; min-width:0; }
+.homerun-header img { border-radius:.25rem; width:2rem; height:2rem; }
+.homerun-header a { display:grid; align-items:center; min-height:44px; color:inherit; white-space:nowrap; }
+.homerun-hero,
+.homerun-proof { padding:clamp(1rem,3.8vw,3.3rem); }
+.homerun-hero {
+  display:grid;
+  grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);
+  align-items:start;
+  gap:clamp(1rem,4vw,3.4rem);
+}
+.homerun-intro h1 {
+  max-width:13ch;
+  margin:0;
+  color:var(--gold);
+  font-size:clamp(2.05rem,4.7vw,4.3rem);
+  font-weight:900;
+  letter-spacing:-.06em;
+  line-height:1.02;
+  word-break:keep-all;
+  text-wrap:balance;
+}
+.homerun-intro p,
+.homerun-proof header p {
+  max-width:46ch;
+  margin:.65rem 0 .75rem;
+  font-size:.98rem;
+  line-height:1.5;
+}
+.homerun-campaign .homerun-language {
+  margin:.4rem 0 .3rem;
+  color:var(--muted);
+  font-size:.8rem;
+  line-height:1.4;
+}
+.homerun-install,
+.homerun-swing {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:.35rem 1rem;
+  border:1px solid currentColor;
+  border-radius:.3rem;
+  font:inherit;
+  font-weight:750;
+  line-height:1.25;
+}
+.homerun-install { color:var(--white); text-decoration:none; }
+.homerun-install:hover { text-decoration:underline; }
+.homerun-practice {
+  min-width:0;
+  padding:.75rem;
+  border:1px solid var(--line);
+  border-radius:.65rem;
+  background:var(--scoreboard);
+}
+.homerun-practice-header { margin-bottom:.5rem; }
+.homerun-practice-header h2 { margin:0; font-size:clamp(.94rem,2vw,1.2rem); }
+.homerun-practice-header > span {
+  color:var(--muted);
+  font-size:.8rem;
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.homerun-field {
+  position:relative;
+  overflow:hidden;
+  aspect-ratio:540 / 222;
+  border:1px solid var(--line);
+  border-radius:.36rem;
+  background:#264e48;
+}
+.homerun-field img { position:absolute; top:-13%; width:100%; height:auto; }
+.homerun-ball {
+  position:absolute;
+  top:calc(49% + 36% * var(--flight,0));
+  left:50%;
+  width:calc(.25rem + .5rem * var(--flight,0));
+  aspect-ratio:1;
+  border:1px solid #996c65;
+  border-radius:50%;
+  background:white;
+  box-shadow:0 0 .6rem #fff8;
+  transform:translate(-50%,-50%);
+}
+.homerun-meter {
+  position:relative;
+  height:.88rem;
+  margin:.6rem 0 .35rem;
+  border:1px solid var(--line);
+  border-radius:.15rem;
+  background:#153448;
+}
+.homerun-window,
+.homerun-needle { position:absolute; inset-block:0; }
+.homerun-window { inset-inline-start:var(--window-start,71%); width:var(--window-width,10%); background:var(--gold); }
+.homerun-needle {
+  inset-inline-start:var(--meter,0%);
+  width:.18rem;
+  background:#fff;
+  box-shadow:0 0 0 1px #17384c;
+  transform:translateX(-50%);
+}
+.homerun-instruction { margin:.35rem 0 .5rem; color:var(--muted); font-size:.87rem; line-height:1.4; }
+.homerun-swing { color:#281b09; background:var(--gold); border-color:transparent; cursor:pointer; min-width:10rem; }
+.homerun-swing:is(:disabled,[aria-disabled="true"]) { opacity:.65; cursor:default; }
+.homerun-feedback:not(:empty) { display:flex; flex-wrap:wrap; gap:.2rem .65rem; align-items:baseline; }
+.homerun-feedback:has([data-homerun-outcome]:not(:empty)) { margin-top:.65rem; }
+.homerun-feedback strong { color:var(--gold); }
+.homerun-feedback span { color:var(--muted); font-variant-numeric:tabular-nums; }
+.homerun-result:not([hidden]) { margin-top:.55rem; }
+.homerun-result .homerun-install { border-color:var(--line); }
+.homerun-proof {
+  border-block-start:1px solid var(--line);
+  background:#0c2131;
+}
+.homerun-proof h2 { margin:0; color:var(--gold); font-size:clamp(1.45rem,3vw,2.35rem); font-weight:850; }
+.homerun-captures { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; }
+.homerun-capture { min-width:0; color:var(--white); text-underline-offset:.18em; }
+.homerun-capture img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:.3rem; }
+.homerun-capture > span { display:inline-flex; align-items:center; gap:.25rem; min-height:44px; font-size:.85rem; }
+.homerun-handoff { justify-content:flex-start; align-items:end; margin-top:.75rem; }
+.homerun-qr { display:flex; align-items:center; gap:.4rem; margin:0; font-size:.77rem; }
+.homerun-qr img { width:6rem; height:6rem; }
+.homerun-campaign :focus-visible { outline:3px solid #8bd7ff; outline-offset:3px; }
+.homerun-campaign [hidden] { display:none; }
+@media(max-width:700px) {
+  .homerun-hero { grid-template-columns:1fr; }
+  .homerun-intro h1 { max-width:19ch; }
+  .homerun-practice { padding:.55rem; }
+  .homerun-captures { grid-template-columns:1fr; }
+  .homerun-qr { display:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .homerun-ball { visibility:hidden; }
+}
