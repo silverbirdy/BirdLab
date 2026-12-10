@@ -1,82 +1,166 @@
-/* Point Farm uses the mini app's own garden art and a separate campaign layout. */
-.farm-page { --farm-text: #f7f2db; --farm-accent: #ecdf78; }
-.farm-hero {
-  background: #242c23;
-  color: var(--farm-text);
+.garden-campaign {
+  --garden-ink: #172820;
+  --garden-muted: #43594b;
+  --garden-blue: #0860dc;
+  color: var(--garden-ink);
+  max-width: 76rem;
+  margin: auto;
+}
+.garden-campaign :is(p, h1, h2, h3) { word-break: keep-all; }
+.garden-mast, .garden-name { display: flex; align-items: center; }
+.garden-mast { justify-content: space-between; min-height: 4rem; }
+.garden-name { gap: .45rem; color: inherit; font-weight: 850; text-decoration: none; }
+.garden-name img { height: 28px; object-fit: contain; }
+.garden-locale { display: inline-flex; min-height: 44px; align-items: center; font-size: .9rem; }
+.garden-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
   align-items: center;
-  gap: clamp(1rem, 3vw, 3rem);
-  margin-top: 1.2rem;
-  padding: clamp(1.65rem, 5vw, 4.8rem);
+  gap: clamp(1.5rem, 4vw, 4.5rem);
+  padding: clamp(1rem, 3vw, 2.5rem) 0 clamp(1rem, 2vw, 2rem);
 }
-.farm-hero .eyebrow { color: var(--farm-accent); margin-bottom: 1.15rem; }
-.farm-hero h1 { color: inherit; font-size: clamp(2.5rem, 4.7vw, 4.55rem); text-wrap: initial; }
-.farm-hero .lead { color: #e2dfd2; font-size: 1.08rem; max-width: 33ch; }
-.farm-hero .primary { background: var(--farm-accent); color: #252916; border-radius: 0; padding-inline: 1.35rem; }
-.farm-hero .primary:hover { background: #f8efaa; }
-.farm-hero .secondary { color: var(--farm-text); }
-.farm-art { width: 100%; height: auto; }
-.farm-steps {
-  display: grid;
-  grid-template-columns: minmax(11rem, .8fr) minmax(0, 1.2fr);
-  align-items: start;
-  gap: clamp(1.5rem, 5vw, 5rem);
-  margin-top: 3.5rem;
-  padding-block: 2.1rem 3rem;
-  border-top: 2px solid #242c23;
+.garden-intro { align-self: center; }
+.garden-platform { color: #1b63ab; font-size: .92rem; font-weight: 750; margin-bottom: .75rem; }
+.garden-hero h1 { font-size: clamp(2.5rem, 5vw, 4.75rem); letter-spacing: -.07em; line-height: 1.06; text-wrap: balance; }
+.garden-lead { margin: .95rem 0 1.35rem; max-width: 33ch; color: var(--garden-muted); font-size: clamp(1rem, 1.45vw, 1.22rem); text-wrap: pretty; }
+.garden-open { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .5rem 1.55rem; border-radius: 1rem; background: var(--garden-blue); color: white; font-weight: 800; text-decoration: none; }
+.garden-open:hover { background: #034dae; }
+.garden-handoff { display: flex; gap: .75rem; align-items: center; }
+.garden-access { padding:0 0 .85rem; }
+.garden-handoff p, .garden-proof { color: var(--garden-muted); font-size: .88rem; }
+.garden-qr { width: 64px; height: 64px; }
+.garden-help-mobile { display:none; }
+.garden-recover a { display:inline-flex; align-items:center; min-height:44px; }
+.garden-actual { min-width:0; margin:0; padding:0; border:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.45rem; }
+.garden-try { min-width:0; width:100%; }
+.garden-stage {
+  --garden-stage-surface: #214337;
+  display:grid;
+  gap:clamp(.5rem,1vw,.85rem);
+  padding:clamp(.65rem,1.4vw,1.05rem);
+  color:#fff9e9;
+  background:var(--garden-stage-surface);
+  border:1px solid #193c30;
+  border-radius:clamp(1.1rem,2vw,1.65rem);
+  box-shadow:0 15px 40px -25px #18392b9c;
 }
-.farm-screen { margin: 0; width: min(100%, 19rem); }
-.farm-screen img { width: 100%; border: 1px solid #cfdad1; }
-.farm-screen figcaption { font-size: .875rem; color: var(--muted); margin-top: .55rem; }
-.farm-steps h2 { font-size: clamp(1.85rem, 3vw, 2.75rem); letter-spacing: -.045em; }
-.farm-steps .steps { margin-top: 1rem; }
-.farm-steps .steps section + section { padding-top: 1.05rem; border-top: 1px solid var(--line); }
-.farm-policy { color: var(--muted); }
+.garden-stage-header { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; column-gap:1rem; padding-inline:.25rem; }
+.garden-stage-header h2 { margin:0; color:inherit; font-size:clamp(1rem,1.55vw,1.3rem); }
+.garden-stage-header p { margin:0; color:#dcebcb; font-size:.86rem; font-weight:700; }
+.garden-try-scene, .garden-market, .garden-receipt { position:relative; margin:0; aspect-ratio:1.65; overflow:hidden; border-radius:clamp(.65rem,1.25vw,1rem); }
+.garden-try-scene { isolation:isolate; background:radial-gradient(ellipse at 65% 18%,#fff7d2 0%,#eeecc9 58%,#dce6bb 100%); }
+.garden-try-field { display:block; width:100%; height:100%; object-fit:contain; object-view-box:inset(11.5% 0 14.5%); mix-blend-mode:multiply; }
+.garden-try-carrot { position:absolute; width:21%; height:auto; left:40%; top:44%; }
+.garden-try-carrot:not([hidden]) { animation:garden-carrot-rise 280ms cubic-bezier(.25,.75,.3,1) both; }
+@keyframes garden-carrot-rise {
+  from { transform:translateY(18%) scale(.86); opacity:0; }
+}
+.garden-market:not([hidden]), .garden-receipt:not([hidden]) {
+  display:grid;
+  grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);
+  align-items:center;
+  gap:clamp(.45rem,2vw,1.4rem);
+  padding:clamp(.5rem,2.3vw,1.55rem);
+  background:radial-gradient(ellipse at 20% 5%, #fff6d7, #f1e5bc);
+  color:#2c3f2f;
+  animation:garden-market-reveal 240ms ease-out both;
+}
+@keyframes garden-market-reveal {
+  from { opacity:0; }
+}
+.garden-market-copy > img { width:clamp(2.75rem,8.2vw,6.7rem); display:block; margin-inline-start:-.35rem; }
+.garden-market-copy h3 { margin:0; font-size:clamp(1rem,2.4vw,2rem); letter-spacing:-.035em; line-height:1.15; }
+.garden-market-copy p { margin:.35rem 0 0; font-size:clamp(.78rem,1.4vw,1rem); }
+.garden-receipt:not([hidden]) {
+  grid-template-columns:minmax(0,1fr) minmax(0,.72fr);
+  padding:clamp(.8rem,4vw,3.5rem);
+  background:radial-gradient(ellipse at 68% 52%, #fff4c6, #eee1b5);
+}
+.garden-receipt h3 { margin:0 0 .65rem; font-size:clamp(1.1rem,2.6vw,2.1rem); letter-spacing:-.035em; line-height:1.15; }
+.garden-receipt p { margin:0; color:#584623; font-size:clamp(.78rem,1.3vw,1rem); font-weight:700; }
+.garden-receipt strong { display:block; color:#2f3c22; font-size:clamp(1.9rem,5vw,4rem); font-variant-numeric:tabular-nums; line-height:1.12; white-space:nowrap; }
+.garden-receipt img { display:block; width:min(100%,14rem); height:auto; justify-self:center; filter:drop-shadow(0 12px 8px #69450b45); }
+.garden-market-image { min-width:0; display:block; overflow:hidden; border:1px solid #c8c9ac; border-radius:.65rem; background:white; color:#274331; text-decoration:none; }
+.garden-market-image img { display:block; width:100%; height:auto; aspect-ratio:1.64; object-fit:cover; object-view-box:inset(39% 4% 34%); }
+.garden-market-image span { display:flex; align-items:center; min-height:2rem; padding:.3rem .55rem; font-size:clamp(.68rem,1.1vw,.8rem); text-decoration:underline; text-underline-offset:.13em; }
+.garden-try-controls { display:flex; flex-wrap:wrap; min-height:44px; align-items:center; justify-content:flex-end; gap:.35rem .8rem; }
+.garden-try-controls button { min-height:44px; padding:.45rem 1.2rem; background:#ffe4a3; color:#3a2b12; border:0; border-radius:.65rem; font:inherit; font-size:.94rem; font-weight:800; cursor:pointer; }
+.garden-try-controls button:hover { background:#fff0cb; }
+.garden-try-controls button:disabled { opacity:.6; cursor:default; }
+.garden-try-next .garden-open { min-height:44px; padding:.45rem 1rem; border-radius:.65rem; font-size:.94rem; }
+[data-garden-phase="sold"] [data-garden-step] { color:#fff9e9; background:transparent; text-decoration:underline; text-underline-offset:.15em; }
+[data-garden-phase="sold"] [data-garden-step]:hover { background:#2e5445; }
+.garden-hero:has([data-garden-phase="sold"]) .garden-intro .garden-open { color:#264b3c; background:transparent; text-decoration:underline; text-underline-offset:.16em; }
+.garden-stage :focus-visible { outline:2px solid #ffedbb; outline-offset:3px; }
+.garden-market-image:focus-visible { outline-color:#2c4b37; }
+.garden-try-note { margin:.65rem .15rem 0; color:var(--garden-muted); font-size:.8rem; }
+.garden-screenshot-tour { min-width:0; border-top:1px solid #c2c5a2; }
+.garden-screenshot-tour summary { min-height:44px; padding:.55rem 0; color:#274331; font-weight:750; cursor:pointer; }
+.garden-screenshot-tour[open] { padding-bottom:1.1rem; }
+.garden-screenshot-tour .garden-actual { max-width:44rem; }
+@media (prefers-reduced-motion: reduce) {
+  .garden-try-carrot:not([hidden]), .garden-market:not([hidden]), .garden-receipt:not([hidden]) { animation:none; }
+}
+.garden-actual legend { margin:0 0 .35rem; padding:0; color:var(--garden-muted); font-size:.83rem; font-weight:750; }
+.garden-actual input { position:absolute; opacity:0; width:1px; height:1px; }
+.garden-actual label { display:grid; place-items:center; min-height:44px; padding:.25rem; color:#274331; background:#f5eddb; border:1px solid #b6ba9c; border-radius:.5rem; font-size:.88rem; font-weight:750; cursor:pointer; }
+.garden-actual input:checked + label { color:#fff; background:#315742; border-color:#315742; }
+.garden-actual input:focus-visible + label { outline:3px solid #165fba; outline-offset:2px; }
+.garden-preview-frames,.garden-actual p { grid-column:1/-1; }
+.garden-preview-frames figure { display:none; }
+#garden-preview-plant:checked ~ .garden-preview-frames .garden-preview-plant,
+#garden-preview-harvest:checked ~ .garden-preview-frames .garden-preview-harvest,
+#garden-preview-exchange:checked ~ .garden-preview-frames .garden-preview-exchange { display:block; }
+.garden-actual figure { margin:0; }
+.garden-screenshot { display:block; border:1px solid #a8b79e; border-radius:.55rem; overflow:hidden; color:#274331; text-decoration:none; }
+.garden-screenshot > span { display:flex; justify-content:space-between; gap:.5rem; padding:.35rem .55rem; background:#f8f9f1; font-size:.8rem; }
+.garden-screenshot strong { text-decoration:underline; text-underline-offset:.17em; }
+.garden-actual img { display:block; width:100%; height:auto; aspect-ratio:420 / 420; object-fit:contain; object-position:center; border:1px solid #a8b79e; border-radius:.55rem; background:#f1f2f3; }
+.garden-screenshot img { border:0; border-radius:0; }
+.garden-actual .garden-preview-plant img { object-view-box:inset(10% 1% 44%); }
+.garden-actual .garden-preview-harvest img { object-view-box:inset(16% 0 38%); }
+.garden-actual .garden-preview-exchange img { aspect-ratio:420 / 370; object-view-box:inset(48.7% 0 10.4%); background:#fff; }
+.garden-actual figcaption { margin-top:.3rem; font-size:.86rem; font-weight:750; }
+.garden-actual p { font-size:.8rem; color:var(--garden-muted); }
+.garden-actual .garden-exchange-example { margin:0 0 .4rem; padding:.45rem .55rem; background:#f5eddb; border-inline-start:3px solid #315742; color:#263d30; }
+.garden-art { width: 100%; height: auto; mix-blend-mode: multiply; }
+.garden-play { padding-block: clamp(1.7rem, 4vw, 3rem); }
+.garden-play h2, .garden-exchange h2 { font-size: clamp(1.55rem, 3.2vw, 2.35rem); letter-spacing: -.045em; }
+.garden-play h2 { text-align: center; }
+.garden-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; padding: 0; margin: 1.1rem 0 .65rem; }
+.garden-steps h3 { margin: .65rem 0 .25rem; font-size: 1.06rem; }
+.garden-steps p { color: var(--garden-muted); }
+.garden-exchange { display:grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); align-items:center; gap:.75rem; background: #ecf4dc; padding: clamp(1rem, 4vw, 2.15rem); border-radius: 1rem; }
+.garden-exchange p { margin: .7rem 0 1rem; max-width: 68ch; }
+.garden-flow { grid-column:1/-1; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.65rem; }
+.garden-flow figure { margin:0; }
+.garden-flow img { display:block; width:100%; height:auto; aspect-ratio:9 / 7; object-fit:contain; object-view-box:inset(40% 0 29%); background:white; border:1px solid #a8b79e; border-radius:.5rem; }
+.garden-flow .garden-flow-before-sale img { object-view-box:inset(26% 0 42%); }
+.garden-flow .garden-flow-eligible img { object-view-box:inset(49% 0 16%); }
+.garden-flow figcaption { margin-top:.4rem; font-weight:750; font-size:.9rem; }
+.garden-flow-note { grid-column:1/-1; }
+.garden-footer { padding-block: 1rem; font-size: .9rem; }
 @media (max-width: 680px) {
-  .farm-hero, .farm-steps { grid-template-columns: 1fr; }
-  .farm-hero { padding-block: 1.75rem 1.15rem; gap: .75rem; }
-  .farm-hero .eyebrow { margin-bottom: .75rem; }
-  .farm-hero .actions { gap: .45rem .9rem; margin-top: 1rem; }
-  .farm-art { width: min(100%, 15rem); margin-inline: auto; }
-  .farm-steps { margin-top: 2.25rem; }
-  .farm-screen { order: 1; }
-}
-
-body:has(.farm-page) .site-header .bar { min-height: 3.45rem; }
-body:has(.farm-page) .site-header nav a:not([hreflang]) { display: none; }
-.crumbs:has(+ .farm-page) { margin-top: .65rem; }
-.farm-hero { margin-top: .65rem; padding: clamp(1.35rem, 4.2vw, 3.8rem); }
-.farm-hero h1 { font-size: clamp(3.25rem, 7vw, 6.25rem); line-height: .98; }
-.farm-hero .eyebrow { margin-bottom: .8rem; }
-.farm-hero .lead { margin-top: .75rem; }
-.farm-subtitle { font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 750; margin-top: .8rem; }
-.farm-field { margin: 0; }
-.farm-field figcaption { font-size: .875rem; margin-top: .5rem; color: #e2dfd2; }
-.farm-launch { display: flex; align-items: end; gap: .9rem 1rem; }
-.farm-fallback { margin-top: .55rem; font-size: .875rem; color: #e2dfd2; }
-.farm-qr { flex: 0 0 6rem; margin: 0; text-align: center; font-size: .72rem; }
-.farm-qr img { width: 5rem; margin-inline: auto; }
-.farm-steps { grid-template-columns: minmax(10rem, 17rem) minmax(0, 39rem); }
-@media (max-width: 800px) {
-  .farm-qr { display: none; }
-}
-@media (max-width: 680px) {
-  .farm-hero { padding: 1.3rem; gap: 1.1rem; }
-  .farm-hero h1 { font-size: clamp(2.8rem, 10vw, 3.6rem); }
-  .farm-field .farm-art { width: 100%; }
-  .farm-field figcaption { margin-top: .3rem; }
-  .farm-steps { grid-template-columns: 1fr; }
-}
-
-.farm-fallback, .farm-hero .lead { text-wrap: pretty; }
-.farm-qr figcaption { white-space: nowrap; }
-.farm-screen { grid-column: 1; grid-row: 1 / span 2; }
-.farm-guide, .farm-finish { grid-column: 2; }
-.farm-finish { margin-top: -1rem; }
-.farm-finish p { color: var(--muted); font-size: .875rem; }
-@media (max-width: 680px) {
-  .farm-screen, .farm-guide, .farm-finish { grid-column: 1; grid-row: auto; }
-  .farm-screen { justify-self: center; }
-  .farm-finish { order: 2; margin-top: 0; }
+  .garden-hero { grid-template-columns:minmax(0,1fr); gap:1.15rem; padding-top:.65rem; }
+  .garden-hero h1 { font-size: clamp(2.2rem, 10vw, 3.2rem); }
+  .garden-lead { margin:.65rem 0 .9rem; }
+  .garden-hero .garden-intro .garden-open { min-height:44px; padding:.4rem 1rem; border-radius:.7rem; }
+  .garden-try-controls button { padding-inline:.75rem; }
+  .garden-market { min-height:10.75rem; }
+  .garden-market-image img { aspect-ratio:1.4; }
+  .garden-market-image span { line-height:1.2; }
+  .garden-handoff p { font-size: .81rem; }
+  .garden-qr { display: none; }
+  .garden-help-desktop { display:none; }
+  .garden-help-mobile { display:block; }
+  .garden-actual { margin-top:.65rem; }
+  .garden-exchange { grid-template-columns:1fr; }
+  .garden-art { margin-top: .35rem; }
+  .garden-play h2 { text-align: left; }
+  .garden-steps { display: block; }
+  .garden-steps li { padding: .7rem 0; border-bottom: 1px solid #dce2d6; }
+  .garden-steps h3 { margin-top: 0; }
+  .garden-steps p { font-size: .94rem; }
+  .garden-flow { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .garden-flow .garden-flow-eligible { grid-column:1/-1; width:min(100%,18rem); }
 }
