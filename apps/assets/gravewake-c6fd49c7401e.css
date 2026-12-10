@@ -1,0 +1,319 @@
+body:has(.gravewake) { background:#120f18; color:#f8ead7; }
+.gravewake {
+  --bone:#f8ead7;
+  --ember:#ffbf78;
+  --muted:#d2c1ba;
+  --hairline:#65515b;
+  --edge:clamp(1rem,4.2vw,4rem);
+  color:var(--bone);
+  max-width:96rem;
+  margin-inline:auto;
+  background:#17131d;
+}
+.gravewake [hidden] { display:none !important; }
+.gravewake p,.gravewake h1,.gravewake h2,.gravewake h3,.gravewake figure { margin:0; }
+.gravewake a:focus-visible,.gravewake button:focus-visible,.gravewake canvas:focus-visible {
+  outline:3px solid var(--ember);
+  outline-offset:3px;
+}
+.gravewake h1,.gravewake h2,.gravewake h3,.grave-proof-number strong {
+  font-family:Georgia,"Noto Serif KR","AppleMyungjo","Batang",serif;
+  font-weight:600;
+}
+.grave-nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  min-height:55px;
+  padding:.3rem var(--edge);
+  background:#130f17;
+  border-bottom:1px solid #443540;
+}
+.grave-nav div { display:flex; align-items:center; gap:.65rem; }
+.grave-nav img { border-radius:.25rem; }
+.grave-nav strong { font:700 1.1rem Georgia,"Noto Serif KR",serif; letter-spacing:.02em; }
+.grave-nav a,.grave-proof-jump,.grave-completion a:not(.grave-install) {
+  color:var(--bone);
+  display:inline-grid;
+  align-items:center;
+  min-height:44px;
+  text-decoration-color:#b49080;
+  text-underline-offset:.26em;
+}
+.grave-hero {
+  display:grid;
+  grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(1rem,4.2vw,4rem);
+  padding-inline-end:var(--edge);
+  border-bottom:1px solid var(--hairline);
+  background:#17131d;
+}
+.grave-invitation {
+  position:relative;
+  isolation:isolate;
+  align-self:stretch;
+  display:flex;
+  align-items:flex-end;
+  min-height:38rem;
+}
+.grave-art,.grave-invitation::after { position:absolute; inset:0; width:100%; height:100%; }
+.grave-art { object-fit:cover; object-position:58% 32%; filter:brightness(1.15); z-index:-2; }
+.grave-invitation::after {
+  content:"";
+  z-index:-1;
+  background:linear-gradient(0deg,#140f19 1%,#140f19f0 16%,#140f19de 35%,#140f1920 69%),
+    linear-gradient(90deg,#160e1b72,transparent 70%),linear-gradient(270deg,#17131d,transparent 24%);
+}
+.grave-pitch {
+  padding:1.5rem .8rem 2.75rem var(--edge);
+  width:min(100%,39rem);
+}
+.grave-pitch .grave-genre {
+  color:var(--ember);
+  font-size:.8rem;
+  margin-bottom:.72rem;
+  font-weight:700;
+  letter-spacing:.06em;
+}
+.grave-pitch h1 {
+  font-size:clamp(2.6rem,5.2vw,5.65rem);
+  line-height:.99;
+  text-wrap:balance;
+  word-break:keep-all;
+}
+.grave-pitch h1+p,.grave-proof-head p,.grave-platform p {
+  color:var(--muted);
+  line-height:1.6;
+  font-size:clamp(.98rem,1.45vw,1.1rem);
+  margin:.85rem 0 1rem;
+  max-width:39ch;
+}
+.grave-install {
+  min-height:48px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:.66rem 1rem;
+  margin-inline-end:.8rem;
+  border:1px solid #ffc797;
+  border-radius:.25rem;
+  background:var(--ember);
+  color:#23161e;
+  font-weight:750;
+  font-size:.92rem;
+  line-height:1.4;
+  text-decoration:none;
+}
+.grave-install:hover { background:#ffcf99; }
+.grave-proof-jump { font-size:.87rem; }
+.grave-practice {
+  margin-block:1.75rem;
+  align-self:center;
+  min-width:0;
+  border:1px solid #6d525d;
+  border-radius:.38rem;
+  background:#201924;
+  box-shadow:0 12px 45px #100d1580;
+}
+.grave-console-top,.grave-controls { padding:.8rem clamp(.75rem,2vw,1.15rem); }
+.grave-console-top {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:.5rem;
+}
+.grave-console-top h2 { font-size:clamp(1.23rem,2.2vw,1.7rem); line-height:1.18; }
+.grave-console-top span { color:var(--muted); font-size:.76rem; text-align:right; flex-shrink:0; }
+.grave-board { position:relative; background:#221c28; overflow:hidden; }
+.grave-board canvas,.grave-board img { display:block; width:100%; height:auto; aspect-ratio:14/9; }
+.grave-board canvas { touch-action:none; image-rendering:pixelated; max-width:none; }
+.grave-board img { object-fit:cover; object-position:50% 35%; }
+.grave-hud {
+  pointer-events:none;
+  position:absolute;
+  inset:.45rem .55rem auto;
+  display:flex;
+  justify-content:space-between;
+  gap:.6rem;
+  padding:.33rem .6rem;
+  border-bottom:1px solid #af8b78;
+  border-radius:.2rem;
+  background:#1a141de8;
+}
+.grave-hud span { display:flex; align-items:baseline; gap:.35rem; }
+.grave-hud small { color:#f0c9ad; font-size:.63rem; }
+.grave-hud b { font:700 .9rem/1.2 ui-monospace,monospace; }
+.grave-controls {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  column-gap:.45rem;
+  row-gap:.35rem;
+  align-items:start;
+  background:#201924;
+}
+.grave-game-actions,.grave-directions { display:flex; flex-wrap:wrap; gap:.25rem; }
+.grave-controls button {
+  min-height:44px;
+  min-width:44px;
+  border:1px solid #896768;
+  border-radius:.2rem;
+  color:var(--bone);
+  font:700 .87rem/1.25 system-ui,sans-serif;
+  cursor:pointer;
+  background:#332531;
+  padding:.3rem .55rem;
+  touch-action:none;
+}
+.grave-controls button:hover,.grave-controls button:active { background:#513442; }
+.grave-controls [data-grave-toggle] { background:#eab079; color:#291b27; border-color:#ffca9f; }
+.grave-controls [data-grave-toggle]:hover { background:#ffd2a8; }
+.grave-controls button:disabled { cursor:default; color:#cab7c1; background:#2a222c; }
+.grave-controls .grave-game-actions [data-grave-toggle]:disabled { color:#cab7c1; background:#2a222c; border-color:#896768; }
+.grave-directions { justify-content:flex-end; }
+.grave-directions button { padding:.15rem; font-size:1.08rem; }
+.grave-controls p { grid-column:1/-1; color:var(--muted); font-size:.83rem; line-height:1.5; }
+.grave-controls .grave-status { color:var(--bone); min-height:2.49rem; }
+.grave-completion {
+  grid-column:1/-1;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  padding-block:.25rem;
+  gap:.2rem;
+}
+.grave-checkpoint {
+  padding:clamp(1.8rem,5.5vw,5rem) var(--edge) 2.2rem;
+  background:#19141e;
+}
+.grave-proof-head {
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:1rem;
+  border-bottom:1px solid var(--hairline);
+  padding-bottom:.9rem;
+}
+.grave-proof-head h2 {
+  font-size:clamp(2rem,4.1vw,4.3rem);
+  line-height:1.08;
+  word-break:keep-all;
+}
+.grave-proof-head p { margin-bottom:0; max-width:47ch; }
+.grave-proof-number { text-align:right; flex-shrink:0; }
+.grave-proof-number strong {
+  display:block;
+  color:var(--ember);
+  font-size:clamp(2rem,5.65vw,6rem);
+  letter-spacing:-.04em;
+  font-variant-numeric:tabular-nums;
+  line-height:1;
+}
+.grave-proof-number span { color:var(--muted); font-size:.84rem; display:block; margin-top:.32rem; }
+.grave-frames {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(.5rem,2vw,2.1rem);
+  margin:1.2rem 0;
+}
+.grave-record-controls { display:none; }
+.grave-record-controls button {
+  min-height:44px;
+  padding:.35rem .55rem;
+  border:1px solid #8b6875;
+  border-radius:.2rem;
+  color:var(--bone);
+  background:#2a202c;
+  font:650 .85rem/1.25 system-ui,sans-serif;
+  cursor:pointer;
+}
+.grave-record-controls button[aria-pressed="true"] { border-color:var(--ember); color:var(--ember); background:#3a262d; }
+.grave-frames figure {
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  border-bottom:1px solid var(--hairline);
+}
+.grave-frames img { display:block; width:100%; height:auto; }
+.grave-frames a {
+  display:block;
+  background:#211d26;
+  border:1px solid #5a4751;
+  width:min(100%,17rem);
+  margin-inline:auto;
+}
+.grave-frames figcaption { padding:.65rem 0 .85rem; min-height:4.5rem; }
+.grave-frames figcaption strong { display:block; margin-bottom:.25rem; line-height:1.22; }
+.grave-frames figcaption p,.grave-source { font-size:.86rem; color:var(--muted); line-height:1.52; }
+.grave-platform {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:.65rem;
+  margin-top:1.45rem;
+  padding:clamp(.8rem,2.7vw,1.8rem);
+  background:#261d2a;
+  border-block:1px solid #58454f;
+}
+.grave-platform h3 { font-size:clamp(1.28rem,2.6vw,2rem); line-height:1.15; }
+.grave-platform figure { flex-shrink:0; text-align:center; font-size:.75rem; color:var(--muted); }
+.grave-platform figure img { display:block; width:6.5rem; height:auto; margin:0 auto .3rem; }
+.gravewake .grave-source { margin-top:.92rem; }
+
+@media(max-width:960px) {
+  .grave-controls { grid-template-columns:minmax(0,1fr); }
+  .grave-directions { justify-content:flex-start; }
+}
+@media(max-width:650px) {
+  .grave-hero { display:block; padding-inline-end:0; }
+  .grave-invitation { min-height:20rem; }
+  .grave-pitch { padding:1.1rem var(--edge) .65rem; width:min(100%,35rem); }
+  .grave-pitch h1 { max-width:14ch; font-size:clamp(2.65rem,8.5vw,4rem); }
+  .grave-pitch .grave-genre { margin-bottom:.49rem; }
+  .grave-art { object-position:67% 27%; }
+  .grave-invitation::after {
+    background:linear-gradient(0deg,#17131d 0%,#17131df5 26%,#17131dba 52%,#17131d23 100%),
+      linear-gradient(90deg,#140f197a,transparent 85%);
+  }
+  .grave-practice { margin:.35rem var(--edge) 1.6rem; }
+  .grave-controls { grid-template-columns:minmax(0,1fr) auto; }
+  .grave-directions { justify-content:flex-end; }
+  .grave-record-controls {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:.35rem;
+    margin-top:1rem;
+  }
+  .grave-frames-switchable {
+    display:block;
+    margin-top:.7rem;
+  }
+  .grave-frames-switchable figure[data-grave-current="false"] { display:none; }
+  .grave-frames-switchable figure {
+    display:grid;
+    grid-template-columns:minmax(0,.7fr) minmax(0,1fr);
+    gap:.8rem;
+    align-items:center;
+    padding-bottom:.65rem;
+  }
+}
+@media(max-width:499px) {
+  .grave-frames { grid-template-columns:minmax(0,1fr); gap:1rem; }
+  .grave-frames figure {
+    display:grid;
+    grid-template-columns:minmax(0,.7fr) minmax(0,1fr);
+    gap:.8rem;
+    align-items:center;
+    padding-bottom:.65rem;
+  }
+  .grave-frames figcaption { padding:.25rem 0; }
+  .grave-proof-head { display:block; }
+  .grave-proof-number { text-align:left; margin-top:1rem; }
+  .grave-proof-number strong { font-size:3rem; }
+  .grave-platform figure img { width:5.7rem; }
+}
+@media(max-width:427px) {
+  .grave-controls { grid-template-columns:minmax(0,1fr); }
+  .grave-directions { justify-content:flex-start; }
+}

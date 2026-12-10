@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gravewake | Offline voxel survival roguelite</title>
+<meta name="description" content="Dodge skeletons in a voxel graveyard, fight with automatic attacks and ember upgrades, and continue a saved wave in this offline Android survival roguelite.">
+<link rel="canonical" href="https://birdlab.net/apps/en/myoya/">
+<link rel="alternate" hreflang="ko" href="https://birdlab.net/apps/myoya/">
+<link rel="alternate" hreflang="en" href="https://birdlab.net/apps/en/myoya/">
+<link rel="alternate" hreflang="x-default" href="https://birdlab.net/apps/myoya/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravewake">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Gravewake | Offline voxel survival roguelite">
+<meta property="og:description" content="Dodge skeletons in a voxel graveyard, fight with automatic attacks and ember upgrades, and continue a saved wave in this offline Android survival roguelite.">
+<meta property="og:url" content="https://birdlab.net/apps/en/myoya/">
+<meta property="og:image" content="https://birdlab.net/apps/assets/android/myoya-campaign-share-en.jpg"><meta property="og:image:alt" content="Gravewake’s voxel lantern keeper and skeletons in the dark."><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/apps/assets/site.css?v=dfc9fe965f38">
+<link rel="stylesheet" href="/apps/assets/gravewake-c6fd49c7401e.css"><script defer src="/apps/assets/gravewake-demo-4fd88fb86ef1.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "Gravewake", "url": "https://birdlab.net/apps/en/myoya/", "description": "Dodge skeletons in a voxel graveyard, fight with automatic attacks and ember upgrades, and continue a saved wave in this offline Android survival roguelite.", "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=net.birdlab.myoya&hl=en&gl=US", "screenshot": ["https://birdlab.net/apps/assets/android/myoya-en-2.webp", "https://birdlab.net/apps/assets/android/myoya-en-3.webp"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main" class="shell" tabindex="-1">
+<article class="gravewake">
+  <header class="grave-nav">
+    <div><img src="/apps/assets/android/myoya-en-icon.webp" width="32" height="32" alt=""><strong>Gravewake</strong></div>
+    <a href="/apps/myoya/" lang="ko">한국어</a>
+  </header>
+  <section class="grave-hero">
+    <div class="grave-invitation">
+      <img class="grave-art" src="/apps/assets/android/myoya-campaign-keyart.webp" alt="" fetchpriority="high">
+      <div class="grave-pitch">
+        <p class="grave-genre">Offline survival roguelite for Android</p>
+        <h1>Keep the lantern lit.</h1>
+        <p>Dodge skeletons in a voxel graveyard. Your lantern fires automatically. Collect embers to upgrade your gear.</p>
+        <a class="grave-install" href="https://play.google.com/store/apps/details?id=net.birdlab.myoya&amp;hl=en&amp;gl=US&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dmyoya">Get it on Google Play</a>
+        <a class="grave-proof-jump" href="#grave-checkpoint">See the 00:32 checkpoint ↓</a>
+      </div>
+    </div>
+    <section class="grave-practice" aria-labelledby="grave-practice-title" data-grave-practice
+      data-start="Start practice"
+      data-pause="Pause"
+      data-continue="Continue"
+      data-ready="Move with one hand and let your lantern fire."
+      data-active="Keep away from skeletons. Your lantern targets the nearest one."
+      data-paused="Continue picks up in the same spot."
+      data-done="Practice complete. Open Gravewake on Android to upgrade weapons and survive longer."
+      data-lost="The skeletons caught you. Try another run."
+      data-health="HP"
+      data-kills="Defeated"
+      data-time="Elapsed time">
+      <div class="grave-console-top">
+        <h2 id="grave-practice-title">Survive 12 seconds</h2>
+        <span>Web practice</span>
+      </div>
+      <div class="grave-board">
+        <img src="/apps/assets/android/myoya-native-movement.webp" data-grave-fallback width="600" height="1333"
+          alt="The lantern keeper moving through wave two in the Android game">
+        <canvas data-grave-canvas hidden width="560" height="360" tabindex="0"
+          aria-label="Graveyard practice" aria-describedby="grave-controls"></canvas>
+        <div class="grave-hud" data-grave-hud hidden>
+          <span><small>Time</small><b data-grave-time>00:00</b></span>
+          <span><small>HP</small><b data-grave-health>100</b></span>
+          <span><small>Defeated</small><b data-grave-kills>0</b></span>
+        </div>
+      </div>
+      <div class="grave-controls" data-grave-controls hidden>
+        <div class="grave-game-actions">
+          <button type="button" data-grave-toggle>Start practice</button>
+          <button type="button" data-grave-reset hidden>Restart</button>
+        </div>
+        <div class="grave-directions" aria-label="Movement directions"><button type="button" data-grave-move="left" aria-label="Move left">←</button><button type="button" data-grave-move="up" aria-label="Move up">↑</button><button type="button" data-grave-move="down" aria-label="Move down">↓</button><button type="button" data-grave-move="right" aria-label="Move right">→</button></div>
+        <p id="grave-controls">Drag on the graveyard or use the arrow keys.</p>
+        <p class="grave-status" role="status" data-grave-status></p>
+        <div class="grave-completion" data-grave-completion hidden><a class="grave-install" href="https://play.google.com/store/apps/details?id=net.birdlab.myoya&amp;hl=en&amp;gl=US&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dmyoya">Get it on Google Play</a><a href="#grave-checkpoint">See how the app resumes ↓</a></div>
+      </div>
+    </section>
+  </section>
+  <section class="grave-checkpoint" id="grave-checkpoint" aria-labelledby="grave-checkpoint-title">
+    <div class="grave-proof-head">
+      <div>
+        <h2 id="grave-checkpoint-title">Back to the same second.</h2>
+        <p>This is one Android run. The game restores the saved run even after the app is closed and reopened.</p>
+      </div>
+      <div class="grave-proof-number"><strong>00:32</strong><span>Wave 2 · 22 defeated</span></div>
+    </div>
+    <div class="grave-record-controls" data-grave-record-controls hidden
+      role="group" aria-label="Android run steps"><button type="button" data-grave-record="movement" aria-controls="grave-record-movement" aria-pressed="false">Reach wave 2</button><button type="button" data-grave-record="pause" aria-controls="grave-record-pause" aria-pressed="true">Pause at 00:32</button><button type="button" data-grave-record="resumed" aria-controls="grave-record-resumed" aria-pressed="false">Continue the same run</button></div>
+    <div class="grave-frames"><figure id="grave-record-movement" data-grave-figure="movement" data-grave-current="false"><a href="/apps/assets/android/myoya-native-movement.webp"><img src="/apps/assets/android/myoya-native-movement.webp" width="600" height="1333" alt="Reach wave 2" loading="lazy"></a><figcaption><strong>Reach wave 2</strong><p>The lantern keeper reaches the second wave.</p></figcaption></figure><figure id="grave-record-pause" data-grave-figure="pause" data-grave-current="true"><a href="/apps/assets/android/myoya-native-pause.webp"><img src="/apps/assets/android/myoya-native-pause.webp" width="600" height="1333" alt="Pause at 00:32" loading="lazy"></a><figcaption><strong>Pause at 00:32</strong><p>The pause screen records wave 2, 32 seconds and 22 kills.</p></figcaption></figure><figure id="grave-record-resumed" data-grave-figure="resumed" data-grave-current="false"><a href="/apps/assets/android/myoya-native-resumed.webp"><img src="/apps/assets/android/myoya-native-resumed.webp" width="600" height="1333" alt="Continue the same run" loading="lazy"></a><figcaption><strong>Continue the same run</strong><p>After reopening the app, Continue restores the run at wave 2, 00:32.</p></figcaption></figure></div>
+    <div class="grave-platform">
+      <div><h3>Survive the night on Android</h3>
+        <p>Move, collect embers and upgrade your gear. Play offline.</p><a class="grave-install" href="https://play.google.com/store/apps/details?id=net.birdlab.myoya&amp;hl=en&amp;gl=US&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dmyoya">Get it on Google Play</a></div>
+      <figure><img src="/apps/assets/android/myoya-play-en.png" width="360" height="360" alt="" loading="lazy">
+        <figcaption>Scan on your phone</figcaption></figure>
+    </div>
+    <p class="grave-source">English screenshots from Android test build 1.0.0</p>
+  </section>
+</article>
+</main>
+
+</body>
+</html>
