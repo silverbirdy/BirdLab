@@ -1,0 +1,89 @@
+body.sipotter {
+  margin: 0;
+  background: #f4faf7;
+  color: #173838;
+}
+.sipotter-campaign {
+  --sipotter-ink: #173838;
+  --sipotter-brand: #15595d;
+  --sipotter-rule: #c7ddd4;
+  --sipotter-sand: #fbf4e4;
+  color: var(--sipotter-ink);
+  background: #f4faf7;
+  min-height: 100vh;
+  font-family: "Pretendard", "Apple SD Gothic Neo", system-ui, sans-serif;
+  font-size: 1rem;
+}
+.sipotter-campaign *, .sipotter-campaign ::before, .sipotter-campaign ::after { box-sizing: border-box; }
+.sipotter-campaign :is(h1, h2, p, figure) { margin: 0; }
+.sipotter-campaign img { display: block; }
+.sipotter-campaign button { font: inherit; }
+.sipotter-campaign a { color: inherit; }
+.sipotter-campaign :focus-visible { outline: 3px solid #15646c; outline-offset: 4px; }
+.sipotter-width { width: min(1160px, calc(100% - 64px)); margin-inline: auto; }
+.sipotter-header { display: flex; align-items: center; justify-content: space-between; gap: .8rem; min-height: 72px; border-bottom: 1px solid var(--sipotter-rule); }
+.sipotter-header div { display: flex; align-items: center; gap: 10px; font-size: 1.03rem; }
+.sipotter-header img { border-radius: 10px; }
+.sipotter-header a { display: grid; min-height: 44px; place-items: center; text-underline-offset: 4px; font-size: .86rem; }
+.sipotter-hero { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.27fr); gap: clamp(35px, 6vw, 100px); align-items: center; padding-block: 56px 70px; }
+.sipotter-intro h1 { color: var(--sipotter-ink); font-size: clamp(2.65rem, 4.6vw, 4.55rem); line-height: 1.05; font-weight: 780; letter-spacing: -.068em; text-wrap: balance; }
+:lang(ko) .sipotter-intro h1 { letter-spacing: -.084em; }
+.sipotter-intro p, .sipotter-native-copy > p { margin-block: 21px 23px; max-width: 31rem; color: #2a5652; line-height: 1.57; font-size: clamp(1rem, 1.4vw, 1.17rem); word-break: keep-all; }
+.sipotter-campaign .sipotter-install { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 8px 17px; background: var(--sipotter-brand); border-radius: 8px; color: #fff; text-decoration: none; font-weight: 720; line-height: 1.25; }
+.sipotter-install:hover { background: #10474c; }
+.sipotter-demo { --sipotter-rise: 0; min-width: 0; border: 1px solid var(--sipotter-rule); border-radius: 22px; background: #fcfffc; box-shadow: 0 12px 32px #225e5710; }
+.sipotter-scene { --bed: 14%; --travel: 47%; --surface: calc(var(--bed) + var(--sipotter-travel, 0) * var(--travel)); min-height: clamp(250px, 31vw, 380px); position: relative; isolation: isolate; overflow: hidden; border-radius: 21px 21px 0 0; background: #beeef6 url('/apps/assets/android/sipotter-campaign-river.webp') center / 100% 100% no-repeat; }
+.sipotter-demo[data-pose] .sipotter-scene { --sipotter-travel: var(--sipotter-rise); }
+.sipotter-scene-header { display: flex; position: relative; z-index: 3; justify-content: space-between; align-items: flex-start; padding: 19px 22px; gap: 10px; }
+.sipotter-scene-header h2 { color: #154449; font-size: clamp(1.03rem, 2vw, 1.55rem); letter-spacing: -.04em; line-height: 1.18; }
+.sipotter-scene-header p { margin-top: 5px; color: #225154; font-size: .84rem; line-height: 1.3; word-break: keep-all; max-width: 15rem; }
+.sipotter-meter { color: #154449; text-align: right; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+.sipotter-meter > span { display: block; font-size: .77rem; line-height: 1.2; }
+.sipotter-meter strong { display: block; font-size: clamp(1.2rem, 3.5vw, 2.4rem); line-height: 1.25; letter-spacing: -.04em; }
+.sipotter-meter small { font-size: .56em; }
+.sipotter-water { position: absolute; z-index: 1; inset: auto 0 0; height: 0; background: repeating-linear-gradient(8deg, #a9edee61 0 1.7px, transparent 1.7px 28px), linear-gradient(#8fdee9d6, #52aebe9e); border-top: 2px solid #ebfcf6b3; border-top-left-radius: 48% 6px; border-top-right-radius: 51% 7px; opacity: 0; transition: height .45s ease, opacity .3s; }
+.sipotter-demo:is([data-pose="float"], [data-pose="happy"]) .sipotter-water { height: var(--surface); opacity: 1; }
+.sipotter-otter { position: absolute; z-index: 2; bottom: var(--bed); inset-inline-start: 50%; translate: -50%; width: clamp(90px, 22%, 144px); aspect-ratio: 350 / 331; background: center / contain no-repeat url('/apps/assets/android/sipotter-campaign-otter-dry.webp'); transition: bottom .45s ease; }
+.sipotter-demo:is([data-pose="float"], [data-pose="happy"]) .sipotter-otter { bottom: calc(var(--surface) - 31px); aspect-ratio: 350 / 347; background-image: url('/apps/assets/android/sipotter-campaign-otter-float.webp'); }
+.sipotter-demo[data-pose="happy"] .sipotter-otter { aspect-ratio: 350 / 330; background-image: url('/apps/assets/android/sipotter-campaign-otter-happy.webp'); }
+.sipotter-controls { padding: 14px 17px 15px; }
+.sipotter-controls[hidden] { display: none !important; }
+.sipotter-cups { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.sipotter-cups button { min-height: 62px; padding: 5px 0 7px; background: #e0f2ec; border: 1px solid #b8dcd3; border-radius: 9px; color: #183f40; line-height: 1.1; cursor: pointer; font-variant-numeric: tabular-nums; }
+.sipotter-cups img { width: 24px; height: 24px; object-fit: contain; margin: 0 auto 2px; }
+.sipotter-cups span { font-weight: 760; }
+.sipotter-cups small { margin-inline-start: 2px; font-size: .69em; }
+.sipotter-cups button:hover { background: #cce9e2; border-color: #74afa3; }
+.sipotter-cups button:active { background: #b6e2d9; }
+.sipotter-status { min-height: 2.5em; margin-top: 10px !important; font-size: .91rem; font-weight: 620; line-height: 1.28; }
+.sipotter-actions { display: flex; align-items: center; gap: 12px; }
+.sipotter-actions button { border: 0; padding: 0 6px; min-height: 44px; background: none; border-radius: 4px; color: #17575a; cursor: pointer; font-size: .83rem; font-weight: 720; text-decoration: underline; text-underline-offset: 3px; }
+.sipotter-actions button:first-child { margin-inline-start: -6px; }
+.sipotter-actions button:disabled { color: #57716b; text-decoration: none; cursor: default; }
+.sipotter-note { font-size: .78rem; color: #45645d; line-height: 1.35; }
+.sipotter-native { background: var(--sipotter-sand); border-top: 1px solid #e3d7bd; }
+.sipotter-native-inner { padding-block: 55px 65px; display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1fr); gap: clamp(20px, 7vw, 100px); align-items: center; }
+.sipotter-native h2 { line-height: 1.18; letter-spacing: -.06em; font-size: clamp(2rem, 3.6vw, 3.2rem); word-break: keep-all; }
+.sipotter-qr { display: flex; align-items: center; gap: 8px; font-size: .8rem; margin-top: 13px !important; }
+.sipotter-qr img { border-radius: 8px; }
+.sipotter-photos { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(10px, 3vw, 30px); text-align: center; }
+.sipotter-photos img { width: 100%; height: auto; border-radius: 12px; }
+.sipotter-photos figcaption { margin-top: 10px; font-weight: 650; font-size: .83rem; line-height: 1.35; }
+@media (max-width: 760px) {
+  .sipotter-width { width: calc(100% - 32px); }
+  .sipotter-header { min-height: 55px; }
+  .sipotter-header img { width: 30px; height: 30px; }
+  .sipotter-hero { grid-template-columns: 1fr; gap: 18px; padding-block: 21px 34px; }
+  .sipotter-intro h1 { font-size: clamp(2.12rem, 8vw, 3rem); max-width: 27rem; text-wrap: initial; }
+  .sipotter-intro p { margin-block: 10px 12px; font-size: .94rem; line-height: 1.42; }
+  .sipotter-scene { min-height: clamp(196px, 52vw, 285px); --bed: 12%; --travel: 39%; }
+  .sipotter-scene-header { padding: 11px 12px; }
+  .sipotter-scene-header p { font-size: .78rem; }
+  .sipotter-controls { padding: 9px 10px 12px; }
+  .sipotter-native-inner { grid-template-columns: 1fr; padding-block: 30px 39px; }
+  .sipotter-native-copy > p { margin-block: 12px 15px; }
+  .sipotter-qr { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sipotter-campaign * { transition: none !important; }
+}

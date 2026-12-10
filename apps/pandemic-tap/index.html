@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>팬데믹 탭 | 픽셀 클리커 게임·탭 콤보</title>
+<meta name="description" content="가상 픽셀 도시에서 다섯 번 탭하고 콤보 점수가 바뀌는 순간을 체험해 보세요. 팬데믹 탭 Android 앱에서 더 긴 콤보와 가상 도시 단계를 이어갈 수 있어요.">
+<link rel="canonical" href="https://birdlab.net/apps/pandemic-tap/">
+<link rel="alternate" hreflang="ko" href="https://birdlab.net/apps/pandemic-tap/">
+<link rel="alternate" hreflang="en" href="https://birdlab.net/apps/en/pandemic-tap/">
+<link rel="alternate" hreflang="x-default" href="https://birdlab.net/apps/pandemic-tap/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="팬데믹 탭">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="팬데믹 탭 | 픽셀 클리커 게임·탭 콤보">
+<meta property="og:description" content="가상 픽셀 도시에서 다섯 번 탭하고 콤보 점수가 바뀌는 순간을 체험해 보세요. 팬데믹 탭 Android 앱에서 더 긴 콤보와 가상 도시 단계를 이어갈 수 있어요.">
+<meta property="og:url" content="https://birdlab.net/apps/pandemic-tap/">
+<meta property="og:image" content="https://birdlab.net/apps/assets/android/pandemic-tap-campaign-share-ko.jpg"><meta property="og:image:alt" content="가상 픽셀 도시와 청록색 다이아몬드가 있는 팬데믹 탭 배너."><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/apps/assets/site.css?v=dfc9fe965f38">
+<link rel="stylesheet" href="/apps/assets/pandemic-tap-c469a0e9959d.css"><script defer src="/apps/assets/pandemic-tap-demo-ed82d85eb96d.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "팬데믹 탭", "url": "https://birdlab.net/apps/pandemic-tap/", "description": "가상 픽셀 도시에서 다섯 번 탭하고 콤보 점수가 바뀌는 순간을 체험해 보세요. 팬데믹 탭 Android 앱에서 더 긴 콤보와 가상 도시 단계를 이어갈 수 있어요.", "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=net.birdlab.pandemictap&hl=ko&gl=KR", "screenshot": ["https://birdlab.net/apps/assets/android/pandemic-tap-ko-1.webp", "https://birdlab.net/apps/assets/android/pandemic-tap-ko-2.webp"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<main id="main" class="shell" tabindex="-1">
+<article class="pandemic-tap">
+  <header class="pandemic-mast">
+    <div><img src="/apps/assets/android/pandemic-tap-ko-icon.webp" alt="" width="32" height="32"><strong>팬데믹 탭</strong></div>
+    <a class="pandemic-language" href="/apps/en/pandemic-tap/" lang="en">English</a>
+  </header>
+  <section class="pandemic-opening">
+    <div class="pandemic-hero">
+      <img src="/apps/assets/android/pandemic-tap-campaign-skyline.webp" width="1200" height="800" alt="" fetchpriority="high">
+      <div>
+        <h1>다섯 번 탭,<br>콤보 두 배</h1>
+        <p>가상의 도시를 무대로 한 픽셀 아케이드 게임. 다섯 번째 탭에서 콤보가 바뀌는 순간을 먼저 체험해 보세요.</p>
+        <a class="pandemic-install" href="https://play.google.com/store/apps/details?id=net.birdlab.pandemictap&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dpandemic-tap">Google Play에서 설치<span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <section class="pandemic-board" aria-labelledby="pandemic-drill-title" data-pandemic-demo
+      data-ready="시간 제한 없이 다섯 번 탭하세요."
+      data-progress="{taps}/5회 · {score}점"
+      data-complete-label="5연타 달성 · 6점"
+      data-completed-button="콤보 완료"
+      data-tap-button="탭하기"
+      data-bonus="다섯 번째 탭 +2점">
+      <header class="pandemic-board-head">
+        <h2 id="pandemic-drill-title">첫 콤보 연습</h2>
+        <span>웹 체험</span>
+      </header>
+      <dl class="pandemic-stats">
+        <div><dt>점수</dt><dd data-pandemic-score>00</dd></div>
+        <div><dt>콤보 배율</dt><dd data-pandemic-multiplier>×1</dd></div>
+      </dl>
+      <div class="pandemic-meter" aria-hidden="true" data-pandemic-meter><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="pandemic-action">
+        <button type="button" data-pandemic-tap disabled>
+          <span class="pandemic-token" aria-hidden="true"></span>
+          <span data-pandemic-tap-label>탭하기</span>
+        </button>
+        <button class="pandemic-reset" type="button" data-pandemic-reset disabled>다시 시작</button>
+      </div>
+      <p class="pandemic-status" data-pandemic-status role="status">시간 제한 없이 다섯 번 탭하세요.</p>
+      <div class="pandemic-result" data-pandemic-result hidden>
+        <p data-pandemic-bonus></p>
+        <a class="pandemic-install" href="https://play.google.com/store/apps/details?id=net.birdlab.pandemictap&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dpandemic-tap">Google Play에서 설치<span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="pandemic-explanation">집계는 이 웹 연습에서만 적용돼요. 키보드로 버튼에 이동한 뒤 스페이스바를 눌러도 돼요.</p>
+      <noscript><p>탭 연습을 열려면 자바스크립트가 필요해요.</p></noscript>
+    </section>
+  </section>
+  <section class="pandemic-android" aria-labelledby="pandemic-android-title">
+    <div class="pandemic-android-copy">
+      <h2 id="pandemic-android-title">다음 콤보는 Android에서</h2>
+      <p>앱에서는 빠르게 탭을 이어 가며 더 높은 콤보에 도전하고, 가상의 도시별 진행 상황을 확인할 수 있어요.</p>
+    </div>
+    <div class="pandemic-evidence">
+      <figure>
+        <a href="/apps/assets/android/pandemic-tap-ko-1.webp"><img src="/apps/assets/android/pandemic-tap-ko-1.webp" width="400" height="823" alt="Android 실제 게임 화면의 탭과 콤보 지표" loading="lazy"></a>
+        <figcaption>Android 게임 · 탭과 콤보</figcaption>
+      </figure>
+      <figure>
+        <a href="/apps/assets/android/pandemic-tap-ko-3.webp"><img src="/apps/assets/android/pandemic-tap-ko-3.webp" width="400" height="890" alt="가상 도시별 진행 화면" loading="lazy"></a>
+        <figcaption>가상 도시별 진행 화면</figcaption>
+      </figure>
+    </div>
+    <footer class="pandemic-footer">
+      <a class="pandemic-install" href="https://play.google.com/store/apps/details?id=net.birdlab.pandemictap&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dpandemic-tap">Google Play에서 설치<span aria-hidden="true">↗</span></a>
+      <figure><img src="/apps/assets/android/pandemic-tap-play-ko.png" alt="" width="144" height="144" loading="lazy">
+      <figcaption>휴대폰으로 스캔</figcaption></figure>
+    </footer>
+  </section>
+</article>
+</main>
+
+</body>
+</html>
