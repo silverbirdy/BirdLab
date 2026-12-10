@@ -1,0 +1,446 @@
+:root {
+  color-scheme: light;
+  background: #f5f3fb;
+}
+
+body {
+  background: #f5f3fb;
+}
+
+.shell:has(.dandi-campaign) {
+  width: auto;
+  max-width: none;
+  padding: 0;
+}
+
+.dandi-campaign {
+  --ink: #202342;
+  --slate: #505475;
+  --line: #d7d4eb;
+  --accent: #354893;
+  --accent-ink: #293a81;
+  --paper: #fff;
+  box-sizing: border-box;
+  width: min(1160px, calc(100% - 32px));
+  margin-inline: auto;
+  padding-bottom: 54px;
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+
+.dandi-campaign [hidden] {
+  display: none !important;
+}
+
+.dandi-campaign :where(button, a):focus-visible {
+  outline: 3px solid #bd4d3f;
+  outline-offset: 3px;
+}
+
+.dandi-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 65px;
+  border-bottom: 1px solid var(--line);
+}
+
+.dandi-mast div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.dandi-mast img {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+}
+
+.dandi-mast strong {
+  font-size: 1.09rem;
+  font-weight: 800;
+}
+
+.dandi-language {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent-ink);
+  font-size: .9rem;
+}
+
+.dandi-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(340px, 1fr);
+  gap: 16px;
+  margin: 16px 0 0;
+}
+
+.dandi-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  min-height: 425px;
+  overflow: hidden;
+  background: #eeebfa;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.dandi-hero img {
+  grid-area: 1 / 2;
+  align-self: stretch;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: 85% center;
+}
+
+.dandi-intro {
+  grid-area: 1 / 1;
+  min-width: 0;
+  padding: clamp(14px, 2.4vw, 34px);
+}
+
+.dandi-intro h1 {
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-size: clamp(1.85rem, 3.3vw, 3.25rem);
+  line-height: 1.02;
+  letter-spacing: -.07em;
+  font-weight: 790;
+}
+
+.dandi-intro p {
+  max-width: 28ch;
+  margin: 0 0 17px;
+  color: var(--ink);
+  font-size: clamp(.93rem, 1.8vw, 1.05rem);
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.dandi-install {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 7px 12px;
+  gap: 7px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--paper);
+  font-size: .91rem;
+  font-weight: 710;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.dandi-install:hover {
+  background: var(--accent-ink);
+}
+
+.dandi-clock {
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  padding: clamp(14px, 2.5vw, 30px);
+  min-width: 0;
+}
+
+.dandi-clock h2,
+.dandi-android h2 {
+  color: var(--ink);
+  margin: 0;
+  font-size: clamp(1.18rem, 3vw, 1.73rem);
+  letter-spacing: -.042em;
+  line-height: 1.18;
+}
+
+.dandi-clock-head p,
+.dandi-android header p {
+  color: var(--slate);
+  font-size: .91rem;
+  line-height: 1.45;
+  margin: 5px 0 11px;
+}
+
+.dandi-dial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.dandi-dial div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 8px 10px;
+  background: #f2effa;
+  border-radius: 6px;
+}
+
+.dandi-dial span,
+.dandi-clock-foot p {
+  color: var(--slate);
+  font-size: .8rem;
+  line-height: 1.25;
+}
+
+.dandi-dial strong {
+  color: var(--ink);
+  font-size: clamp(1.62rem, 4.2vw, 2.65rem);
+  line-height: 1.08;
+  font-weight: 770;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.06em;
+}
+
+.dandi-marks {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin: 0 0 11px;
+  padding: 0;
+  color: var(--slate);
+  font-size: .81rem;
+}
+
+.dandi-marks li {
+  position: relative;
+  flex: 1 0 0;
+  padding: 6px 2px 0;
+  text-align: center;
+  border-top: 2px solid #e3dff3;
+  font-variant-numeric: tabular-nums;
+}
+
+.dandi-marks li[aria-current="step"] {
+  border-color: #aa5048;
+  color: #853e36;
+  font-weight: 760;
+}
+
+.dandi-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.dandi-actions button,
+.dandi-clock-foot button {
+  min-height: 44px;
+  min-width: 44px;
+  border: 1px solid #c4bfda;
+  border-radius: 6px;
+  padding: 5px 4px;
+  background: #f3f0fa;
+  color: var(--accent-ink);
+  font: 710 .85rem/1.24 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.dandi-actions button:hover:not(:disabled),
+.dandi-clock-foot button:hover:not(:disabled) {
+  background: #e7e1f6;
+}
+
+.dandi-actions button {
+  min-height: 52px;
+}
+
+.dandi-actions button small {
+  display: block;
+  margin-top: 2px;
+  font-size: .75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.dandi-actions button:disabled,
+.dandi-clock-foot button:disabled {
+  color: #62627c;
+  background: #f6f4f8;
+  cursor: default;
+}
+
+.dandi-clock[data-phase="ready"] [data-dandi-start],
+.dandi-clock[data-phase="active"] [data-dandi-advance]:not(:disabled) {
+  color: var(--paper);
+  background: var(--accent);
+}
+
+.dandi-status {
+  min-height: 1.4rem;
+  margin: 8px 0 0;
+  color: var(--ink);
+  font-size: .87rem;
+  line-height: 1.43;
+}
+
+.dandi-clock-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 9px;
+  margin-top: 4px;
+}
+
+.dandi-clock-foot button {
+  flex: 0 0 auto;
+  padding-inline: 8px;
+}
+
+.dandi-record {
+  margin-top: 8px;
+  padding: 10px;
+  border-left: 3px solid #aa5048;
+  border-radius: 3px;
+  background: #f8f4f7;
+}
+
+.dandi-record h3 {
+  margin: 0;
+  font-size: .97rem;
+}
+
+.dandi-record p {
+  margin: 3px 0 9px;
+  font-variant-numeric: tabular-nums;
+  color: var(--slate);
+}
+
+.dandi-android {
+  display: grid;
+  grid-template-columns: minmax(0, 310px) minmax(0, 1fr);
+  gap: 19px 30px;
+  padding-top: 26px;
+  margin-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.dandi-android header p {
+  max-width: 36ch;
+  font-size: 1rem;
+}
+
+.dandi-native {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.dandi-native figure,
+.dandi-footer figure {
+  margin: 0;
+}
+
+.dandi-native a {
+  display: block;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #e9e5fa;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+
+.dandi-native img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dandi-native-history img {
+  transform: translateY(-23%);
+}
+
+.dandi-native figcaption,
+.dandi-footer figcaption {
+  color: var(--slate);
+  font-size: .86rem;
+  line-height: 1.35;
+  margin-top: 6px;
+}
+
+.dandi-footer {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.dandi-footer h2 {
+  margin-bottom: 9px;
+}
+
+.dandi-footer img {
+  width: 82px;
+  height: 82px;
+  image-rendering: pixelated;
+}
+
+@media (max-width: 850px) {
+  .dandi-mast {
+    min-height: 54px;
+  }
+
+  .dandi-opening,
+  .dandi-android {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dandi-opening {
+    margin-top: 10px;
+    gap: 9px;
+  }
+
+  .dandi-hero {
+    min-height: 185px;
+    grid-template-columns: minmax(0, 1.46fr) minmax(0, 1fr);
+  }
+
+  .dandi-intro {
+    padding: 13px 7px 13px 12px;
+  }
+
+  .dandi-intro h1 {
+    font-size: clamp(1.44rem, 5.5vw, 2.8rem);
+  }
+
+  .dandi-intro p {
+    margin-bottom: 9px;
+    font-size: .83rem;
+  }
+
+  .dandi-install {
+    min-height: 44px;
+    padding-inline: 7px;
+    gap: 4px;
+    font-size: .8rem;
+  }
+
+  .dandi-android {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 590px) {
+  .dandi-native {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dandi-native a {
+    aspect-ratio: 7 / 5;
+  }
+
+  .dandi-native-time img {
+    transform: translateY(-6%);
+  }
+}
