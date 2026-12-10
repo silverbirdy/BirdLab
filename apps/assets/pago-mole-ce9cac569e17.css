@@ -1,0 +1,283 @@
+body:has(.pago-mole) { background:#211913; color:#fff0d1; }
+.pago-mole {
+  --ink:#2b2119;
+  --paper:#f7e9cd;
+  --orange:#ffbb60;
+  --teal:#88cec1;
+  --edge:clamp(.77rem,4vw,3.8rem);
+  max-width:84rem;
+  margin-inline:auto;
+  color:var(--ink);
+  background:var(--paper);
+}
+.pago-mole [hidden] { display:none !important; }
+.pago-mole p,.pago-mole h1,.pago-mole h2,.pago-mole h3,.pago-mole figure,.pago-mole ul { margin:0; }
+.pago-mole a:focus-visible,.pago-mole button:focus-visible,.pago-board:focus-visible {
+  outline:3px solid #4e9b8a;
+  outline-offset:3px;
+}
+.pago-mast {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.6rem;
+  min-height:54px;
+  padding:.25rem var(--edge);
+  background:#faecd1;
+  border-bottom:1px solid #a3835e;
+}
+.pago-mast div { display:flex; align-items:center; gap:.55rem; }
+.pago-mast img { display:block; border-radius:.45rem; }
+.pago-mast strong { color:#473226; font:800 1.13rem/1.17 Georgia,"Apple SD Gothic Neo",serif; }
+.pago-mast a,.pago-result a:not(.pago-install) {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:#453124;
+  font-size:.88rem;
+  font-weight:650;
+  text-underline-offset:.23em;
+}
+.pago-opening {
+  display:grid;
+  grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+  align-items:stretch;
+  gap:clamp(.7rem,3vw,2.4rem);
+  padding:clamp(.66rem,3vw,2.5rem) var(--edge);
+  background:#ebd1a6;
+  border-bottom:1px solid #9d7955;
+}
+.pago-intro {
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  align-items:flex-end;
+  min-height:33rem;
+  color:#fff1d4;
+  background:#453125;
+}
+.pago-keyart,.pago-intro::after { position:absolute; width:100%; height:100%; inset:0; }
+.pago-keyart { object-fit:cover; object-position:55% 43%; z-index:-2; }
+.pago-intro::after {
+  content:"";
+  z-index:-1;
+  background:linear-gradient(0deg,#2d1d16 0%,#2d1d16e8 21%,#2d1d1655 57%,#2d1d1608 82%);
+}
+.pago-intro > div { padding:clamp(.8rem,2.6vw,1.8rem); }
+.pago-intro h1,.pago-practice h2,.pago-android h2,.pago-proof h3 {
+  font:740 clamp(2.7rem,6vw,5.8rem)/.98 Georgia,"Apple SD Gothic Neo","Malgun Gothic",serif;
+  text-wrap:balance;
+  letter-spacing:-.052em;
+  word-break:keep-all;
+}
+.pago-intro p,.pago-android header p {
+  font-size:clamp(.96rem,1.42vw,1.08rem);
+  line-height:1.52;
+  max-width:42ch;
+  margin:.67rem 0 .85rem;
+  word-break:keep-all;
+}
+.pago-install {
+  min-height:48px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:.55rem .82rem;
+  background:var(--orange);
+  border:1px solid #e1a041;
+  border-bottom:3px solid #92531f;
+  border-radius:.23rem;
+  color:#2e2017;
+  font-size:.91rem;
+  font-weight:770;
+  text-decoration:none;
+  line-height:1.21;
+}
+.pago-install:hover { background:#ffcd84; }
+.pago-practice {
+  min-width:0;
+  padding:clamp(.62rem,2.15vw,1.25rem);
+  border:1px solid #a4845a;
+  border-top:3px solid #77442a;
+  background:#fcf0d5;
+}
+.pago-practice-head {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:.32rem;
+  padding-bottom:.6rem;
+  border-bottom:1px solid #ac8c61;
+}
+.pago-practice h2 { font-size:clamp(1.47rem,3vw,2.45rem); line-height:1.1; letter-spacing:-.033em; }
+.pago-practice-head span { color:#684d37; font-size:.73rem; font-weight:670; flex:0 0 auto; }
+.pago-game {
+  display:grid;
+  grid-template-columns:minmax(0,15.1rem) minmax(0,1fr);
+  gap:clamp(.58rem,1.3vw,1rem);
+  margin-top:.62rem;
+}
+.pago-game-area { min-width:0; }
+.pago-meters {
+  min-height:40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:.22rem;
+  padding:.35rem .37rem;
+  color:#ffebc2;
+  background:#422e23;
+  font-size:.69rem;
+}
+.pago-meters b { font:700 .77rem/1.15 ui-monospace,monospace; color:#ffd995; white-space:nowrap; }
+.pago-board {
+  position:relative;
+  touch-action:none;
+  background:#392822;
+  overflow:hidden;
+  width:100%;
+  aspect-ratio:5/8;
+}
+.pago-fallback { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
+.pago-tiles { position:absolute; inset:0; display:grid; grid-template-columns:repeat(5,1fr); grid-template-rows:repeat(8,1fr); }
+.pago-tile { background:#483129; background-size:100% 100%; outline:1px solid #51362d35; }
+.pago-tile[data-type=wall] { background-image:url('/apps/assets/android/pago-mole-campaign-wall.webp'); }
+.pago-tile[data-type=soil] { background-image:url('/apps/assets/android/pago-mole-campaign-soil.webp'); }
+.pago-tile[data-type=rock] { background-image:url('/apps/assets/android/pago-mole-campaign-rock.webp'); }
+.pago-tile[data-type=potato] { background-image:url('/apps/assets/android/pago-mole-campaign-potato.webp'); background-size:77% auto; background-position:center; background-repeat:no-repeat; }
+.pago-tile[data-unstable] {
+  position:relative;
+  z-index:1;
+  outline:2px solid #ffba64;
+  outline-offset:-2px;
+  animation:pago-wobble .19s ease-out infinite alternate;
+}
+.pago-mole-piece,.pago-rock-piece {
+  position:absolute;
+  left:calc(20% * var(--pago-column));
+  top:calc(12.5% * var(--pago-row));
+  width:20%;
+  height:12.5%;
+  object-fit:contain;
+  pointer-events:none;
+}
+.pago-mole-piece {
+  z-index:2;
+  transition:top .19s ease-in,left .11s ease-out,transform .12s ease;
+  filter:drop-shadow(0 1px 2px #1b1713);
+}
+.pago-mole-piece[data-stance=down] { transform:rotate(8deg) scale(.93); }
+.pago-rock-piece { z-index:3; }
+@keyframes pago-wobble { from { transform:translateX(-2px); } to { transform:translateX(2px); } }
+.pago-controls { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.24rem; margin-top:.28rem; }
+.pago-controls button,.pago-guide button {
+  min-height:45px;
+  min-width:0;
+  color:#3c2b20;
+  background:#f6d49d;
+  border:1px solid #957044;
+  border-bottom:3px solid #82552e;
+  border-radius:.24rem;
+  padding:.17rem .23rem;
+  font-family:inherit;
+  cursor:pointer;
+}
+.pago-controls button {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:.19rem;
+  font-size:.71rem;
+  line-height:1.2;
+}
+.pago-controls button[data-pago-direction=down] { background:#f7a559; }
+.pago-controls button img { display:block; width:1.72rem; height:1.72rem; object-fit:contain; }
+.pago-controls button:disabled { opacity:.56; cursor:default; }
+.pago-controls button:hover:enabled,.pago-guide button:hover { background:#ffd08d; }
+.pago-guide { min-width:0; }
+#pago-direction-hint,.pago-guide li,.pago-status,.pago-proof p {
+  color:#513b2a;
+  font-size:.84rem;
+  line-height:1.47;
+  word-break:keep-all;
+}
+.pago-guide ul { padding:0; list-style:none; border-block:1px solid #c6a674; margin-top:.47rem; }
+.pago-guide li { display:flex; align-items:center; gap:.42rem; padding:.24rem 0; }
+.pago-guide li+li { border-top:1px solid #dcc398; }
+.pago-guide li img { width:1.63rem; height:1.63rem; object-fit:contain; flex:0 0 auto; }
+.pago-guide .pago-status { margin:.49rem 0 .38rem; min-height:2.36rem; font-weight:700; color:#473223; }
+.pago-guide button {
+  padding:.42rem .55rem;
+  background:#fbe6bf;
+  font-size:.82rem;
+  font-weight:740;
+}
+.pago-result { display:flex; flex-wrap:wrap; align-items:center; gap:.14rem .58rem; margin-top:.42rem; }
+.pago-android { padding:clamp(1.7rem,4.8vw,4.4rem) var(--edge) 2rem; }
+.pago-android h2 { font-size:clamp(1.77rem,4.35vw,3.65rem); }
+.pago-android header p { max-width:48ch; color:#503a29; }
+.pago-proof { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.85rem 1.1rem; padding:1rem 0; border-block:1px solid #a38460; }
+.pago-proof figure {
+  min-width:0;
+  display:grid;
+  grid-template-columns:minmax(0,.72fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(.58rem,1.5vw,1.25rem);
+}
+.pago-proof a,.pago-proof img { display:block; }
+.pago-proof img { width:100%; height:auto; border:1px solid #8a6245; }
+.pago-proof h3 { font-size:clamp(1.14rem,2.3vw,1.75rem); line-height:1.1; }
+.pago-proof p { margin-top:.45rem; }
+.pago-final {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:.55rem;
+  padding:clamp(.72rem,2.45vw,1.45rem);
+  margin-top:1.2rem;
+  border-top:1px solid #9c7450;
+  background:#edd7ae;
+}
+.pago-final h2 { font-size:clamp(1.35rem,2.9vw,2.35rem); margin-bottom:.62rem; }
+.pago-final figure { color:#533e2a; text-align:center; font-size:.72rem; }
+.pago-final img { display:block; width:5.8rem; height:auto; margin:0 auto .3rem; }
+
+@media(max-width:1040px) {
+  .pago-game { grid-template-columns:minmax(0,11.7rem) minmax(0,1fr); }
+}
+@media(max-width:750px) {
+  .pago-opening { display:block; }
+  .pago-intro { min-height:17rem; }
+  .pago-intro h1 { font-size:clamp(2.4rem,7.7vw,3.8rem); }
+  .pago-intro p { font-size:.93rem; }
+  .pago-keyart { object-position:54% 48%; }
+  .pago-practice { margin-top:.65rem; }
+  .pago-game { grid-template-columns:minmax(0,12rem) minmax(0,1fr); }
+  .pago-android { padding-block:1.6rem; }
+  .pago-proof { grid-template-columns:minmax(0,1fr); }
+  .pago-final img { width:4.6rem; }
+}
+@media(max-width:415px) {
+  .pago-game { grid-template-columns:minmax(0,10.8rem) minmax(0,1fr); gap:.54rem; }
+  .pago-guide li { gap:.27rem; }
+  .pago-guide li img { width:1.15rem; height:1.15rem; }
+  .pago-meters { display:grid; grid-template-columns:.8fr 1.2fr; }
+  .pago-meters span { display:grid; }
+  .pago-controls button { gap:.1rem; }
+  .pago-controls button img { width:1.2rem; height:1.2rem; }
+  #pago-direction-hint,.pago-guide li,.pago-status { font-size:.76rem; }
+  .pago-result .pago-install { font-size:.8rem; padding:.42rem .48rem; }
+}
+@media(max-width:355px) {
+  .pago-opening { padding-inline:.48rem; }
+  .pago-intro { min-height:14rem; }
+  .pago-game { grid-template-columns:minmax(0,9.7rem) minmax(0,1fr); gap:.4rem; }
+  .pago-controls button { gap:0; }
+  .pago-controls button img { width:1.7rem; height:1.7rem; }
+  .pago-controls button strong { display:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .pago-mole-piece { transition:none; }
+  .pago-tile[data-unstable] { animation:none; }
+}
