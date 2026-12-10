@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "spin",
+    "name": "Spin",
+    "domain": "spin.birdlab.net",
+    "ko": [
+      "랜덤 룰렛과 이름 뽑기",
+      "참가자 이름을 넣어 룰렛을 돌리고, 뽑힌 사람을 제외해 다음 차례를 정합니다."
+    ],
+    "en": [
+      "Random wheel and name picker",
+      "Draw a name from a list and remove the winner before the next round."
+    ],
+    "guide_url": {
+      "ko": "https://spin.birdlab.net/ko/templates/presentation/",
+      "en": "https://spin.birdlab.net/templates/presentation/"
+    },
+    "url": {
+      "ko": "https://spin.birdlab.net/ko/",
+      "en": "https://spin.birdlab.net/"
+    }
+  },
+  {
+    "slug": "tier",
+    "name": "Tier",
+    "domain": "tier.birdlab.net",
+    "ko": [
+      "사진·텍스트 티어표 만들기",
+      "사진이나 글을 원하는 등급으로 배치하고 티어표를 PNG로 저장합니다."
+    ],
+    "en": [
+      "Picture and text tier list maker",
+      "Rank your own pictures or text and export the finished tier list as a PNG."
+    ],
+    "guide_url": {
+      "ko": "https://tier.birdlab.net/ko/create/",
+      "en": "https://tier.birdlab.net/create/"
+    },
+    "url": {
+      "ko": "https://tier.birdlab.net/ko/",
+      "en": "https://tier.birdlab.net/"
+    }
+  },
+  {
+    "slug": "bracket",
+    "name": "Bracket",
+    "domain": "bracket.birdlab.net",
+    "ko": [
+      "토너먼트 대진표 만들기",
+      "참가자를 입력하고 토너먼트 경기의 승자를 기록합니다."
+    ],
+    "en": [
+      "Tournament bracket maker",
+      "Enter participants and advance match winners through a tournament bracket."
+    ],
+    "guide_url": {
+      "ko": "https://bracket.birdlab.net/ko/",
+      "en": "https://bracket.birdlab.net/"
+    },
+    "url": {
+      "ko": "https://bracket.birdlab.net/ko/",
+      "en": "https://bracket.birdlab.net/"
+    }
+  },
+  {
+    "slug": "pretty",
+    "name": "Pretty",
+    "domain": "pretty.birdlab.net",
+    "url": {
+      "ko": "https://pretty.birdlab.net/",
+      "en": "https://pretty.birdlab.net/en/"
+    },
+    "ko": [
+      "브라우저 인물 사진 보정",
+      "얼굴, 피부, 체형과 사진 색감을 조절하고 JPG 또는 PNG로 저장합니다."
+    ],
+    "en": [
+      "Portrait editing in your browser",
+      "Adjust face, skin, body and color in a portrait, then save as JPG or PNG."
+    ]
+  },
+  {
+    "slug": "layerly",
+    "name": "Layerly",
+    "domain": "paint.birdlab.net",
+    "ko": [
+      "온라인 그림판과 이미지 편집",
+      "브라우저에서 그림을 그리고 레이어로 이미지를 편집합니다."
+    ],
+    "en": [
+      "Online painting and image editing",
+      "Draw in the browser and edit images using layers."
+    ],
+    "guide_url": {
+      "ko": "https://paint.birdlab.net/ko/editor/",
+      "en": "https://paint.birdlab.net/en/editor/"
+    },
+    "url": {
+      "ko": "https://paint.birdlab.net/ko/",
+      "en": "https://paint.birdlab.net/en/"
+    }
+  }
+]

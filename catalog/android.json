@@ -1,0 +1,587 @@
+[
+  {
+    "slug": "scanlilt",
+    "ko": {
+      "name": "Scanlilt: 문서 스캔·PDF",
+      "description": "문서 촬영부터 모서리 보정, 페이지 정리와 PDF 저장까지. 기기에서 OCR과 편집을 처리하세요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.scanlilt&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Scanlilt: PDF Scanner",
+      "description": "Scan documents, refine pages and create PDFs. OCR and edits on your device.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.scanlilt&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "railumi",
+    "ko": {
+      "name": "Railumi: 한국 지하철",
+      "description": "한국 지하철 노선도, 경유역 검색, 경로 저장과 역 근처 알림",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.railumi&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Railumi: Korea Subway",
+      "description": "Explore Korea by subway. Maps, routes, saved journeys and station alerts.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.railumi&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "anbu",
+    "ko": {
+      "name": "안부 한 장 - 아침인사 이미지 만들기",
+      "description": "오늘 날짜에 맞는 아침인사 카드를 큰 글씨로. 이름 넣어 카톡으로 바로 보내요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.anbu&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Anbu: Greeting Cards",
+      "description": "Create personal greeting cards with warm words, photos and easy sharing.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.anbu&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "android-tarot",
+    "ko": {
+      "name": "오늘의 타로",
+      "description": "연애·재물·건강·종합 중 궁금한 주제를 고르고 타로 카드 세 장을 뽑아보세요. 정방향·역방향 풀이와 기록까지.",
+      "url": "https://play.google.com/store/apps/details?id=com.dailytarot.android&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Daily Tarot: Card a Day Ritual",
+      "description": "One card a day, 3 minutes of quiet ritual. A wizard cat spreads your tarot.",
+      "url": "https://play.google.com/store/apps/details?id=com.dailytarot.android&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "apex-paddock",
+    "ko": {
+      "name": "에이펙스 패독",
+      "description": "팀을 꾸리고 3D 서킷에서 경쟁하며 월드 포뮬러 챔피언에 도전하세요.",
+      "url": "https://play.google.com/store/apps/details?id=com.birdlab.apexpaddock&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Apex Paddock",
+      "description": "Build a Formula team, race 3D circuits, and climb the world championship.",
+      "url": "https://play.google.com/store/apps/details?id=com.birdlab.apexpaddock&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "bible-quiz",
+    "ko": {
+      "name": "말씀퀴즈 - 성경 퀴즈·성경 공부·암송·오늘의 말씀",
+      "description": "하루 5문제 성경 퀴즈로 성경 상식부터 말씀 묵상·암송까지! 모든 문제에 장·절 출처가 달린 개역한글 2,994문제",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.malsseum&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "말씀퀴즈 - 성경 퀴즈·성경 공부·암송·오늘의 말씀",
+      "description": "Learn everything from Bible general knowledge to meditating on and memorizing the Word with a 5-question daily Bible quiz! 2,994 questions in the Korean Revised Version with chapter and verse sources for every question.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.malsseum&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "bp-note",
+    "ko": {
+      "name": "BP Note 혈압혈당 수첩",
+      "description": "직접 잰 혈압·혈당을 기록하고, 추이와 PDF 리포트로 차분히 돌아보세요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.bpnote&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "BP Note: Blood Pressure Log",
+      "description": "Log blood pressure and glucose, view trends, and share PDF reports.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.bpnote&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "budongsan-quiz",
+    "ko": {
+      "name": "공인중개사 퀴즈 : 부동산 시험 준비",
+      "description": "공인중개사 기출·응용 2,100여 문제. 과목·난이도 골라 풀기, 오답노트, 부동산 뉴스 퀴즈까지.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.budongsan.quiz&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "공인중개사 퀴즈 : 부동산 시험 준비",
+      "description": "Over 2,100 past and applied questions for the Certified Real Estate Agent exam. Select subjects and difficulty levels, error notes, and even real estate news quizzes.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.budongsan.quiz&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "chosung-pop",
+    "ko": {
+      "name": "초성팝 - 가볍게 즐기는 초성퀴즈",
+      "description": "초성을 톡톡 맞히는 5분 게임! 친구와 같은 문제로 점수 대결하고 매일 새로운 단어를 만나세요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.chosungpop&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "초성팝 - 가볍게 즐기는 초성퀴즈",
+      "description": "A 5-minute game where you guess the initial consonants! Compete with friends for scores using the same questions and encounter new words every day.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.chosungpop&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "daily-plank",
+    "ko": {
+      "name": "하루 1분 플랭크",
+      "description": "하루 1분, 귀여운 부들이와 함께 코어를 단련하는 플랭크 습관 앱",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dailyplank&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Daily Plank: 1-Minute Core",
+      "description": "Build a daily plank habit in just 1 minute with the cute mascot Buddle.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dailyplank&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "dambae-han-mogeum",
+    "ko": {
+      "name": "담배 한 모금",
+      "description": "라이터의 불꽃, 잔불, 피어오르는 연기를 담은 가상 담배 시뮬레이터",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.hanmogeum&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "One Puff: Smoke Simulator",
+      "description": "A virtual cigarette simulator with real-time flame, embers, and drifting smoke.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.hanmogeum&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "dream-reader",
+    "ko": {
+      "name": "꿈읽남 - 꿈해몽·꿈풀이·꿈일기",
+      "description": "기억나는 꿈을 적으면 꿈 리포트로. 꿈해몽 사전 255개와 꿈일기로 어젯밤의 장면을 남겨보세요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dreamreader&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "꿈읽남 - 꿈해몽·꿈풀이·꿈일기",
+      "description": "Write down the dreams you remember to create a dream report. Capture the scenes from last night with 255 dream interpretations and a dream diary.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dreamreader&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "dreamcatcher",
+    "ko": {
+      "name": "드림캐처: 수면 백색소음 빗소리",
+      "description": "빗소리·백색소음·자연의 소리를 겹쳐 트는 수면 사운드 믹서. 좋은 꿈을 비는 드림캐처.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dreamcatcher&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Dreamcatcher: Sleep Sounds",
+      "description": "Mix rain, white noise & nature sounds to sleep. A dreamcatcher for good dreams.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dreamcatcher&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "fasting",
+    "ko": {
+      "name": "단디: 간헐적 단식 타이머 16:8",
+      "description": "아기 펭귄 단디와 16:8 간헐적 단식 타이머, 단계 표시, 기록·체중·물, 위젯까지. 가입 없이 휴대폰에 저장",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dandi&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Dandi: Fasting Timer",
+      "description": "A gentle fasting timer, habit journal and penguin companion. For adults 18+.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dandi&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "flagtopia",
+    "ko": {
+      "name": "Flagtopia: 국기·수도 퀴즈",
+      "description": "이 국기, 어느 나라 걸까요? 195개국 국기와 수도를 한 판씩 맞히는 지리 퀴즈",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.flagtopia&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Flagtopia: Flag & Capital Quiz",
+      "description": "Geography quiz: guess the flags and capitals of 195 countries. Plays offline.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.flagtopia&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "framecut",
+    "ko": {
+      "name": "FrameCut: 동영상 편집과 자동 자막",
+      "description": "기기에서 만드는 자동 자막, 필터와 전환으로 완성하는 나만의 영상",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.framecut&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "FrameCut: Video & Captions",
+      "description": "Edit videos, create on-device captions, and shape every moment with color.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.framecut&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "goyorim",
+    "ko": {
+      "name": "고요림: 고요한 숲 산책",
+      "description": "작은 블록으로 쌓은 산사와 숲. 스물네 곳을 걷고 작은 수행을 즐기는 3D 산책.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.goyorim&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "고요림: 고요한 숲 산책",
+      "description": "Mountain temples and forests built of small blocks. A 3D walk where you visit twenty-four locations and enjoy a small spiritual practice.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.goyorim&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "gyeol-sudoku",
+    "ko": {
+      "name": "결 스도쿠 - 매일의 논리 퍼즐",
+      "description": "차분하게 즐기는 오프라인 스도쿠. 난이도별 문제와 설명형 힌트, 매일의 도전",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.gyeolsudoku&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Gyeol Sudoku: Daily Logic",
+      "description": "Calm offline Sudoku with daily puzzles, notes and hints that explain each move.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.gyeolsudoku&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "haeuigyeol",
+    "ko": {
+      "name": "해의 결 - 2027 토정비결·사주",
+      "description": "붉은 양의 해, 2027년 토정비결과 사주·띠운세·바이오리듬을 만나보세요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.haeuigyeol&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "해의 결 - 2027 토정비결·사주",
+      "description": "Check out the Tojeong Bigyeol, Saju, Zodiac Fortune, and Biorhythm for the Year of the Red Sheep, 2027.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.haeuigyeol&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "hanja",
+    "ko": {
+      "name": "한자도장 - 한자 쓰기·급수 모의고사·천자문",
+      "description": "8급부터 특급까지 5,978자. 획순 따라 쓰기, 급수 모의고사, 오늘의 복습. 잠금화면은 원할 때만.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.hanja&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "한자도장 - 한자 쓰기·급수 모의고사·천자문",
+      "description": "5,978 characters from Level 8 to Special Level. Tracing strokes, level mock tests, today's review. Lock screen only when you want.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.hanja&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "hanneungtoon",
+    "ko": {
+      "name": "한능툰: 한능검 웹툰 퀴즈",
+      "description": "한능검 심화·기본 대비 한국사 퀴즈. 10문제 한 화씩 웹툰처럼 풀고, 해설과 오답노트로 정리합니다.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.hanneungtoon&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Korean History Toon: Quiz",
+      "description": "Learn Korean history one webtoon episode at a time, ten quick questions each.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.hanneungtoon&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "homerun-king",
+    "ko": {
+      "name": "홈런왕",
+      "description": "타격점을 읽고 한 번의 스윙으로 승부를 뒤집는 복셀 야구 더비.",
+      "url": "https://play.google.com/store/apps/details?id=com.birdlab.homerunking&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Home Run King: Voxel Derby",
+      "description": "Read the pitch and chase a walk-off home run in a voxel baseball derby.",
+      "url": "https://play.google.com/store/apps/details?id=com.birdlab.homerunking&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "hwatu-fortune",
+    "ko": {
+      "name": "화투운세 - 오늘의 운세·화투점·연애운·재물운",
+      "description": "직접 섞고 고르는 화투점! 점술가와 보는 오늘의 운세, 연애운·재물운·직장운·신년운세, 운세 위젯",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.hwatu&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "화투운세 - 오늘의 운세·화투점·연애운·재물운",
+      "description": "Hwatu fortune telling where you shuffle and select cards yourself! Today's fortune with a fortune teller, love, wealth, career, and New Year's fortunes, fortune widget",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.hwatu&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "idol-card-game",
+    "ko": {
+      "name": "Gacha! 오디션",
+      "description": "아이돌 오디션 가챠 게임. 200장 카드 수집 · AI 가사 작곡 · 라이브 배틀",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.gachaaudition&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Gacha! Audition",
+      "description": "Idol audition gacha. Collect 200 cards · AI-written lyrics · Live battles",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.gachaaudition&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "jesigan",
+    "ko": {
+      "name": "제시간 - 약 먹을 시간 알림·복약 알림",
+      "description": "아침·점심·저녁 식사에 맞춰 약 드실 시간을 알려 드려요. 큰 글씨, 회원가입 없이 바로.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.jesigan&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Jesigan: Medication Reminder",
+      "description": "Medication reminders, dose history and refill tracking. No account needed.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.jesigan&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "love-signal",
+    "ko": {
+      "name": "답장온도",
+      "description": "받은 메시지에 딱 맞는 답장을, 어울리는 온도로 골라 드려요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.lovesignal&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Reply Temperature",
+      "description": "Reads the message you received and suggests replies that fit the mood.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.lovesignal&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "myeonheotoon",
+    "ko": {
+      "name": "면허툰: 운전면허 필기 학과시험 퀴즈",
+      "description": "2026.11.30 개정 문제은행으로 1종·2종·이륜차 운전면허 학과시험을 모의고사와 오답노트로 준비합니다.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.myeonheotoon&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "면허툰: 운전면허 필기 학과시험 퀴즈",
+      "description": "Prepare for the Class 1, Class 2, and Motorcycle driver's license written exams with mock exams and incorrect answer notes using the question bank revised on November 30, 2026.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.myeonheotoon&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "myoya",
+    "ko": {
+      "name": "묘야: 끝없는 밤",
+      "description": "복셀 묘지에서 끝없는 망자 무리를 피하고 무기를 진화시키는 오프라인 생존 게임.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.myoya&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Gravewake",
+      "description": "Endless offline voxel survival. Move, loot embers, evolve weapons.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.myoya&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "pago-mole",
+    "ko": {
+      "name": "파고파고 두더지",
+      "description": "큐브 두더지와 끝없이 파 내려가요. 바위는 피하고 고구마로 힘내서 더 깊이!",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.pagomole&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Pago Pago Mole: Dig Deep",
+      "description": "Dig through endless layers with a tiny cube mole. Dodge rocks, grab snacks.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.pagomole&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "palm-reading",
+    "ko": {
+      "name": "손금도령 - 손금 보기·손금 운세",
+      "description": "손바닥 사진으로 손 모양과 손금선을 직접 재서 풀어 주는 손금 보기. 사진은 폰 밖으로 나가지 않아요.",
+      "url": "https://play.google.com/store/apps/details?id=com.palmfortune.app&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Palm Fortune - Palm Reading",
+      "description": "Snap your palm. We measure your hand and palm lines on-device and read them.",
+      "url": "https://play.google.com/store/apps/details?id=com.palmfortune.app&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "pandemic-tap",
+    "ko": {
+      "name": "팬데믹 탭",
+      "description": "탭으로 변이를 진화시켜 가상 도시부터 우주 끝까지 감염을 확산시키는 픽셀 클리커.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.pandemictap&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Pandemic Tap",
+      "description": "A pixel clicker—evolve mutations and spread infection to the edge of the cosmos.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.pandemictap&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "panelora",
+    "ko": {
+      "name": "Panelora: 만화·PDF 뷰어",
+      "description": "나만의 만화와 PDF를 한곳에. 내 기기에 담아 읽고, 읽던 곳부터 이어 보세요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.panelora&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Panelora: Comic & PDF Reader",
+      "description": "Your comics, your shelf. Read local files and pick up where you left off.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.panelora&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "pocket-football-dynasty",
+    "ko": {
+      "name": "포켓 풋볼 다이너스티",
+      "description": "5부에서 출발해 대륙 챔피언에 도전하세요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.pocketfootballdynasty&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Pocket Football Dynasty",
+      "description": "Take a fifth-division club from local derbies to continental glory.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.pocketfootballdynasty&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "quit-pang",
+    "ko": {
+      "name": "금연팡 - 금연 카운터·금연 타이머·담배 끊기",
+      "description": "금연 시간과 예상 절약액 기록, 포포 키우기와 3분 SOS. 계정 없이 내 폰에서 시작해요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.quitpang&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "QuitPang: Quit Smoking Tracker",
+      "description": "Track smoke-free time, estimated savings and cravings. Grow with Popo.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.quitpang&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "saju-moon",
+    "ko": {
+      "name": "달아씨: 오늘의 운세·사주·궁합·타로",
+      "description": "내 생일로 오늘의 운세와 사주를 쉽게. 두 사람의 궁합부터 궁금한 점을 이어 묻는 달아씨 상담까지.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dalassi&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Dalassi: Daily Fortune & Saju",
+      "description": "Daily fortune, Saju, compatibility & tarot in plain, gentle words. No sign-up.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.dalassi&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "sangsik",
+    "ko": {
+      "name": "상식툰 - 웹툰처럼 푸는 상식퀴즈",
+      "description": "하루 한 화 10문제, 웹툰 컷을 넘기듯 푸는 상식퀴즈. 한국사부터 속담까지 13개 시즌",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.sangsiktoon&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "상식툰 - 웹툰처럼 푸는 상식퀴즈",
+      "description": "10 questions per episode a day, a general knowledge quiz solved like flipping through webtoon panels. 13 seasons covering everything from Korean history to proverbs.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.sangsiktoon&hl=en&gl=US",
+      "language": "ko"
+    }
+  },
+  {
+    "slug": "signal-keep",
+    "en": {
+      "name": "Signal Keep",
+      "description": "Spin the signal reel and hold three lanes in an offline voxel defense game.",
+      "url": "https://play.google.com/store/apps/details?id=com.birdlab.signalkeep&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "sipotter",
+    "ko": {
+      "name": "한모금 수달 - 물 마시기 알림·수분 기록",
+      "description": "물을 기록하면 강이 차오르고 수달이 떠올라요. 위젯과 알림으로 1초 수분 기록",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.sipotter&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Sip Otter: Water Reminder",
+      "description": "Log a drink, the river rises and your otter floats up. Widgets and reminders.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.sipotter&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "sketchnest",
+    "ko": {
+      "name": "Sketchnest: 드로잉·페인팅",
+      "description": "연필부터 수채까지, 브러시 30종과 레이어로 그리는 작업실. PNG, PSD, MP4 내보내기",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.sketchnest&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Sketchnest: Draw & Paint",
+      "description": "Sketch, ink and paint with 30 brushes, layers and PNG, PSD or MP4 export",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.sketchnest&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "snowball-rally",
+    "ko": {
+      "name": "눈뭉치 대소동",
+      "description": "한 손으로 피하고 자동으로 던지는 복셀 눈싸움. 끝없는 원정과 요일보스에 도전!",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.snowballrally&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Snowball Rally",
+      "description": "Dodge, link skills and win snowball fights in endless voxel arenas.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.snowballrally&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "striker-raising",
+    "ko": {
+      "name": "스트라이커 키우기",
+      "description": "9부 리그에서 시작해 12가지 슈팅으로 챔피언스컵에 도전하세요.",
+      "url": "https://play.google.com/store/apps/details?id=com.birdlab.strikerraising&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Striker Rising",
+      "description": "Build your striker and master 12 shots in voxel football.",
+      "url": "https://play.google.com/store/apps/details?id=com.birdlab.strikerraising&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "tangtang-nyang",
+    "ko": {
+      "name": "탕탕냥: 고양이 방치형 클리커",
+      "description": "고양이 루카와 태엽쥐를 쫓는 방치형 클리커. 눌러서 터트리고, 같은 장난감 둘을 합쳐 키웁니다.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.tangtangnyang&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Paw Pop: Idle Cat Game",
+      "description": "Tap wind-up mice, merge toys and take Luka the cat on an idle adventure.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.tangtangnyang&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "velapetal",
+    "ko": {
+      "name": "Mellua 멜루아: 얼굴·바디 편집",
+      "description": "오늘의 분위기, 나다운 한 장. 얼굴·바디 보정부터 메이크업과 필터까지, 내 기기에서.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.mellua&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "Mellua: Face & Body Editor",
+      "description": "Your glow, your mood. Face and body edits, makeup and filters, on your device.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.mellua&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "velvet-wheel",
+    "en": {
+      "name": "Velvet Wheel",
+      "description": "Explore six simulated casino rooms and curate a private luxury collection.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.velvetwheel&hl=en&gl=US"
+    }
+  },
+  {
+    "slug": "zero-day",
+    "ko": {
+      "name": "ZeroDay - 무지출 기록",
+      "description": "무지출과 지출을 기록하고, 티끌이와 하루 습관을 만들어요. 절약액은 내가 정한 기준의 추정치예요.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.zeroday&hl=ko&gl=KR"
+    },
+    "en": {
+      "name": "ZeroDay: No-Spend Tracker",
+      "description": "Track no-spend days and spending. Build your routine with Mungchi.",
+      "url": "https://play.google.com/store/apps/details?id=net.birdlab.zeroday&hl=en&gl=US"
+    }
+  }
+]

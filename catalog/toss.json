@@ -1,0 +1,205 @@
+[
+  {
+    "slug": "point-farm",
+    "name": "텃밭 저금",
+    "description": "틈날 때 씨앗을 심고 물을 주는 온라인 소일거리. 작물을 키워 수확하고, 앱에서 토스 포인트 교환 조건을 확인해 보세요.",
+    "category": "게임",
+    "url": "https://minion.toss.im/vhsq6lA2",
+    "guide": {
+      "ko": {
+        "heading": "틈날 때 포인트를 모으는 텃밭 소일거리",
+        "description": "간단한 온라인 소일거리를 찾는다면 토스에서 텃밭 저금을 열어보세요. 씨앗을 심고 물을 주고, 다 자란 작물을 수확합니다.",
+        "steps": [
+          [
+            "씨앗을 심고 물을 주세요",
+            "토스 앱에서 ‘텃밭 저금’을 엽니다. 씨앗을 심고 물을 준 뒤, 나중에 다시 열어 작물의 성장 상태를 확인하세요."
+          ],
+          [
+            "작물을 수확하고 포인트 조건을 확인하세요",
+            "다 자란 작물을 수확하면 게임 내 보상을 모을 수 있습니다. 토스 포인트 교환 기준과 지급 가능 여부는 앱 안의 안내에서 확인하세요."
+          ],
+          [
+            "잠깐씩 할 일을 찾고 있나요?",
+            "온라인 알바나 단순 알바를 검색할 때처럼, 틈날 때 손쉽게 할 활동을 찾는 분에게 맞는 토스 미니게임입니다. 보상은 게임 진행과 포인트 교환 조건에 따라 달라집니다."
+          ]
+        ]
+      },
+      "en": {
+        "heading": "Grow a virtual garden in your spare time",
+        "description": "텃밭 저금 is a Korean-language garden mini app in Toss. Plant seeds, water them, and come back to harvest your crops.",
+        "steps": [
+          [
+            "Plant and water your seeds",
+            "Open Toss and search for 텃밭 저금. Plant a seed, water it, and check its progress on your next visit."
+          ],
+          [
+            "Harvest your crops and check the points terms",
+            "Harvest mature crops to collect in-game rewards. Check the instructions in the mini app for the current conditions for exchanging rewards for Toss points."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "fish-farm",
+    "name": "금고기 수족관",
+    "description": "수족관에서 물고기에게 먹이를 주고 다양한 어종을 모으세요. 분양받은 물고기는 도감에서 확인할 수 있어요.",
+    "category": "게임"
+  },
+  {
+    "slug": "bee-farm",
+    "name": "벌꿀 저금통",
+    "description": "시간이 지나면 차오르는 꿀을 채밀하세요. 벌통을 돌보고 여러 종류의 꿀을 모으는 양봉 미니앱이에요.",
+    "category": "게임"
+  },
+  {
+    "slug": "goose-farm",
+    "name": "황금알 거위 농장",
+    "description": "거위에게 물과 먹이를 주고 산책시키세요. 모은 황금알을 부화시켜 새끼 거위를 늘릴 수 있어요.",
+    "category": "게임"
+  },
+  {
+    "slug": "rich-road",
+    "name": "부자의 길",
+    "description": "일해서 빚을 갚고 붕어빵 가게를 운영하는 경제 시뮬레이션이에요. 이야기와 퀴즈로 경제 개념도 접할 수 있어요.",
+    "category": "게임"
+  },
+  {
+    "slug": "pandemictab",
+    "name": "팬데믹 탭",
+    "description": "가상의 감염 시나리오를 도시에서 우주까지 진행하는 방치형 클리커예요. 화면을 탭하고 업그레이드를 선택해 게임 속 단계를 넘어가세요.",
+    "category": "게임"
+  },
+  {
+    "slug": "memory-test",
+    "name": "기억력 트레이닝",
+    "description": "잠깐 보이는 숫자의 위치를 외운 뒤 작은 숫자부터 순서대로 누르세요. 단계가 오르면 카드가 많아지고 기억할 시간이 줄어들어요.",
+    "category": "게임"
+  },
+  {
+    "slug": "color-master",
+    "name": "디자이너만 맞히는 색감",
+    "description": "같은 색 타일 사이에서 색이 조금 다른 칸을 찾으세요. 라운드가 오르면 타일 수가 늘고 색 차이가 줄어들어요.",
+    "category": "게임"
+  },
+  {
+    "slug": "fake-bill-test",
+    "name": "위조지폐를 찾아라",
+    "description": "화면의 지폐 이미지를 살펴보고 진짜와 가짜를 구분하는 이미지 퀴즈예요.",
+    "category": "게임"
+  },
+  {
+    "slug": "dividendcalc",
+    "name": "월배당 계산기",
+    "description": "국내·미국 배당주를 검색하고 보유 종목을 등록해 월별 예상 배당금을 계산하세요. 배당 일정과 세전·세후 금액을 비교할 수 있어요.",
+    "category": "금융"
+  },
+  {
+    "slug": "fire-planner",
+    "name": "경제적자유 계산기",
+    "description": "현재 자산, 저축액, 예상 은퇴 나이를 입력해 경제적 자유까지의 자산 변화를 계산하세요. 가정을 바꾸며 은퇴 후 자산 흐름도 살펴볼 수 있어요.",
+    "category": "금융"
+  },
+  {
+    "slug": "saving-calculator",
+    "name": "티끌 모아 태산",
+    "description": "커피나 배달 같은 소비를 줄일 때마다 아낀 금액을 기록하세요. 모은 돈을 투자했을 때의 금액을 복리 시뮬레이션으로 살펴볼 수 있어요.",
+    "category": "금융"
+  },
+  {
+    "slug": "overnight-us-stocks",
+    "name": "어젯밤 미국주식",
+    "description": "미국 증시 주요 지수와 종목의 움직임을 브리핑으로 읽으세요. 퀴즈로 그날의 시장 내용을 복습할 수 있어요.",
+    "category": "금융"
+  },
+  {
+    "slug": "tax-saver",
+    "name": "세금 지키미",
+    "description": "간단한 질문에 답해 내 상황에 맞는 세금·절약 정보를 확인하세요. 오늘의 퀴즈에서는 관련 생활 상식을 복습할 수 있어요.",
+    "category": "금융"
+  },
+  {
+    "slug": "budongsan-quiz",
+    "name": "부동산 퀴즈",
+    "description": "공인중개사 기출을 과목별로 풀고 해설을 확인하세요. 부동산 입문 퀴즈, 용어사전, 오답노트도 이용할 수 있어요.",
+    "category": "학습"
+  },
+  {
+    "slug": "jutaek-gwallisa",
+    "name": "주택관리사 하루 1분",
+    "description": "주택관리사보 1차·2차 기출문제를 오늘의 한 문제와 과목별 쪽지시험으로 풀어보세요. 틀린 문항은 오답노트에서 다시 볼 수 있어요.",
+    "category": "학습"
+  },
+  {
+    "slug": "daily-finance-english",
+    "name": "오늘의 금융 영어",
+    "description": "해외 증시 뉴스에서 고른 영어 문장으로 금융 표현을 공부하세요. 핵심 단어와 예문을 읽고 퀴즈로 복습할 수 있어요.",
+    "category": "학습"
+  },
+  {
+    "slug": "daily-bible-eng",
+    "name": "매일 영어 성경",
+    "description": "매일 영어 성경 구절을 한국어 번역과 함께 읽으세요. 저장한 구절로 빈칸 채우기와 단어 순서 맞추기를 풀 수 있어요.",
+    "category": "학습"
+  },
+  {
+    "slug": "puffy-quokka",
+    "name": "오늘은 쿼카",
+    "description": "쿼카를 손가락으로 끌어 김 서린 화면을 닦아보세요. 화면을 다 닦으면 짧은 위로의 문장이 나타나요.",
+    "category": "생활"
+  },
+  {
+    "slug": "cutehamster",
+    "name": "무쓸모 햄스터",
+    "description": "화면을 쓰다듬으면 햄스터가 움직임과 진동으로 반응해요. 쓰다듬은 횟수에 따라 새로운 이름의 등급이 열려요.",
+    "category": "생활"
+  },
+  {
+    "slug": "meowstro",
+    "name": "묘한운세",
+    "description": "고양이 점술사와 함께 생년월일을 바탕으로 한 오늘의 운세, 별자리와 띠별 운세를 살펴보세요.",
+    "category": "생활"
+  },
+  {
+    "slug": "daily-tarot-card",
+    "name": "오늘의 타로",
+    "description": "연애운·재물운·건강운 중 주제를 골라 카드를 세 장 뽑고, 카드별 해석과 종합 해석을 읽을 수 있어요.",
+    "category": "생활"
+  },
+  {
+    "slug": "indian-name",
+    "name": "인디언 이름짓기",
+    "description": "생일을 입력하고 몇 가지 질문에 답해 나만의 가상 이름을 받아보는 놀이예요.",
+    "category": "생활"
+  },
+  {
+    "slug": "kkondae-test",
+    "name": "꼰대력 테스트",
+    "description": "직장 문화, 소통 방식, 일상 습관을 다루는 12가지 상황에 답하고 유형별 결과와 항목별 점수를 확인하세요.",
+    "category": "생활"
+  },
+  {
+    "slug": "love-mbti",
+    "name": "연애 MBTI",
+    "description": "연애 상황 12가지에 답하고 16가지 유형 중 내 결과를 찾아보세요. 잘 맞는 유형의 설명도 함께 볼 수 있어요.",
+    "category": "생활"
+  },
+  {
+    "slug": "rich-test",
+    "name": "나는 부자 체질일까?",
+    "description": "돈을 쓰고 모으는 20가지 일상 상황에서 선택지를 고르고, 나와 가까운 소비·저축 유형을 확인하세요.",
+    "category": "생활"
+  },
+  {
+    "slug": "socialsurvival",
+    "name": "사회생활 생존력 테스트",
+    "description": "첫 출근, 회식, 상사의 지시 등 여덟 가지 직장 상황에 답해 나의 직장생활 유형을 살펴보세요.",
+    "category": "생활"
+  },
+  {
+    "slug": "sanmanryeok-test",
+    "name": "나의 집중력 유형 테스트",
+    "description": "알람, 유튜브 추천, 카페 공부 등 12가지 상황에서 내 반응을 골라 집중력 유형을 확인하는 재미용 테스트예요.",
+    "category": "생활"
+  }
+]

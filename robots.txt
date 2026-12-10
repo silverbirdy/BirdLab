@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /catalog/
+
+Sitemap: https://birdlab.net/sitemap.xml

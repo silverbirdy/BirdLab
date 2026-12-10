@@ -1,0 +1,84 @@
+{
+  "scanlilt": {
+    "name": "Scanlilt",
+    "site": "https://scanlilt.birdlab.net/",
+    "media": [
+      "scanlilt-editor.webp",
+      600,
+      1245
+    ],
+    "ko": {
+      "heading": "종이 문서를 스캔해 PDF로 저장하기",
+      "alt": "Scanlilt에서 샘플 문서에 선명 필터를 적용한 편집 화면",
+      "intro": "흩어진 영수증이나 수업 자료를 찍어 한 PDF로 정리할 때 Scanlilt를 사용하세요. 문서 촬영, 보정, 페이지 정리와 OCR을 Android 기기에서 처리합니다.",
+      "steps": [
+        [
+          "촬영과 보정",
+          "문서의 모서리가 모두 보이도록 촬영합니다. 편집 화면에서 모서리와 대비를 조정해 본문을 읽기 쉽게 만듭니다."
+        ],
+        [
+          "페이지 정리와 PDF 저장",
+          "같은 파일에 넣을 문서 페이지를 모은 뒤 순서와 방향을 확인합니다. PDF로 저장한 후 페이지가 누락되지 않았는지 확인하세요."
+        ]
+      ],
+      "label": "문서 스캔·PDF"
+    },
+    "en": {
+      "heading": "Scan paper documents into a PDF",
+      "alt": "Scanlilt editor showing the Clean filter applied to a sample document scan",
+      "intro": "Use Scanlilt to collect receipts or handouts into one PDF. Capture, straighten, organize and recognize text on your Android device.",
+      "steps": [
+        [
+          "Capture and straighten",
+          "Frame all four corners of the document. Adjust the edges and contrast in the editor until the text is easy to read."
+        ],
+        [
+          "Organize and save",
+          "Collect the pages in the same document. Check the order and orientation, save the PDF, then open it to verify every page is there."
+        ]
+      ],
+      "label": "Scan documents to PDF"
+    }
+  },
+  "railumi": {
+    "name": "Railumi",
+    "site": "https://railumi.birdlab.net/",
+    "media": [
+      "railumi-route.webp",
+      600,
+      838
+    ],
+    "ko": {
+      "heading": "한국 지하철 노선과 환승 경로 확인하기",
+      "alt": "Railumi에서 시청역부터 홍대입구역까지 환승 없는 2호선 경로를 조회한 화면",
+      "intro": "Railumi에서 출발역과 도착역을 고르고, 이동에 필요한 노선과 환승 정보를 확인합니다.",
+      "steps": [
+        [
+          "역 선택",
+          "역 이름과 노선 번호를 확인하고 출발역과 도착역을 선택합니다. 화면의 예시처럼 시청역에서 홍대입구역까지는 2호선 경로를 볼 수 있습니다."
+        ],
+        [
+          "환승 확인",
+          "표시된 정차역과 환승 횟수를 확인합니다. 같은 이름의 역에 여러 노선이 있다면 출발 방향과 노선 번호를 함께 확인하세요."
+        ]
+      ],
+      "label": "지하철 길찾기"
+    },
+    "en": {
+      "heading": "Find a route on Korea’s subway",
+      "alt": "Railumi route preview for a direct Line 2 trip from City Hall to Hongik University",
+      "intro": "Select two stations in Railumi to see the subway lines and transfers for your trip in Korea.",
+      "steps": [
+        [
+          "Choose your stations",
+          "Match each station name to the line number. The example shows a direct Line 2 trip from City Hall to Hongik University."
+        ],
+        [
+          "Check the transfers",
+          "Review the stops and number of transfers. At stations served by several lines, check the line number and direction before boarding."
+        ]
+      ],
+      "label": "Subway routes"
+    }
+  }
+}
