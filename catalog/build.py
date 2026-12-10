@@ -83,6 +83,8 @@ def render(lang, slug, title, description, body, structured, extra_script=""):
         f'<link rel="alternate" hreflang="{locale}" href="{ORIGIN}{path_for(target, slug)}">\n'
         for locale, target in (("ko", "ko"), ("en", "en"), ("x-default", "ko"))
     )
+    if slug == "point-farm":
+        extra_script += f'<link rel="stylesheet" href="{asset_url("farm.css")}">\n'
     share_name = f"{slug}-share.jpg" if (SOURCE / "media" / f"{slug}-share.jpg").exists() else "share.png"
     share = f"{ORIGIN}/apps/assets/{share_name}"
     og_image = (f'<meta property="og:image" content="{share}">'
@@ -250,9 +252,6 @@ def detail(lang, slug, name, title, description, sections, url, media=None, alt=
     actions = anchor(url, primary_label, ' class="primary"')
     if site:
         actions += anchor(site, ui["site"], ' class="secondary"')
-    if toss_app:
-        policy_label = "개인정보·이용 안내" if lang == "ko" else "Privacy information"
-        actions += anchor("/privacy/point-farm/", policy_label, ' class="secondary"')
     actions += anchor("#steps", ui["start"], ' class="secondary"')
     content = f"""
 {crumb_html}<article class="detail"><div class="detail-top">
@@ -262,6 +261,42 @@ def detail(lang, slug, name, title, description, sections, url, media=None, alt=
 <div class="actions">{anchor(url, primary_label, ' class="primary"')}
 {anchor(BASE[lang] + '#guides', ui['more'], ' class="secondary"')}</div></section>
 </article>
+"""
+    if slug == "point-farm":
+        art_alt = "텃밭 저금에서 토마토와 가지가 자란 수확 직전의 게임 화면" if lang == "ko" else "A ripe crop of tomatoes and eggplants in Point Farm"
+        screen_alt = ("씨앗 받기와 포인트 교환 메뉴가 보이는 텃밭 저금 플레이 화면" if lang == "ko"
+                      else "Point Farm gameplay showing seed collection and the points exchange menu")
+        caption = ("실제 앱 화면 예시. 현재 포인트 교환 조건은 앱에서 확인하세요." if lang == "ko"
+                   else "Example gameplay. Check the app for current points exchange terms.")
+        harvest_caption = "수확 직전의 텃밭 화면" if lang == "ko" else "Crops ready to harvest"
+        platform = "토스 미니게임" if lang == "ko" else "Korean mini game in Toss"
+        fallback = ("링크가 열리지 않으면 토스 앱에서 ‘텃밭 저금’을 찾아보세요." if lang == "ko"
+                    else "If the link does not open, search for 텃밭 저금 in the Toss app.")
+        phone = "휴대폰으로 스캔" if lang == "ko" else "Scan on phone"
+        qr_alt = "휴대폰으로 텃밭 저금을 여는 토스 QR 코드" if lang == "ko" else "QR code that opens Point Farm in Toss"
+        policy_label = "개인정보·이용 안내" if lang == "ko" else "Privacy information"
+        open_app = anchor(url, ui["toss_open"], ' class="primary"')
+        content = f"""
+{crumb_html}<article class="farm-page">
+<section class="farm-hero">
+<div><p class="eyebrow">{platform}</p>
+<h1 lang="ko">{escape(name)}</h1><p class="farm-subtitle">{escape(title)}</p>
+<p class="lead">{escape(description)}</p>
+<div class="farm-launch"><div>
+<div class="actions">{open_app}{anchor("#steps", ui["start"], ' class="secondary"')}</div>
+<p class="farm-fallback">{fallback}</p></div>
+<figure class="farm-qr"><img src="/apps/assets/point-farm-qr.png"
+width="132" height="132" alt="{qr_alt}"><figcaption>{phone}</figcaption></figure></div></div>
+<figure class="farm-field"><img class="farm-art" src="/apps/assets/point-farm-harvest.webp" width="336" height="279"
+alt="{art_alt}" decoding="async"><figcaption>{harvest_caption}</figcaption></figure>
+</section>
+<section class="farm-steps" id="steps">
+<div class="farm-guide"><h2>{ui["start"]}</h2><div class="steps">{steps}</div></div>
+<figure class="farm-screen"><img src="/apps/assets/point-farm-game.webp" width="398" height="735"
+alt="{screen_alt}" loading="lazy" decoding="async"><figcaption>{caption}</figcaption></figure>
+<div class="farm-finish"><div class="actions">{open_app}
+{anchor("/privacy/point-farm/", policy_label, ' class="secondary farm-policy"')}</div>
+<p>{fallback}</p></div></section></article>
 """
     canonical = ORIGIN + path_for(lang, slug)
     application = {
@@ -280,12 +315,14 @@ def detail(lang, slug, name, title, description, sections, url, media=None, alt=
         application["offers"] = {"@type": "Offer", "price": 0, "priceCurrency": "USD"}
     article = {"@type": "Article", "headline": title, "description": description,
                "inLanguage": lang, "mainEntityOfPage": canonical, "about": {"@id": application["@id"]},
-               "author": application["publisher"], "image": ORIGIN + "/apps/assets/share.png"}
+               "author": application["publisher"],
+               "image": ORIGIN + ("/apps/assets/point-farm-share.jpg" if slug == "point-farm" else "/apps/assets/share.png")}
     breadcrumb = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i, "name": label, "item": ORIGIN + path}
         for i, (path, label) in enumerate(crumbs, start=1)
     ]}
-    render(lang, slug, f"{title} | {name} · BirdLab", description, content,
+    page_title = f"{name} | {title}" if toss_app else f"{title} | {name} · BirdLab"
+    render(lang, slug, page_title, description, content,
            [article, application, breadcrumb])
 
 
@@ -335,7 +372,7 @@ def main():
             target = ROOT / "apps" / "assets" / file.name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(file, target)
-    for asset in ("site.css", "filter.js"):
+    for asset in ("site.css", "farm.css", "filter.js"):
         shutil.copyfile(SOURCE / asset, ROOT / "apps" / "assets" / asset)
     sitemap = "".join(f"  <url><loc>{ORIGIN}{path}</loc></url>\n" for path in ["/", *sorted(PAGES)])
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'

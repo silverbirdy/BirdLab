@@ -1,0 +1,82 @@
+/* Point Farm uses the mini app's own garden art and a separate campaign layout. */
+.farm-page { --farm-text: #f7f2db; --farm-accent: #ecdf78; }
+.farm-hero {
+  background: #242c23;
+  color: var(--farm-text);
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 3rem);
+  margin-top: 1.2rem;
+  padding: clamp(1.65rem, 5vw, 4.8rem);
+}
+.farm-hero .eyebrow { color: var(--farm-accent); margin-bottom: 1.15rem; }
+.farm-hero h1 { color: inherit; font-size: clamp(2.5rem, 4.7vw, 4.55rem); text-wrap: initial; }
+.farm-hero .lead { color: #e2dfd2; font-size: 1.08rem; max-width: 33ch; }
+.farm-hero .primary { background: var(--farm-accent); color: #252916; border-radius: 0; padding-inline: 1.35rem; }
+.farm-hero .primary:hover { background: #f8efaa; }
+.farm-hero .secondary { color: var(--farm-text); }
+.farm-art { width: 100%; height: auto; }
+.farm-steps {
+  display: grid;
+  grid-template-columns: minmax(11rem, .8fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  margin-top: 3.5rem;
+  padding-block: 2.1rem 3rem;
+  border-top: 2px solid #242c23;
+}
+.farm-screen { margin: 0; width: min(100%, 19rem); }
+.farm-screen img { width: 100%; border: 1px solid #cfdad1; }
+.farm-screen figcaption { font-size: .875rem; color: var(--muted); margin-top: .55rem; }
+.farm-steps h2 { font-size: clamp(1.85rem, 3vw, 2.75rem); letter-spacing: -.045em; }
+.farm-steps .steps { margin-top: 1rem; }
+.farm-steps .steps section + section { padding-top: 1.05rem; border-top: 1px solid var(--line); }
+.farm-policy { color: var(--muted); }
+@media (max-width: 680px) {
+  .farm-hero, .farm-steps { grid-template-columns: 1fr; }
+  .farm-hero { padding-block: 1.75rem 1.15rem; gap: .75rem; }
+  .farm-hero .eyebrow { margin-bottom: .75rem; }
+  .farm-hero .actions { gap: .45rem .9rem; margin-top: 1rem; }
+  .farm-art { width: min(100%, 15rem); margin-inline: auto; }
+  .farm-steps { margin-top: 2.25rem; }
+  .farm-screen { order: 1; }
+}
+
+body:has(.farm-page) .site-header .bar { min-height: 3.45rem; }
+body:has(.farm-page) .site-header nav a:not([hreflang]) { display: none; }
+.crumbs:has(+ .farm-page) { margin-top: .65rem; }
+.farm-hero { margin-top: .65rem; padding: clamp(1.35rem, 4.2vw, 3.8rem); }
+.farm-hero h1 { font-size: clamp(3.25rem, 7vw, 6.25rem); line-height: .98; }
+.farm-hero .eyebrow { margin-bottom: .8rem; }
+.farm-hero .lead { margin-top: .75rem; }
+.farm-subtitle { font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 750; margin-top: .8rem; }
+.farm-field { margin: 0; }
+.farm-field figcaption { font-size: .875rem; margin-top: .5rem; color: #e2dfd2; }
+.farm-launch { display: flex; align-items: end; gap: .9rem 1rem; }
+.farm-fallback { margin-top: .55rem; font-size: .875rem; color: #e2dfd2; }
+.farm-qr { flex: 0 0 6rem; margin: 0; text-align: center; font-size: .72rem; }
+.farm-qr img { width: 5rem; margin-inline: auto; }
+.farm-steps { grid-template-columns: minmax(10rem, 17rem) minmax(0, 39rem); }
+@media (max-width: 800px) {
+  .farm-qr { display: none; }
+}
+@media (max-width: 680px) {
+  .farm-hero { padding: 1.3rem; gap: 1.1rem; }
+  .farm-hero h1 { font-size: clamp(2.8rem, 10vw, 3.6rem); }
+  .farm-field .farm-art { width: 100%; }
+  .farm-field figcaption { margin-top: .3rem; }
+  .farm-steps { grid-template-columns: 1fr; }
+}
+
+.farm-fallback, .farm-hero .lead { text-wrap: pretty; }
+.farm-qr figcaption { white-space: nowrap; }
+.farm-screen { grid-column: 1; grid-row: 1 / span 2; }
+.farm-guide, .farm-finish { grid-column: 2; }
+.farm-finish { margin-top: -1rem; }
+.farm-finish p { color: var(--muted); font-size: .875rem; }
+@media (max-width: 680px) {
+  .farm-screen, .farm-guide, .farm-finish { grid-column: 1; grid-row: auto; }
+  .farm-screen { justify-self: center; }
+  .farm-finish { order: 2; margin-top: 0; }
+}
