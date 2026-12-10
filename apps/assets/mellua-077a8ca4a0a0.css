@@ -1,0 +1,333 @@
+main.shell:has(> .mellua-campaign) { width: 100%; max-width: none; }
+.mellua-campaign {
+  --mellua-ivory: #f8f4ee;
+  --mellua-paper: #fffcf7;
+  --mellua-ink: #2f2330;
+  --mellua-plum: #502e50;
+  --mellua-muted: #685b64;
+  --mellua-rule: #d7cbd1;
+  --mellua-serif: "New York", "Iowan Old Style", "Palatino Linotype", Georgia, "AppleMyungjo", serif;
+  color: var(--mellua-ink);
+  background: var(--mellua-ivory);
+  font: 1rem/1.5 system-ui, "Apple SD Gothic Neo", sans-serif;
+}
+.mellua-campaign [hidden] { display: none !important; }
+.mellua-campaign :where(a, button, input):focus-visible { outline: 3px solid #964a85; outline-offset: 3px; }
+.mellua-campaign :where(a) { color: var(--mellua-plum); }
+.mellua-campaign :where(button) { font: inherit; cursor: pointer; }
+.mellua-campaign :where(h1, h2, h3, p, ol, figure) { margin: 0; }
+.mellua-mast, .mellua-hero, .mellua-native, .mellua-footer-inner {
+  width: min(calc(100% - 84px), 1296px);
+  margin-inline: auto;
+}
+.mellua-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 74px;
+  border-bottom: 1px solid var(--mellua-rule);
+}
+.mellua-brand { display: flex; align-items: center; gap: 10px; }
+.mellua-brand img { border-radius: 9px; }
+.mellua-brand strong { font: 600 1.3rem/1 var(--mellua-serif); letter-spacing: -.025em; }
+.mellua-mast nav { display: flex; align-items: center; gap: clamp(8px, 2.6vw, 30px); }
+.mellua-mast nav a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding-inline: 4px;
+  text-decoration: none;
+  font-size: .875rem;
+}
+.mellua-mast nav a:hover { text-decoration: underline; }
+.mellua-hero {
+  display: grid;
+  grid-template-columns: minmax(0, .78fr) minmax(0, 1.3fr);
+  gap: clamp(24px, 4.7vw, 68px);
+  align-items: start;
+  padding: clamp(28px, 5vw, 72px) 0 clamp(38px, 5.6vw, 76px);
+}
+.mellua-intro { padding-top: clamp(0px, 4vw, 54px); }
+.mellua-intro .mellua-category {
+  font-size: .9rem;
+  font-weight: 680;
+  color: var(--mellua-plum);
+  margin-bottom: 12px;
+}
+.mellua-intro h1 {
+  font: 400 clamp(2.62rem, 4.5vw, 5.12rem)/.99 var(--mellua-serif);
+  letter-spacing: -.063em;
+  word-break: keep-all;
+  text-wrap: initial;
+}
+.mellua-intro h1 em { color: var(--mellua-plum); font-weight: inherit; }
+:lang(ko) .mellua-intro h1 { font-size: clamp(2.62rem, 4.5vw, 4.85rem); line-height: 1.11; }
+:lang(ko) .mellua-intro h1 em { font-style: normal; }
+.mellua-intro h1 + p {
+  max-width: 34ch;
+  margin-top: 20px;
+  font-size: clamp(1rem, 1.35vw, 1.16rem);
+  color: var(--mellua-muted);
+}
+.mellua-install {
+  display: inline-grid;
+  place-items: center;
+  min-height: 48px;
+  padding: 10px 17px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  color: var(--mellua-paper);
+  background: var(--mellua-plum);
+  text-decoration: none;
+  text-align: center;
+  font-size: .94rem;
+  font-weight: 700;
+}
+.mellua-install:hover { background: #6a4268; }
+.mellua-intro .mellua-install { margin-top: 20px; }
+.mellua-intro .mellua-app-note { margin-top: 10px; font-size: .83rem; color: var(--mellua-muted); }
+.mellua-editor {
+  min-width: 0;
+  padding: clamp(12px, 2vw, 23px);
+  background: var(--mellua-paper);
+  border: 1px solid var(--mellua-rule);
+  border-top: 3px solid var(--mellua-plum);
+  scroll-margin-top: 14px;
+}
+.mellua-editor-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 11px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid var(--mellua-rule);
+}
+.mellua-editor-head h2 {
+  font: 600 clamp(1.22rem, 2vw, 1.7rem)/1.15 var(--mellua-serif);
+  letter-spacing: -.035em;
+  text-wrap: initial;
+}
+.mellua-editor-head span { color: var(--mellua-muted); font-size: .81rem; white-space: nowrap; }
+.mellua-workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 1.26fr) minmax(190px, .84fr);
+  gap: clamp(12px, 1.8vw, 25px);
+}
+.mellua-photo {
+  --mellua-split: 50%;
+  position: relative;
+  width: min(100%, 520px);
+  aspect-ratio: 2 / 3;
+  margin-inline: auto;
+  overflow: hidden;
+  isolation: isolate;
+  background: #d2cecc;
+}
+.mellua-photo-frame, .mellua-photo-frame :is(img, canvas) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.mellua-photo-before { clip-path: inset(0 calc(100% - var(--mellua-split)) 0 0); }
+.mellua-oval {
+  position: absolute;
+  top: 28%;
+  left: 23%;
+  width: 54%;
+  height: 64%;
+  border: 2px dashed #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #3a263dcc;
+  pointer-events: none;
+}
+.mellua-before-tag, .mellua-after-tag {
+  position: absolute;
+  top: 9px;
+  padding: 4px 8px;
+  color: #fff;
+  background: #2f2330e8;
+  font-size: .76rem;
+  font-weight: 700;
+  pointer-events: none;
+}
+.mellua-before-tag { left: 9px; }
+.mellua-after-tag { right: 9px; }
+.mellua-photo[data-edge="start"] .mellua-before-tag,
+.mellua-photo[data-edge="end"] .mellua-after-tag { visibility: hidden; }
+.mellua-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--mellua-split);
+  width: 2px;
+  background: var(--mellua-paper);
+  box-shadow: 0 0 0 1px #32253270;
+  translate: -50% 0;
+  pointer-events: none;
+}
+.mellua-divider b {
+  position: absolute;
+  top: 51%;
+  left: 50%;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #806982;
+  border-radius: 50%;
+  color: var(--mellua-plum);
+  background: var(--mellua-paper);
+  font-size: 1.3rem;
+  letter-spacing: .08em;
+}
+.mellua-compare {
+  position: absolute;
+  z-index: 1;
+  top: 51%;
+  left: 0;
+  translate: 0 -50%;
+  width: 100%;
+  min-height: 52px;
+  margin: 0;
+  appearance: none;
+  background: transparent;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.mellua-compare::-webkit-slider-thumb { appearance: none; width: 1px; height: 1px; background: transparent; }
+.mellua-compare::-moz-range-thumb { width: 1px; height: 1px; border: 0; background: transparent; }
+.mellua-compare:focus-visible { outline: none; }
+.mellua-photo:has(.mellua-compare:focus-visible) .mellua-divider b { outline: 3px solid #64305f; outline-offset: 3px; }
+.mellua-photo:has(.mellua-compare[hidden]) .mellua-divider b { display: none; }
+.mellua-compare-help { margin-top: 9px; font-size: .82rem; color: var(--mellua-muted); }
+.mellua-controls { padding-top: 2px; min-width: 0; }
+.mellua-edit-heading { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.mellua-edit-heading h3 { font-size: 1rem; font-weight: 730; }
+.mellua-guide, .mellua-resets button {
+  min-height: 44px;
+  padding-inline: 8px;
+  border: 1px solid var(--mellua-rule);
+  border-radius: 3px;
+  color: var(--mellua-plum);
+  background: var(--mellua-paper);
+  text-align: center;
+  font-size: .78rem;
+  font-weight: 670;
+}
+.mellua-guide[aria-pressed="true"], .mellua-guide:hover, .mellua-resets button:hover { background: #f0e5ec; }
+.mellua-edit-note { margin-top: 7px; font-size: .78rem; line-height: 1.45; color: var(--mellua-muted); }
+.mellua-slider { display: block; margin-top: 10px; }
+.mellua-slider span { display: flex; justify-content: space-between; gap: 8px; font-size: .84rem; font-weight: 680; }
+.mellua-slider output { color: var(--mellua-plum); font-variant-numeric: tabular-nums; }
+.mellua-slider input {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  accent-color: var(--mellua-plum);
+}
+.mellua-resets { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
+.mellua-resets button { flex: 1 1 auto; }
+.mellua-result {
+  padding-top: 10px;
+  border-top: 1px solid var(--mellua-rule);
+  color: var(--mellua-muted);
+  font-size: .78rem;
+  line-height: 1.45;
+}
+.mellua-file {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: .83rem;
+  font-weight: 680;
+}
+.mellua-original-file { font-weight: 520; }
+.mellua-save {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 3px;
+  padding: 5px 8px;
+  border: 1px solid var(--mellua-plum);
+  border-radius: 3px;
+  background: #f2e8ee;
+  color: var(--mellua-plum);
+  font-size: .86rem;
+  font-weight: 730;
+}
+.mellua-save:hover { background: #e8d6e2; }
+.mellua-save:disabled { opacity: .7; cursor: wait; }
+.mellua-download-status { margin-top: 6px; color: var(--mellua-muted); font-size: .82rem; }
+.mellua-native {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(25px, 5vw, 68px);
+  align-items: start;
+  padding: clamp(28px, 4.8vw, 65px) 0 clamp(34px, 6vw, 80px);
+  border-top: 1px solid var(--mellua-rule);
+}
+.mellua-native h2, .mellua-footer h2 {
+  font: 500 clamp(1.9rem, 3.1vw, 3.4rem)/1.07 var(--mellua-serif);
+  letter-spacing: -.045em;
+  word-break: keep-all;
+}
+.mellua-native-copy > p { margin-top: 13px; max-width: 47ch; color: var(--mellua-muted); }
+.mellua-native-copy ol { display: grid; gap: 9px; padding-left: 1.4rem; margin-top: 17px; }
+.mellua-native-copy li::marker { color: var(--mellua-plum); font-weight: 780; }
+.mellua-native-copy .mellua-native-note { font-size: .88rem; }
+.mellua-native-copy .mellua-install, .mellua-footer .mellua-install { margin-top: 18px; }
+.mellua-native-photos { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(8px, 2.5vw, 27px); }
+.mellua-native-photos figure {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  background: #eee5e8;
+  padding: clamp(6px, 1.5vw, 16px);
+  text-align: center;
+}
+.mellua-native-photos a { display: block; width: min(100%, 224px); }
+.mellua-native-photos img { width: 100%; height: auto; border: 1px solid #766775; border-radius: 5px; }
+.mellua-native-photos figcaption { padding-top: 9px; font-size: .84rem; font-weight: 680; }
+.mellua-footer { background: #412b42; color: var(--mellua-paper); }
+.mellua-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 17px;
+  padding-block: 28px;
+}
+.mellua-footer h2 { font-size: clamp(1.55rem, 3vw, 2.6rem); }
+.mellua-footer .mellua-install { background: var(--mellua-paper); color: var(--mellua-plum); }
+.mellua-footer .mellua-install:hover { background: #eedee8; }
+.mellua-footer figure { flex: 0 0 auto; text-align: center; font-size: .75rem; }
+.mellua-footer img { width: 106px; height: auto; margin: 0 auto 6px; }
+@media (max-width: 1180px) {
+  .mellua-workbench { grid-template-columns: minmax(0, 1.12fr) minmax(165px, .88fr); }
+}
+@media (max-width: 940px) {
+  .mellua-mast, .mellua-hero, .mellua-native, .mellua-footer-inner { width: calc(100% - 40px); }
+  .mellua-hero { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 20px; }
+  .mellua-workbench { grid-template-columns: minmax(0,1fr); }
+  .mellua-photo { max-width: 376px; }
+  .mellua-controls { padding-top: 0; }
+}
+@media (max-width: 670px) {
+  .mellua-mast, .mellua-hero, .mellua-native, .mellua-footer-inner { width: calc(100% - 28px); }
+  .mellua-mast { min-height: 62px; }
+  .mellua-brand strong { font-size: 1.16rem; }
+  .mellua-brand img { width: 30px; height: 30px; }
+  .mellua-hero { display: block; padding-block: 20px 36px; }
+  .mellua-intro { padding-top: 0; margin-bottom: 23px; }
+  .mellua-intro .mellua-category { margin-bottom: 7px; }
+  .mellua-intro h1, :lang(ko) .mellua-intro h1 { font-size: clamp(2.22rem, 8vw, 4.2rem); }
+  .mellua-intro h1 + p { margin-top: 12px; }
+  .mellua-intro .mellua-install { margin-top: 14px; }
+  .mellua-intro .mellua-app-note { margin-top: 7px; }
+  .mellua-editor-head { padding-bottom: 9px; margin-bottom: 10px; }
+  .mellua-workbench { gap: 13px; }
+  .mellua-native { grid-template-columns: minmax(0,1fr); }
+  .mellua-footer img { width: 82px; }
+}
