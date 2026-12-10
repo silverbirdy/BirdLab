@@ -1,0 +1,282 @@
+main.shell:has(> .dreamcatcher-campaign) { width: 100%; max-width: none; }
+.dreamcatcher-campaign {
+  --dream-bg: #101717;
+  --dream-panel: #182222;
+  --dream-row: #1e2b2b;
+  --dream-ink: #f3ede2;
+  --dream-muted: #bfcbca;
+  --dream-line: #465856;
+  --dream-gold: #f4c579;
+  --dream-serif: "New York", "Iowan Old Style", Georgia, "AppleMyungjo", serif;
+  color: var(--dream-ink);
+  background: var(--dream-bg);
+  font: 1rem/1.5 system-ui, "Apple SD Gothic Neo", sans-serif;
+}
+.dreamcatcher-campaign [hidden] { display: none !important; }
+.dreamcatcher-campaign :where(h1, h2, h3, p, figure) { margin: 0; }
+.dreamcatcher-campaign :where(button, input) { font: inherit; }
+.dreamcatcher-campaign :where(button, summary) { cursor: pointer; }
+.dreamcatcher-campaign :where(a, button, input, summary):focus-visible { outline: 3px solid #f5cc88; outline-offset: 3px; }
+.dreamcatcher-mast, .dreamcatcher-hero, .dreamcatcher-proof, .dreamcatcher-footer-inner {
+  width: min(calc(100% - 80px), 1280px);
+  margin-inline: auto;
+}
+.dreamcatcher-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 73px;
+  border-bottom: 1px solid var(--dream-line);
+  gap: 8px;
+}
+.dreamcatcher-mast div, .dreamcatcher-mast nav { display: flex; align-items: center; gap: clamp(8px, 2vw, 24px); }
+.dreamcatcher-mast div { gap: 9px; }
+.dreamcatcher-mast img { border-radius: 8px; }
+.dreamcatcher-mast strong { font-size: 1.28rem; font-weight: 730; letter-spacing: -.048em; line-height: 1; }
+.dreamcatcher-mast nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 3px;
+  color: var(--dream-muted);
+  text-decoration: none;
+  font-size: .87rem;
+}
+.dreamcatcher-mast nav a:hover { text-decoration: underline; }
+.dreamcatcher-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.11fr) minmax(300px, .89fr);
+  gap: clamp(16px, 3vw, 38px);
+  align-items: stretch;
+  padding: clamp(26px, 5vw, 58px) 0 clamp(35px, 5.4vw, 73px);
+}
+.dreamcatcher-intro {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 505px;
+  background: #121b1c;
+  border: 1px solid #455756;
+  overflow: hidden;
+}
+.dreamcatcher-intro::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #101717f5 1%, #101717d5 37%, #1017174f 78%, #10171724);
+}
+.dreamcatcher-landscape {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% 48%;
+}
+.dreamcatcher-title { padding: clamp(18px, 4.25vw, 54px); }
+.dreamcatcher-title .dreamcatcher-kicker { font-size: .86rem; font-weight: 680; color: #f3cb91; }
+.dreamcatcher-title h1 {
+  margin-top: 13px;
+  font: 500 clamp(2.69rem, 4.9vw, 5.02rem)/.99 var(--dream-serif);
+  letter-spacing: -.055em;
+  word-break: keep-all;
+  text-wrap: initial;
+}
+.dreamcatcher-title h1 em { color: #f5cb8f; font-weight: inherit; }
+:lang(ko) .dreamcatcher-title h1 { line-height: 1.09; }
+:lang(ko) .dreamcatcher-title h1 em { font-style: normal; }
+.dreamcatcher-title h1 + p { max-width: 33ch; margin-top: 17px; color: #e0e8e7; font-size: clamp(1rem, 1.43vw, 1.14rem); }
+.dreamcatcher-install {
+  min-height: 48px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 7px 15px;
+  border: 1px solid #a3865d;
+  border-radius: 5px;
+  background: #1b2525;
+  color: #f9d7a1;
+  font-size: .92rem;
+  font-weight: 710;
+  text-decoration: none;
+  text-align: center;
+}
+.dreamcatcher-install:hover { background: #2c3a37; }
+.dreamcatcher-title .dreamcatcher-install { margin-top: 20px; }
+.dreamcatcher-mixer {
+  background: var(--dream-panel);
+  border: 1px solid #64736c;
+  border-top: 3px solid #9a7e52;
+  min-width: 0;
+  padding: clamp(13px, 2.6vw, 28px);
+  scroll-margin-top: 12px;
+}
+.dreamcatcher-mixer-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid var(--dream-line);
+  margin-bottom: 13px;
+  padding-bottom: 10px;
+}
+.dreamcatcher-mixer-heading h2 {
+  font-weight: 760;
+  font-size: clamp(1.25rem, 2.6vw, 1.9rem);
+  letter-spacing: -.036em;
+  text-wrap: initial;
+  line-height: 1.2;
+}
+.dreamcatcher-mixer-heading span { color: var(--dream-muted); font-size: .78rem; white-space: nowrap; }
+.dreamcatcher-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.dreamcatcher-controls button {
+  min-height: 48px;
+  padding: 6px clamp(9px, 1.6vw, 14px);
+  border: 1px solid #647974;
+  border-radius: 5px;
+  color: var(--dream-ink);
+  background: #233130;
+  font-weight: 730;
+  font-size: .84rem;
+}
+.dreamcatcher-controls button:disabled { opacity: .55; cursor: default; }
+.dreamcatcher-controls button:not(:disabled):hover { border-color: var(--dream-gold); }
+.dreamcatcher-controls .dreamcatcher-play { color: #211b13; background: var(--dream-gold); border-color: var(--dream-gold); }
+.dreamcatcher-controls .dreamcatcher-play:disabled { color: #332820; }
+.dreamcatcher-status {
+  color: var(--dream-muted);
+  min-height: 1.45em;
+  margin-top: 7px;
+  font-size: .8rem;
+  line-height: 1.45;
+}
+[data-dreamcatcher-phase="playing"] .dreamcatcher-status { color: #f7d6a3; }
+.dreamcatcher-tracks { display: grid; gap: 6px; margin-top: 12px; }
+.dreamcatcher-track {
+  min-width: 0;
+  padding: 7px 10px 3px;
+  border: 1px solid #405651;
+  border-radius: 4px;
+  background: var(--dream-row);
+}
+.dreamcatcher-track-heading, .dreamcatcher-track-heading > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.dreamcatcher-track-heading > div { justify-content: flex-start; }
+.dreamcatcher-track-heading h3 { font-size: .97rem; font-weight: 730; }
+.dreamcatcher-track-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border: 1px solid #778b84;
+  border-radius: 50%;
+  color: #dbd5bb;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+.dreamcatcher-toggle {
+  min-width: 52px;
+  min-height: 44px;
+  border: 1px solid #6c877c;
+  border-radius: 4px;
+  color: #f6debb;
+  background: #314039;
+  font-size: .81rem;
+  font-weight: 700;
+}
+.dreamcatcher-toggle[aria-pressed="false"] { color: #ccd2cb; background: #293333; }
+.dreamcatcher-toggle:hover { border-color: var(--dream-gold); }
+.dreamcatcher-track-volume {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  padding: 1px 2px 0;
+}
+.dreamcatcher-track-volume label, .dreamcatcher-track-volume output { color: #d4dfda; font-size: .78rem; }
+.dreamcatcher-track-volume output { font-variant-numeric: tabular-nums; }
+.dreamcatcher-track-volume input {
+  grid-column: 1 / -1;
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  accent-color: var(--dream-gold);
+  cursor: pointer;
+}
+.dreamcatcher-mixer-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--dream-line);
+  padding-top: 10px;
+  margin-top: 12px;
+}
+.dreamcatcher-mixer-footer p { color: var(--dream-muted); font-size: .77rem; max-width: 34ch; }
+.dreamcatcher-mixer-footer .dreamcatcher-install { font-size: .86rem; }
+.dreamcatcher-proof {
+  display: grid;
+  grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
+  align-items: center;
+  gap: clamp(23px, 5vw, 64px);
+  padding-block: clamp(32px, 6vw, 76px);
+  border-top: 1px solid var(--dream-line);
+}
+.dreamcatcher-proof h2, .dreamcatcher-footer h2 {
+  font: 500 clamp(1.96rem, 4vw, 3.42rem)/1.05 var(--dream-serif);
+  letter-spacing: -.05em;
+  word-break: keep-all;
+}
+.dreamcatcher-proof-copy > p { color: var(--dream-muted); max-width: 44ch; margin-top: 12px; }
+.dreamcatcher-proof-copy details { margin-top: 9px; color: #e0d8c4; }
+.dreamcatcher-proof-copy summary { width: fit-content; padding-block: 12px; min-height: 44px; font-size: .86rem; }
+.dreamcatcher-proof-copy details ul { margin-block: 0; padding-left: 22px; font-size: .84rem; }
+.dreamcatcher-proof-copy details a { color: #f6cc89; text-underline-offset: 3px; }
+.dreamcatcher-proof-frames { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(8px, 2vw, 19px); }
+.dreamcatcher-proof-frames figure {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  border: 1px solid var(--dream-line);
+  background: #1b2423;
+  padding: clamp(5px, 1.55vw, 17px);
+  text-align: center;
+}
+.dreamcatcher-proof-frames a { display: block; width: min(100%, 238px); }
+.dreamcatcher-proof-frames img { width: 100%; height: auto; border-radius: 6px; }
+.dreamcatcher-proof-frames figcaption { margin-top: 9px; font-size: .84rem; font-weight: 690; }
+.dreamcatcher-footer { background: #21312e; }
+.dreamcatcher-footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-block: 28px; }
+.dreamcatcher-footer h2 { font-size: clamp(1.6rem, 3.35vw, 2.7rem); }
+.dreamcatcher-footer .dreamcatcher-install { margin-top: 15px; }
+.dreamcatcher-footer figure { font-size: .75rem; text-align: center; flex: 0 0 auto; }
+.dreamcatcher-footer img { width: 98px; height: auto; margin-bottom: 4px; }
+@media (max-width: 1030px) {
+  .dreamcatcher-mast, .dreamcatcher-hero, .dreamcatcher-proof, .dreamcatcher-footer-inner { width: calc(100% - 43px); }
+  .dreamcatcher-hero { grid-template-columns: minmax(0, .93fr) minmax(280px, 1.07fr); }
+}
+@media (max-width: 710px) {
+  .dreamcatcher-mast, .dreamcatcher-hero, .dreamcatcher-proof, .dreamcatcher-footer-inner { width: calc(100% - 27px); }
+  .dreamcatcher-mast { min-height: 60px; }
+  .dreamcatcher-mast img { width: 30px; height: 30px; }
+  .dreamcatcher-mast strong { font-size: 1.13rem; }
+  .dreamcatcher-hero { display: block; padding-block: 14px 34px; }
+  .dreamcatcher-intro { min-height: 0; }
+  .dreamcatcher-title { padding: 16px; }
+  .dreamcatcher-title .dreamcatcher-kicker { font-size: .78rem; }
+  .dreamcatcher-title h1 { margin-top: 6px; font-size: clamp(2.29rem, 9vw, 4.2rem); }
+  .dreamcatcher-title h1 + p { margin-top: 9px; font-size: .96rem; }
+  .dreamcatcher-title .dreamcatcher-install { margin-top: 11px; }
+  .dreamcatcher-mixer { margin-top: 12px; }
+  .dreamcatcher-controls button { min-height: 44px; }
+  .dreamcatcher-proof { grid-template-columns: minmax(0, 1fr); }
+  .dreamcatcher-footer img { width: 78px; }
+}
