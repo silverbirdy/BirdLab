@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>동아리 토너먼트 대진표를 만들고 승자를 기록하는 법 | Bracket</title>
-<meta name="description" content="참가자 목록을 모아 대진표를 만들고, 끝난 경기의 승자를 다음 라운드로 올립니다.">
+<title>4팀 토너먼트 대진표 만들기 | Bracket</title>
+<meta name="description" content="예제의 준결승과 결승 점수를 바꾸고 우승팀을 확인하세요. 점수를 편집기로 가져가 참가 팀 이름을 바꿀 수 있습니다.">
 <link rel="canonical" href="https://birdlab.net/apps/bracket/">
 <link rel="alternate" hreflang="ko" href="https://birdlab.net/apps/bracket/">
 <link rel="alternate" hreflang="en" href="https://birdlab.net/apps/en/bracket/">
@@ -12,28 +12,77 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bracket">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="동아리 토너먼트 대진표를 만들고 승자를 기록하는 법 | Bracket">
-<meta property="og:description" content="참가자 목록을 모아 대진표를 만들고, 끝난 경기의 승자를 다음 라운드로 올립니다.">
+<meta property="og:title" content="4팀 토너먼트 대진표 만들기 | Bracket">
+<meta property="og:description" content="예제의 준결승과 결승 점수를 바꾸고 우승팀을 확인하세요. 점수를 편집기로 가져가 참가 팀 이름을 바꿀 수 있습니다.">
 <meta property="og:url" content="https://birdlab.net/apps/bracket/">
-<meta property="og:image" content="https://birdlab.net/apps/assets/share.png"><meta property="og:image:alt" content="동아리 토너먼트 대진표를 만들고 승자를 기록하는 법 | Bracket"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://birdlab.net/apps/assets/bracket-campaign-share-ko.jpg"><meta property="og:image:alt" content="4팀 토너먼트 대진표 만들기 | Bracket"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/apps/assets/site.css?v=dfc9fe965f38">
-<link rel="icon" href="/apps/assets/icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "동아리 토너먼트 대진표를 만들고 승자를 기록하는 법", "description": "참가자 목록을 모아 대진표를 만들고, 끝난 경기의 승자를 다음 라운드로 올립니다.", "inLanguage": "ko", "mainEntityOfPage": "https://birdlab.net/apps/bracket/", "about": {"@id": "https://birdlab.net/apps/bracket/#app"}, "author": {"@type": "Organization", "name": "BirdLab", "url": "https://birdlab.net/"}, "image": "https://birdlab.net/apps/assets/share.png"}, {"@type": ["SoftwareApplication", "WebApplication"], "@id": "https://birdlab.net/apps/bracket/#app", "name": "Bracket", "description": "참가자를 입력하고 토너먼트 경기의 승자를 기록합니다.", "url": "https://bracket.birdlab.net/ko/", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "publisher": {"@type": "Organization", "name": "BirdLab", "url": "https://birdlab.net/"}, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}}]}</script>
+<link rel="stylesheet" href="/apps/assets/tool_campaigns-48e7fae5148e.css?v=48e7fae5148e">
+<script defer src="/apps/assets/bracket-demo.js?v=a8ee391e45c0"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "4팀 토너먼트 대진표 만들기", "description": "예제의 준결승과 결승 점수를 바꾸고 우승팀을 확인하세요. 점수를 편집기로 가져가 참가 팀 이름을 바꿀 수 있습니다.", "inLanguage": "ko", "mainEntityOfPage": "https://birdlab.net/apps/bracket/", "about": {"@id": "https://birdlab.net/apps/bracket/#app"}, "author": {"@type": "Organization", "name": "BirdLab", "url": "https://birdlab.net/"}, "image": "https://birdlab.net/apps/assets/bracket-campaign-share-ko.jpg"}, {"@type": ["SoftwareApplication", "WebApplication"], "@id": "https://birdlab.net/apps/bracket/#app", "name": "Bracket", "description": "참가자를 입력하고 토너먼트 경기의 승자를 기록합니다.", "url": "https://bracket.birdlab.net/ko/", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "publisher": {"@type": "Organization", "name": "BirdLab", "url": "https://birdlab.net/"}, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
-<header class="site-header"><div class="shell bar">
-<a class="brand" href="/apps/bracket/">Bracket</a>
-<nav aria-label="주 메뉴">
-<a href="/apps/en/bracket/" lang="en" hreflang="en">English</a></nav>
-</div></header>
+<header class="site-header"><div class="shell bar"><a class="brand" href="/apps/bracket/">Bracket</a><nav aria-label="주 메뉴"><a href="/apps/en/bracket/" lang=en>English</a></nav></div></header>
 <main id="main" class="shell" tabindex="-1">
-<article class="detail"><div class="detail-top">
-<div><p class="eyebrow">Bracket</p><h1>동아리 토너먼트 대진표를 만들고 승자를 기록하는 법</h1>
-<p class="lead">참가자 목록을 모아 대진표를 만들고, 끝난 경기의 승자를 다음 라운드로 올립니다.</p><div class="actions"><a href="https://bracket.birdlab.net/ko/" class="primary">Bracket · 웹에서 열기</a><a href="#steps" class="secondary">사용 방법</a></div></div>
-</div><section class="steps" id="steps"><h2>사용 방법</h2><section><h3>참가자 이름을 먼저 정리하세요</h3><p>선수나 팀 이름을 한 줄에 하나씩 적습니다. 이름이 같은 팀은 소속이나 조 번호를 붙여 구분하세요.</p></section><section><h3>경기가 끝날 때마다 승자를 반영하세요</h3><p>대진표에서 해당 경기를 찾고 이긴 팀을 선택합니다. 다음 라운드에 표시된 이름을 확인한 뒤 다음 경기 결과를 입력하세요.</p></section>
-<div class="actions"><a href="https://bracket.birdlab.net/ko/" class="primary">Bracket · 웹에서 열기</a>
-</div></section>
+<article class="tool-campaign bracket-campaign">
+  <section class="bracket-intro">
+    <div>
+      <h1>4팀 대진표, 준결승부터 우승까지</h1>
+      <p>준결승 점수를 바꿔 보세요. 결승 진출팀이 달라지면 이전 결승 점수와 우승 기록이 지워집니다.</p>
+    </div>
+    <div class="bracket-start"><a class="tool-action bracket-start-link" href="https://bracket.birdlab.net/ko/single-elimination/4-teams/">편집기에서 팀 이름 바꾸기</a></div>
+  </section>
+  <section class="bracket-worked" aria-labelledby="bracket-worked-heading"
+    data-bracket-editor="https://bracket.birdlab.net/ko/single-elimination/4-teams/" data-bracket-title="주말 친선 대회"
+    data-change="결승 진출팀이 바뀌어 결승 점수와 우승 기록을 지웠습니다."
+    data-saved="점수를 반영했습니다."
+    data-reset="원본 예제로 돌아왔습니다."
+    data-error="점수는 0에서 99 사이의 서로 다른 정수로 입력하세요."
+    data-handoff-error="편집기를 열 수 없습니다. 아래에서 원본 예제를 열어 보세요.">
+    <h2 id="bracket-worked-heading">4팀 대진 예시</h2>
+    <div class="bracket-path">
+      <div class="bracket-semis"><div class="bracket-match" data-match="0-0"><h3>준결승 1</h3><ul><li class="bracket-winner"><span>팀 1</span><b>3</b></li><li class=""><span>팀 4</span><b>1</b></li></ul><button class="bracket-edit" type="button" aria-label="준결승 1 점수 입력" data-match-edit hidden>점수 수정</button></div><div class="bracket-match" data-match="0-1"><h3>준결승 2</h3><ul><li class="bracket-winner"><span>팀 2</span><b>2</b></li><li class=""><span>팀 3</span><b>0</b></li></ul><button class="bracket-edit" type="button" aria-label="준결승 2 점수 입력" data-match-edit hidden>점수 수정</button></div></div>
+      <div class="bracket-match" data-match="1-0"><h3>결승</h3><ul><li class=""><span>팀 1</span><b>1</b></li><li class="bracket-winner"><span>팀 2</span><b>2</b></li></ul><button class="bracket-edit" type="button" aria-label="결승 점수 입력" data-match-edit hidden>점수 수정</button></div>
+      <div class="bracket-champion">
+        <div class="bracket-trophy"><h3>우승</h3><strong>팀 2</strong><span>2–1</span></div>
+        <p class="bracket-pending" hidden>결승 점수 대기</p>
+      </div>
+    </div>
+    <p class="bracket-status" role="status" data-bracket-status></p>
+    <div class="bracket-board-actions" hidden>
+      <button class="tool-action" type="button" data-bracket-handoff hidden>이 점수로 편집기 열기</button>
+      <button class="bracket-reset" type="button" data-bracket-reset>예제 초기화</button>
+    </div>
+    <dialog class="bracket-score-dialog" aria-labelledby="bracket-score-title">
+      <form method="dialog" novalidate>
+        <h3 id="bracket-score-title"></h3>
+        <fieldset>
+          <legend>경기 점수</legend>
+          <label><span data-score-team></span><input data-score-input inputmode="numeric" maxlength="2" pattern="[0-9]{1,2}" required></label>
+          <label><span data-score-team></span><input data-score-input inputmode="numeric" maxlength="2" pattern="[0-9]{1,2}" required></label>
+        </fieldset>
+        <p role="status" data-score-error></p>
+        <div class="bracket-dialog-actions">
+          <button class="tool-action" type="submit">점수 반영</button>
+          <button class="bracket-reset" type="button" data-bracket-cancel>취소</button>
+        </div>
+      </form>
+    </dialog>
+    <details class="bracket-app-capture">
+      <summary>Bracket에서 저장한 대진표 보기</summary>
+      <figure class="tool-proof"><img src="/apps/assets/bracket-campaign-example.png" width="1380" height="850" alt="두 준결승 3대 1과 2대 0, 결승 1대 2, 우승팀 팀 2가 표시된 4팀 대진표" decoding="async"><figcaption>Bracket에서 PNG로 저장한 4팀 대진표.</figcaption></figure>
+    </details>
+    <a class="bracket-export" href="/apps/assets/bracket-campaign-example.png" download>원본 예시 PNG 받기</a>
+    <a class="bracket-export bracket-share" href="https://bracket.birdlab.net/ko/single-elimination/4-teams/#b=z.eJyNjzEKgzAUhq8i__yERDvlKiFD0UDFaqAmLhJw6Jihc-lQ6NAzFHoj9Q5tIAdw-h68j_f-f8IIwQlDddK1O2uICSxnEbbpNARAGHXv0tg1vbN6gCiZJ7Cc7zT5zpueYBsbc2B9fZf3LVs_j_X6zJYwb_cQbVPHbdubqjXOgmD1sRsgJLYwZ_yvRBaJZeIBKrY0l_godZQlcZVayIKYSjklp0J5_wOJ61oE">원본 예제를 편집기에서 열기</a>
+  </section>
+  <div class="bracket-notes">
+    <p><strong>토너먼트</strong> 한 번 지면 탈락하는 대회에 맞습니다.</p>
+    <p><strong>풀리그</strong> 모든 팀이 서로 한 번씩 만날 때 고르세요.</p>
+  </div>
+  <section class="tool-guide" id="steps" aria-labelledby="steps-heading"><div><h2 id="steps-heading">경기 시작 전과 후</h2></div><ol><li><h3>참가자 이름을 먼저 정리하세요</h3><p>선수나 팀 이름을 한 줄에 하나씩 적습니다. 이름이 같은 팀은 소속이나 조 번호를 붙여 구분하세요.</p></li><li><h3>경기가 끝날 때마다 승자를 반영하세요</h3><p>대진표에서 해당 경기를 찾고 이긴 팀을 선택합니다. 다음 라운드에 표시된 이름을 확인한 뒤 다음 경기 결과를 입력하세요.</p></li></ol></section>
+  <section class="tool-close"><div><h2>참가자 명단이 준비됐나요?</h2><p>입력 순서를 시드로 쓰거나 만들어진 목록을 섞을 수 있습니다.</p></div><a class="tool-action" href="https://bracket.birdlab.net/ko/single-elimination/4-teams/">내 팀으로 4팀 대진표 만들기</a></section>
 </article>
 </main>
 
