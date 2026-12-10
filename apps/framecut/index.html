@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FrameCut | 동영상에 자막을 만들고 바로 편집</title>
+<meta name="description" content="Android에서 영상 음성을 자동 자막으로 만들고, 문구와 시간 코드를 수정해 MP4 또는 SRT로 저장하세요. 웹에서 자막 편집 예제를 체험할 수 있습니다.">
+<link rel="canonical" href="https://birdlab.net/apps/framecut/">
+<link rel="alternate" hreflang="ko" href="https://birdlab.net/apps/framecut/">
+<link rel="alternate" hreflang="en" href="https://birdlab.net/apps/en/framecut/">
+<link rel="alternate" hreflang="x-default" href="https://birdlab.net/apps/framecut/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FrameCut">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="FrameCut | 동영상에 자막을 만들고 바로 편집">
+<meta property="og:description" content="Android에서 영상 음성을 자동 자막으로 만들고, 문구와 시간 코드를 수정해 MP4 또는 SRT로 저장하세요. 웹에서 자막 편집 예제를 체험할 수 있습니다.">
+<meta property="og:url" content="https://birdlab.net/apps/framecut/">
+<meta property="og:image" content="https://birdlab.net/apps/assets/android/framecut-campaign-share-ko.jpg"><meta property="og:image:alt" content="해안 영상 위의 FrameCut 홍보 배너."><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/apps/assets/site.css?v=dfc9fe965f38">
+<link rel="stylesheet" href="/apps/assets/framecut-6386105290bf.css"><script defer src="/apps/assets/framecut-demo-bbb55b15989c.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "FrameCut", "url": "https://birdlab.net/apps/framecut/", "description": "Android에서 영상 음성을 자동 자막으로 만들고, 문구와 시간 코드를 수정해 MP4 또는 SRT로 저장하세요. 웹에서 자막 편집 예제를 체험할 수 있습니다.", "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=net.birdlab.framecut&hl=ko&gl=KR", "screenshot": ["https://birdlab.net/apps/assets/android/framecut-ko-1.webp", "https://birdlab.net/apps/assets/android/framecut-ko-3.webp"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<main id="main" class="shell" tabindex="-1">
+<article class="framecut-campaign">
+  <header class="framecut-header">
+    <div><img src="/apps/assets/android/framecut-ko-icon.webp" width="32" height="32" alt=""><strong>FrameCut</strong></div>
+    <a href="/apps/en/framecut/" hreflang="en" lang="en">English</a>
+  </header>
+  <section class="framecut-hero">
+    <div class="framecut-intro">
+      <h1>영상에 맞춰 자막을 다듬으세요</h1>
+      <p>FrameCut에서 자동으로 만든 자막을 수정하고, 영상이나 SRT로 저장하세요.</p>
+      <a class="framecut-install" href="https://play.google.com/store/apps/details?id=net.birdlab.framecut&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dframecut">Google Play에서 설치</a>
+    </div>
+    <section class="framecut-editor" aria-label="해안 영상 자막 편집" data-framecut-demo data-duration="6826"
+      data-empty="SRT에 저장할 문구를 입력하세요." data-exported="지금 편집한 자막을 SRT로 저장했습니다.">
+      <h2>해안 영상 자막 편집</h2>
+      <div class="framecut-monitor">
+        <video controls preload="metadata" playsinline width="640" height="426" poster="/apps/assets/android/framecut-caption-poster.jpg">
+          <source src="/apps/assets/android/framecut-caption-clip-ko.mp4" type="video/mp4">
+        </video>
+        <span class="framecut-subtitle" data-frame-subtitle>안녕하세요? 프레임 컷은 내 기기에서 자동으로 자막을 만듭니다.</span>
+      </div>
+      <p class="framecut-demo-note">미리 만든 자막입니다. 시작 시간을 옮기거나 문구를 바꾼 뒤 SRT를 저장해 보세요.</p>
+      <div class="framecut-controls" data-frame-controls hidden>
+        <div class="framecut-cues" aria-label="편집할 자막 선택"><button type="button" data-frame-cue data-start="0" data-caption="안녕하세요? 프레임 컷은 내 기기에서 자동으로 자막을 만듭니다." aria-pressed="true">자막 1</button><button type="button" data-frame-cue data-start="4400" data-caption="오늘의 추억을 영상으로 남겨 보세요." aria-pressed="false">자막 2</button></div>
+        <label>자막 문구
+          <textarea rows="2" maxlength="120" data-frame-words>안녕하세요? 프레임 컷은 내 기기에서 자동으로 자막을 만듭니다.</textarea>
+        </label>
+        <label class="framecut-timing">시작 시간
+          <output data-frame-display>0.00 초</output>
+          <input type="range" step="50" data-frame-start>
+        </label>
+        <div class="framecut-save">
+          <button type="button" data-frame-download>SRT로 저장</button>
+          <span role="status" data-frame-status></span>
+        </div>
+      </div>
+    </section>
+  </section>
+  <section class="framecut-proof">
+    <div>
+      <h2>앱에서 음성을 자막으로</h2>
+      <p>첫 사용 시 음성 인식 모델을 내려받으면 기기에서 자막을 생성합니다. Android 10 이상 64비트 기기에서 사용할 수 있어요.</p>
+      <div class="framecut-handoff">
+        <a class="framecut-install" href="https://play.google.com/store/apps/details?id=net.birdlab.framecut&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dframecut">Google Play에서 설치</a>
+        <figure class="framecut-qr">
+          <img src="/apps/assets/android/framecut-play-ko.png" width="116" height="116" alt="" loading="lazy">
+          <figcaption>휴대폰으로 스캔</figcaption>
+        </figure>
+      </div>
+    </div>
+    <a class="framecut-native" href="/apps/assets/android/framecut-ko-1.webp">
+      <img src="/apps/assets/android/framecut-ko-1.webp" width="399" height="710" alt="실제 앱의 해안 영상 편집 화면" loading="lazy">
+      <span>실제 앱의 해안 영상 편집 화면 ↗</span>
+    </a>
+  </section>
+</article>
+</main>
+
+</body>
+</html>
