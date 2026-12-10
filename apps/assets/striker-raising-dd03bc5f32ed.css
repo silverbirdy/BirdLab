@@ -1,0 +1,109 @@
+.striker-page {
+  --turf: #93f28d;
+  --pitch-line: #c8e9ca;
+  --sideline: #2d5348;
+  --night: #08171a;
+  --ink: #f3f5e5;
+  --muted: #b9d1c7;
+  color: var(--ink);
+  background: var(--night);
+  font-family: "Pretendard Variable", Pretendard, Arial, sans-serif;
+}
+.striker-page [hidden] { display: none !important; }
+.striker-page :focus-visible { outline: 3px solid #ffce74; outline-offset: 3px; }
+.striker-header, .striker-opening, .striker-proof { padding-inline: clamp(14px, 4vw, 62px); width: min(100%, 1460px); margin-inline: auto; }
+.striker-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 63px; border-bottom: 1px solid var(--sideline);
+}
+.striker-header a { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); min-height: 44px; font-weight: 700; }
+.striker-brand img { border-radius: 5px; }
+.striker-opening {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(18px, 2.6vw, 37px);
+  padding-top: clamp(14px, 3vw, 38px); padding-bottom: clamp(40px, 6vw, 80px);
+}
+.striker-hero {
+  align-self: stretch; display: grid; align-content: end; position: relative; isolation: isolate;
+  padding: clamp(20px, 3vw, 46px); overflow: hidden; min-height: 510px; background: #102b25; border: 1px solid var(--sideline);
+}
+.striker-hero > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 55% 43%; }
+.striker-hero::before { content:""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg,#071718 4%,#071718f0 21%,#0919166b 60%,#09191622 86%); }
+.striker-hero > div { min-width: 0; }
+.striker-hero h1, .striker-proof h2 { color: var(--ink); font-family: "Barlow Condensed", "Arial Narrow", Pretendard, sans-serif; font-size: clamp(43px, 5.4vw, 90px); line-height: .99; letter-spacing: -.042em; margin: 0; font-weight: 800; text-wrap: balance; }
+.striker-hero p { max-width: 32ch; color: var(--ink); margin: 16px 0 22px; font-size: clamp(15px, 1.6vw, 20px); line-height: 1.5; }
+.striker-install {
+  display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 8px 17px; color: #0b2316;
+  background: var(--turf); text-decoration: none; font-weight: 800; border-radius: 4px;
+}
+.striker-install:hover { background: #bcffad; color: #0b2316; }
+.striker-practice { padding: clamp(12px, 2.8vw, 30px); min-width: 0; background: #102427; border: 1px solid var(--sideline); }
+.striker-drill-head { display:flex; align-items: end; justify-content: space-between; gap: 10px; padding-bottom: 12px; }
+.striker-drill-head p { margin: 0 0 4px; font-size: .79rem; font-weight: 700; letter-spacing: .04em; color: var(--turf); }
+.striker-drill-head h2 { margin: 0; font-size: clamp(22px, 3vw, 37px); letter-spacing: -.035em; line-height: 1; font-weight: 800; color: var(--ink); }
+.striker-drill-head a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--muted); font-size: .86rem; white-space: nowrap; }
+.striker-goal {
+  position: relative; display: grid; place-items: center;
+  min-height: clamp(165px, 22vw, 285px); padding: 14px 12%; background: #174b38 url("/apps/assets/android/striker-raising-campaign-field.webp") center/cover; isolation:isolate;
+}
+.striker-goal::before { position: absolute; inset: 0; content: ""; background: #081b1b46; z-index: -1; }
+.striker-net {
+  display: grid; grid-template: repeat(3, minmax(44px, 1fr)) / repeat(3, minmax(44px, 1fr)); width: 100%; height: 100%;
+  border: 3px solid var(--pitch-line); border-bottom-width: 2px;
+  box-shadow: 0 8px 20px #051710a6;
+  background: #0f3e2f70 repeating-linear-gradient(90deg, transparent 0 calc(12.5% - 1px), #d4fae25a calc(12.5% - 1px) 12.5%);
+}
+.striker-net button {
+  display: grid; place-items: center; margin: 0; padding: 0; min-height: 44px; border: 0; border-bottom: 1px solid #d1e8d773;
+  background: transparent; border-radius: 0; color: var(--ink); cursor: pointer; touch-action: manipulation;
+}
+.striker-net button:nth-child(n+7) { border-bottom: 0; }
+.striker-net button span { width: 15px; height: 15px; border: 2px solid #dfffe1; border-radius: 50%; box-shadow: 0 0 0 2px #14372d; }
+.striker-net button[aria-pressed="true"] span { width: 25px; height: 25px; border: 3px solid var(--turf); background: #163d2f; box-shadow: inset 0 0 0 4px #163d2f, inset 0 0 0 17px var(--turf); }
+.striker-net button:not(:disabled):hover { background: #c7eed636; }
+.striker-net button:disabled { opacity: .75; cursor: default; }
+.striker-meter-label { display: flex; align-items: center; justify-content: space-between; color: var(--muted); margin-top: 14px; font-size: .87rem; font-weight: 700; }
+.striker-meter-label output { color: var(--ink); font-variant-numeric: tabular-nums; }
+.striker-track { height: 13px; margin-top: 7px; position: relative; background: #2b4344; border-radius: 2px; }
+.striker-track div { position:absolute; inset: 0 auto 0 0; width: var(--striker-meter, 0%); background: #f5e5b3; border-radius: 2px; }
+.striker-track span { position:absolute; inset: 0 auto 0 65.5%; width: 13%; background: #75f98d70; border-inline: 1px solid #92ffac; }
+.striker-practice[data-phase="approach"] .striker-track span { left: 83.5%; width: 9%; }
+.striker-instructions { min-height: 2.7em; margin: 8px 0; font-size: .91rem; line-height: 1.35; color: var(--ink); }
+.striker-buttons { display: flex; align-items: stretch; gap: 8px; }
+.striker-buttons button {
+  min-height: 48px; padding: 6px 12px; margin: 0; font: inherit; font-weight: 800; color: var(--ink);
+  border: 1px solid #7b9d8f; border-radius: 4px; background: #142c2e; cursor: pointer; user-select: none; touch-action: none;
+}
+.striker-buttons [data-striker-shot] { flex: 1; background: var(--turf); color: #0b2316; border: 0; }
+.striker-buttons [aria-disabled="true"] { background: #29433c; color: var(--ink); cursor: default; }
+.striker-buttons [data-striker-reset] { touch-action: manipulation; }
+.striker-result { margin: 9px 0 0; display:flex; gap: 5px 12px; flex-wrap: wrap; color: var(--turf); font-size: .86rem; }
+.striker-result b { color: var(--ink); padding-left: 2px; }
+.striker-scope { margin: 12px 0 0; font-size: .87rem; color: var(--muted); line-height: 1.44; }
+.striker-proof { padding-bottom: 55px; }
+.striker-proof header { border-top: 1px solid var(--sideline); padding-top: 26px; }
+.striker-proof h2 { font-size: clamp(34px, 4vw, 62px); }
+.striker-proof header p, .striker-proof figcaption p { line-height: 1.5; color: var(--muted); }
+.striker-screens { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(10px,2vw,28px); }
+.striker-screens figure, .striker-handoff figure { margin: 0; }
+.striker-screens figure { background: #102427; border: 1px solid var(--sideline); padding: 12px; }
+.striker-screens img { display: block; width: min(100%, 305px); height: auto; margin: 0 auto; }
+.striker-screens h3 { color: var(--ink); font-size: clamp(16px,2vw,24px); margin-bottom: 0; }
+.striker-screens p { margin: 8px 0 0; font-size: .9rem; }
+.striker-handoff { display: flex; align-items: center; justify-content: space-between; gap: 14px; border-top: 1px solid var(--sideline); margin-top: 24px; padding-top: 24px; }
+.striker-handoff .striker-install { margin-top: 12px; }
+.striker-handoff img { width: 80px; height: 80px; padding: 2px; background: white; }
+.striker-handoff figcaption { font-size: .72rem; color: var(--muted); }
+@media (max-width: 700px) {
+  .striker-header { min-height: 50px; }
+  .striker-opening { padding-top: 8px; grid-template-columns: minmax(0,1fr); gap: 9px; }
+  .striker-hero { min-height: 0; padding: 21px 11px 15px; }
+  .striker-hero::before { background: linear-gradient(90deg,#071718fa 3%,#071718b0 48%,#07171836 100%); }
+  .striker-hero > img { object-position: 57% 42%; }
+  .striker-hero h1 { max-width: 12ch; font-size: clamp(36px, 9vw, 52px); }
+  .striker-hero p { margin: 8px 0 12px; max-width: 27ch; font-size: .88rem; }
+  .striker-practice { padding: 9px; }
+  .striker-drill-head { padding-bottom: 6px; }
+  .striker-instructions { min-height: 2.55em; margin-block: 6px; font-size: .88rem; }
+  .striker-scope { font-size: .79rem; }
+  .striker-meter-label { margin-top: 8px; }
+  .striker-proof figcaption p { font-size: .82rem; }
+}
