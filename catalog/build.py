@@ -71,7 +71,7 @@ def asset_url(name):
     return f"/apps/assets/{name}?v={version}"
 
 
-def render(lang, slug, title, description, body, structured, extra_script=""):
+def render(lang, slug, name, title, description, body, structured, extra_script=""):
     ui = COPY[lang]
     location = path_for(lang, slug)
     if location in PAGES:
@@ -95,7 +95,6 @@ def render(lang, slug, title, description, body, structured, extra_script=""):
     schema = json.dumps(
         {"@context": "https://schema.org", "@graph": structured}, ensure_ascii=False
     ).replace("<", "\\u003c")
-    current_page = ' aria-current="page"' if not slug else ""
     doc = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -105,7 +104,7 @@ def render(lang, slug, title, description, body, structured, extra_script=""):
 <meta name="description" content="{escape(description, quote=True)}">
 <link rel="canonical" href="{canonical}">
 {alternatives}<meta property="og:type" content="website">
-<meta property="og:site_name" content="BirdLab">
+<meta property="og:site_name" content="{escape(name, quote=True)}">
 <meta property="og:locale" content="{lang}_{'KR' if lang == 'ko' else 'US'}">
 <meta property="og:title" content="{escape(title, quote=True)}">
 <meta property="og:description" content="{escape(description, quote=True)}">
@@ -118,14 +117,12 @@ def render(lang, slug, title, description, body, structured, extra_script=""):
 <body>
 <a class="skip" href="#main">{ui['skip']}</a>
 <header class="site-header"><div class="shell bar">
-<a class="brand" href="/">BirdLab</a>
-<nav aria-label="{ui['nav']}">{anchor(BASE[lang], ui['directory'], current_page)}
+<a class="brand" href="{location}">{escape(name)}</a>
+<nav aria-label="{ui['nav']}">
 {anchor(alternate, ui['other'], f' lang="{other}" hreflang="{other}"')}</nav>
 </div></header>
 <main id="main" class="shell" tabindex="-1">{body}</main>
-<footer class="shell site-footer"><div class="bar"><small>© BirdLab · Seoul</small>
-<nav class="footer-links" aria-label="{ui['support']}">{anchor('/', ui['home'])}
-{anchor('mailto:hello@birdlab.net', ui['support'])}</nav></div></footer>
+
 </body>
 </html>
 """
@@ -141,101 +138,8 @@ def play_link(url, slug):
     return url + "&referrer=" + attribution
 
 
-def row(name, description, cta=None, lang=None, level="h3"):
-    language = f' lang="{lang}"' if lang else ""
-    return (f'<li data-app-entry><div{language}><{level} class="row-title">{escape(name)}</{level}>'
-            f'<p>{escape(description)}</p></div>{cta or ""}</li>')
-
-
-def directory(lang, web, android, toss, featured, guides):
-    ui = COPY[lang]
-    platform_links = "".join(anchor("#" + key, ui[key]) for key in ("web", "android", "toss", "guides"))
-    previews = "".join(
-        f'<a class="preview" href="{path_for(lang, slug)}" aria-label="{app["name"]} · {app[lang]["label"]}">'
-        f'<img src="/apps/assets/{app["media"][0]}" width="{app["media"][1]}" height="{app["media"][2]}" '
-        f'alt="{escape(app[lang]["alt"], quote=True)}" decoding="async"><span>{app["name"]} · {app[lang]["label"]}</span></a>'
-        for slug, app in featured.items()
-    )
-    web_rows = "".join(row(
-        f"{app['name']} · {app[lang][0]}", app[lang][1],
-        anchor(app_url(app, lang), ui["open"], f' aria-label="{app["name"]} · {ui["open"]}"')
-    ) for app in web)
-    guide_rows = "".join(row(
-        guide[lang]["heading"], guide[lang]["description"],
-        anchor(path_for(lang, guide["slug"]), ui["guide"],
-               f' aria-label="{escape(guide[lang]["heading"], quote=True)} · {ui["guide"]}"')
-    ) for guide in guides)
-    guide_rows += "".join(row(
-        app[lang]["heading"], app[lang]["intro"],
-        anchor(path_for(lang, slug), ui["guide"],
-               f' aria-label="{app["name"]} · {ui["guide"]}"')
-    ) for slug, app in featured.items())
-    android_rows = []
-    for app in android:
-        entry = app.get(lang)
-        if not entry:
-            continue
-        slug = app["slug"]
-        name = escape(entry["name"], quote=True)
-        link = anchor(play_link(entry["url"], slug), ui["store"], f' aria-label="{name} · {ui["store"]}"')
-        if slug in featured:
-            guide = anchor(path_for(lang, slug), ui["guide"], f' aria-label="{name} · {ui["guide"]}"')
-            link = f'<span class="row-links">{guide}{link}</span>'
-        android_rows.append(row(entry["name"], entry["description"], link, entry.get("language")))
-    toss_groups = []
-    for category, translation in GROUPS.items():
-        items = []
-        for app in toss:
-            if app["category"] != category:
-                continue
-            name = escape(app["name"], quote=True)
-            if app.get("url"):
-                link = anchor(app["url"], ui["toss_open"], f' aria-label="{name} · {ui["toss_open"]}"')
-                if app.get("guide"):
-                    guide_link = anchor(path_for(lang, app["slug"]), ui["guide"], f' aria-label="{name} · {ui["guide"]}"')
-                    link = f'<span class="row-links">{guide_link}{link}</span>'
-            else:
-                link = (f'<button class="copy-name" type="button" hidden data-copy="{name}" '
-                        f'aria-label="{name} · {ui["copy"]}">{ui["copy"]}</button>')
-            items.append(row(app["name"], app["description"], link, "ko", "p"))
-        if items:
-            toss_groups.append(f'<div data-app-list><h3 class="group-label">{category if lang == "ko" else translation}</h3>'
-                               f'<ul class="rows">{"".join(items)}</ul></div>')
-    content = f"""
-<section class="hero">
-<div class="hero-copy"><h1>{ui['headline']}</h1><p class="lead">{ui['description']}</p>
-<nav class="jump" aria-label="{ui['jump']}">{platform_links}</nav>
-<form class="app-search" role="search" data-app-search data-results="{ui['results']}"
-data-empty="{ui['empty']}" hidden>
-<label for="app-query">{ui['search']}</label>
-<div class="search-controls"><input id="app-query" type="search" autocomplete="off">
-<button type="reset" hidden>{ui['reset']}</button></div>
-<p role="status"></p>
-</form></div>
-<div class="hero-visual">{previews}</div>
-</section>
-<section class="directory" id="web" data-app-list><header><h2>{ui['web']}</h2><p>{ui['web_intro']}</p></header>
-<ul class="rows">{web_rows}</ul></section>
-<section class="directory" id="guides" data-app-list><header><h2>{ui['guides']}</h2></header>
-<ul class="rows">{guide_rows}</ul></section>
-<section class="directory" id="android" data-app-list><header><h2>{ui['android']}</h2><p>{ui['android_intro']}</p></header>
-<ul class="rows">{"".join(android_rows)}</ul></section>
-<section class="directory" id="toss" data-app-list><header><h2>{ui['toss']}</h2><p>{ui['toss_intro']}</p></header>
-<div class="groups">{"".join(toss_groups)}</div>
-<p class="visually-hidden" id="copy-status" role="status" data-done="{ui['copied']}" data-error="{ui['copy_error']}"></p></section>
-"""
-    organization = {"@type": "Organization", "@id": ORIGIN + "/#birdlab", "name": "BirdLab", "url": ORIGIN + "/"}
-    schema = {"@type": "CollectionPage", "name": ui["headline"], "inLanguage": lang,
-              "url": ORIGIN + BASE[lang], "publisher": {"@id": organization["@id"]}}
-    render(lang, "", "BirdLab Apps | Web tools and Android apps" if lang == "en" else ui["headline"], ui["description"],
-           content, [organization, schema], f'<script defer src="{asset_url("filter.js")}"></script>\n')
-
-
 def detail(lang, slug, name, title, description, sections, url, media=None, alt="", site=None, product_url=None, product_description=None, toss_app=False):
     ui = COPY[lang]
-    crumbs = [(BASE[lang], ui["directory"]), (path_for(lang, slug), name)]
-    crumb_html = (f'<nav aria-label="{ui["crumb"]}"><ol class="crumbs"><li>'
-                  f'{anchor(*crumbs[0])}</li><li aria-current="page">{escape(name)}</li></ol></nav>')
     image = ""
     if media:
         file, width, height = media
@@ -254,12 +158,12 @@ def detail(lang, slug, name, title, description, sections, url, media=None, alt=
         actions += anchor(site, ui["site"], ' class="secondary"')
     actions += anchor("#steps", ui["start"], ' class="secondary"')
     content = f"""
-{crumb_html}<article class="detail"><div class="detail-top">
+<article class="detail"><div class="detail-top">
 <div><p class="eyebrow">{escape(name)}</p><h1>{escape(title)}</h1>
 <p class="lead">{escape(description)}</p><div class="actions">{actions}</div></div>
 {image}</div><section class="steps" id="steps"><h2>{ui['start']}</h2>{steps}
 <div class="actions">{anchor(url, primary_label, ' class="primary"')}
-{anchor(BASE[lang] + '#guides', ui['more'], ' class="secondary"')}</div></section>
+</div></section>
 </article>
 """
     if slug == "point-farm":
@@ -277,7 +181,7 @@ def detail(lang, slug, name, title, description, sections, url, media=None, alt=
         policy_label = "개인정보·이용 안내" if lang == "ko" else "Privacy information"
         open_app = anchor(url, ui["toss_open"], ' class="primary"')
         content = f"""
-{crumb_html}<article class="farm-page">
+<article class="farm-page">
 <section class="farm-hero">
 <div><p class="eyebrow">{platform}</p>
 <h1 lang="ko">{escape(name)}</h1><p class="farm-subtitle">{escape(title)}</p>
@@ -317,13 +221,8 @@ alt="{screen_alt}" loading="lazy" decoding="async"><figcaption>{caption}</figcap
                "inLanguage": lang, "mainEntityOfPage": canonical, "about": {"@id": application["@id"]},
                "author": application["publisher"],
                "image": ORIGIN + ("/apps/assets/point-farm-share.jpg" if slug == "point-farm" else "/apps/assets/share.png")}
-    breadcrumb = {"@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": i, "name": label, "item": ORIGIN + path}
-        for i, (path, label) in enumerate(crumbs, start=1)
-    ]}
-    page_title = f"{name} | {title}" if toss_app else f"{title} | {name} · BirdLab"
-    render(lang, slug, page_title, description, content,
-           [article, application, breadcrumb])
+    page_title = f"{name} | {title}" if toss_app else f"{title} | {name}"
+    render(lang, slug, name, page_title, description, content, [article, application])
 
 
 def main():
@@ -342,7 +241,6 @@ def main():
     web_apps = {app["slug"]: app for app in web}
     android_apps = {app["slug"]: app for app in android}
     for lang in LANGS:
-        directory(lang, web, android, toss, featured, guides)
         for guide in guides:
             slug = guide["slug"]
             copy = guide[lang]
@@ -372,7 +270,7 @@ def main():
             target = ROOT / "apps" / "assets" / file.name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(file, target)
-    for asset in ("site.css", "farm.css", "filter.js"):
+    for asset in ("site.css", "farm.css"):
         shutil.copyfile(SOURCE / asset, ROOT / "apps" / "assets" / asset)
     sitemap = "".join(f"  <url><loc>{ORIGIN}{path}</loc></url>\n" for path in ["/", *sorted(PAGES)])
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
