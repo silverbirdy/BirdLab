@@ -1,0 +1,184 @@
+:root:has(.hanja-campaign) { color-scheme: light; background: #f6f3eb; }
+body:has(.hanja-campaign) { margin: 0; background: #f6f3eb; color: #2d261e; }
+body:has(.hanja-campaign) #main { width: 100%; max-width: none; }
+.hanja-campaign {
+  --paper: #f6f3eb;
+  --ink: #2d261e;
+  --muted: #5e5447;
+  --rule: #bfb2a0;
+  --rust: #873b32;
+  --serif: Iowan Old Style, Palatino Linotype, Georgia, AppleMyungjo, Batang, "Noto Serif CJK KR", serif;
+}
+.hanja-campaign *,
+.hanja-campaign *::before,
+.hanja-campaign *::after { box-sizing: border-box; }
+.hanja-campaign [hidden] { display: none !important; }
+.hanja-campaign :focus-visible { outline: 3px solid #8a422e; outline-offset: 4px; }
+.hanja-width { width: min(1140px, calc(100% - clamp(32px, 8vw, 110px))); margin-inline: auto; }
+.hanja-mast { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--ink); }
+.hanja-mast div, .hanja-mast nav { display: flex; align-items: center; gap: clamp(7px, 1.5vw, 14px); min-width: 0; }
+.hanja-mast img { display: block; border-radius: 5px; }
+.hanja-mast strong { font: 750 clamp(1.13rem, 2.9vw, 1.55rem)/1.1 var(--serif); letter-spacing: -.038em; white-space: nowrap; }
+.hanja-mast a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: .83rem;
+  font-weight: 650;
+  white-space: nowrap;
+  text-underline-offset: .28em;
+}
+.hanja-studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(330px, .93fr);
+  gap: clamp(36px, 7vw, 102px);
+  align-items: center;
+  padding-block: clamp(40px, 6vw, 85px) 38px;
+}
+.hanja-intro h1 {
+  margin: 0;
+  max-width: 10ch;
+  font: 700 clamp(3.5rem, 7vw, 7rem)/.92 var(--serif);
+  letter-spacing: -.075em;
+  text-wrap: balance;
+}
+.hanja-intro h1::after { content: ""; display: block; width: 54px; height: 2px; margin-top: .27em; background: var(--rust); }
+html[lang=ko] .hanja-intro h1 {
+  max-width: 6.3em;
+  font-size: clamp(3.2rem, 6.45vw, 6rem);
+  line-height: 1.045;
+  letter-spacing: -.09em;
+  word-break: keep-all;
+}
+.hanja-lead, .hanja-app > div > p {
+  max-width: 46ch;
+  font-size: clamp(1rem, 1.86vw, 1.18rem);
+  line-height: 1.57;
+  color: var(--muted);
+  margin-block: .95rem 0;
+  word-break: keep-all;
+}
+.hanja-campaign .hanja-primary, .hanja-campaign .hanja-store {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 46px;
+  padding: .58em .75em;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  color: #fff7e9;
+  background: var(--ink);
+  text-decoration: none;
+  font-weight: 750;
+}
+.hanja-campaign .hanja-store { color: var(--ink); background: #fcf8ee; }
+.hanja-campaign .hanja-primary:hover { background: #593d2c; }
+.hanja-campaign .hanja-store:hover { background: #efe5d4; }
+.hanja-store::after { content: "↗" / ""; margin-left: .5rem; }
+.hanja-intro .hanja-primary { margin: 20px 10px 0 0; }
+.hanja-intro .hanja-store { margin-top: 20px; }
+.hanja-market { color: var(--rust); font-size: .86rem; line-height: 1.45; font-weight: 660; margin-block: 8px 0; max-width: 52ch; }
+.hanja-intro .hanja-market { margin-top: 14px; }
+.hanja-market + .hanja-store { margin-top: 8px; }
+.hanja-practice {
+  position: relative;
+  min-width: 0;
+  align-self: start;
+  padding: clamp(13px, 3vw, 26px);
+  background: #ebe0ce;
+  border: 1px solid #bca991;
+  box-shadow: 7px 8px 0 #e1d5c3;
+  scroll-margin-top: 20px;
+}
+.hanja-lesson-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-bottom: 12px; }
+.hanja-lesson-head h2 { margin: 0; font: 700 clamp(1.4rem, 3vw, 2rem)/1 var(--serif); }
+.hanja-lesson-head p { margin-top: 3px; color: var(--muted); font-size: .84rem; }
+.hanja-lesson-head > span { align-self: end; font-size: .84rem; font-weight: 730; color: var(--rust); white-space: nowrap; }
+.hanja-paper {
+  isolation: isolate;
+  position: relative;
+  aspect-ratio: 1;
+  display: grid;
+  align-items: stretch;
+  justify-items: stretch;
+  border: 1px solid #b2a38c;
+  background:
+    linear-gradient(45deg, transparent 49.8%, #d8ccaf 50%, transparent 50.22%),
+    linear-gradient(-45deg, transparent 49.8%, #d8ccaf 50%, transparent 50.22%),
+    linear-gradient(90deg, transparent 49.8%, #d8ccaf 50%, transparent 50.22%),
+    linear-gradient(0deg, transparent 49.8%, #d8ccaf 50%, transparent 50.22%),
+    url("/apps/assets/android/hanja-campaign-paper.webp") repeat, #fffbef;
+}
+.hanja-model-fallback { text-align: center; align-self: center; color: #665848; font: 700 clamp(7rem, 20vw, 16rem)/1 var(--serif); }
+.hanja-paper canvas { display: block; width: 100%; height: auto; touch-action: none; cursor: crosshair; }
+.hanja-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin: 8px 0 0; padding: 0; list-style: none; }
+.hanja-steps li { display: flex; align-items: center; justify-content: center; gap: .24em; min-width: 0; border: 1px solid #b5a78f; background: #faf1de; color: var(--muted); font-size: .76rem; font-weight: 670; }
+.hanja-steps canvas { display: block; width: min(70%, 44px); height: auto; }
+.hanja-steps .hanja-step-current { border-color: var(--rust); color: var(--rust); box-shadow: inset 0 0 0 1px var(--rust); }
+.hanja-steps .hanja-step-done { background: #e1d8c7; }
+.hanja-practice-controls { margin-top: 12px; }
+.hanja-practice-controls p { color: var(--muted); font-size: .87rem; line-height: 1.45; margin-bottom: 7px; }
+.hanja-actions, .hanja-handoff { display: flex; align-items: center; gap: 5px 9px; flex-wrap: wrap; }
+.hanja-actions button {
+  min-height: 44px;
+  border: 1px solid #83745d;
+  border-radius: 2px;
+  padding: .33em .68em;
+  background: #fcf8ee;
+  color: var(--ink);
+  font-size: .88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.hanja-actions button:hover:not(:disabled) { background: #f3e3c9; }
+.hanja-actions button:disabled { opacity: .54; cursor: default; }
+.hanja-status { min-height: 1.3em; margin-block: 7px 0; color: var(--rust); font-size: .87rem; font-weight: 680; line-height: 1.4; }
+.hanja-result { margin-top: 10px; padding: 11px 12px; border: 1px solid #ac7b60; background: #f8ecdb; }
+.hanja-result h3 { margin: 0 0 3px; font: 700 clamp(1.28rem, 2.5vw, 1.68rem)/1.1 var(--serif); }
+.hanja-result .hanja-store { margin-top: 8px; }
+.hanja-credit { padding-bottom: 24px; border-bottom: 1px solid var(--rule); color: var(--muted); font-size: .88rem; line-height: 1.45; }
+.hanja-credit details { margin-top: 5px; }
+.hanja-credit details summary { min-height: 44px; width: fit-content; padding-block: 12px; color: var(--ink); font-weight: 680; text-decoration: underline; text-underline-offset: .24em; cursor: pointer; }
+.hanja-credit details p { max-width: 69ch; }
+.hanja-credit details ul { margin-block: 8px; padding-inline-start: 17px; }
+.hanja-credit a { color: var(--rust); }
+.hanja-app {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, .96fr);
+  gap: clamp(18px, 7vw, 95px);
+  align-items: start;
+  padding-block: clamp(40px, 8vw, 90px);
+  scroll-margin-top: 18px;
+}
+.hanja-app h2 {
+  margin: 0;
+  font: 700 clamp(2.1rem, 4.8vw, 4rem)/1.02 var(--serif);
+  letter-spacing: -.066em;
+  text-wrap: balance;
+}
+html[lang=ko] .hanja-app h2 { word-break: keep-all; line-height: 1.12; }
+.hanja-app > div > p.hanja-market { color: var(--rust); font-size: .86rem; }
+.hanja-handoff { gap: 18px; margin-top: 17px; }
+.hanja-qr { margin: 0; text-align: center; font-size: .76rem; color: var(--muted); }
+.hanja-qr img { display: block; width: 88px; height: auto; margin: 0 auto 5px; }
+.hanja-native { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; gap: 12px; }
+.hanja-native figure { min-width: 0; margin: 0; }
+.hanja-native img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.hanja-native figcaption { color: var(--muted); font-size: .8rem; margin-top: 6px; text-align: center; }
+@media(max-width: 760px) {
+  .hanja-mast { min-height: 58px; }
+  .hanja-mast img { width: 28px; height: 28px; }
+  .hanja-studio { grid-template-columns: minmax(0, 1fr); padding-block: 30px 25px; gap: 26px; }
+  .hanja-intro h1 { max-width: 15ch; font-size: clamp(2.88rem, 10.8vw, 4.65rem); }
+  html[lang=ko] .hanja-intro h1 { max-width: 11em; font-size: clamp(2.35rem, 8.3vw, 4rem); }
+  .hanja-intro .hanja-primary, .hanja-intro .hanja-store { margin-top: 15px; }
+  .hanja-intro .hanja-market + .hanja-store { margin-top: 7px; }
+  .hanja-practice { width: min(100% - 7px, 470px); }
+  .hanja-app { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+}
+@media(max-width: 530px) {
+  .hanja-qr { display: none; }
+  .hanja-mast a { font-size: .8rem; }
+}
