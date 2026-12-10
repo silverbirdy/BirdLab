@@ -1,0 +1,118 @@
+.panelora-campaign {
+  --panelora-ink:#191a28;
+  --panelora-paper:#fff3da;
+  --panelora-amber:#ffcc81;
+  --panelora-muted:#d5cbbb;
+  --panelora-rule:#ffffff24;
+  max-width:80rem;
+  margin-inline:auto;
+  background:var(--panelora-ink);
+  color:var(--panelora-paper);
+}
+.panelora-campaign [hidden] { display:none !important; }
+.panelora-campaign a { color:inherit; }
+.panelora-header,.panelora-hero,.panelora-proof { padding-inline:clamp(1rem,5vw,4.6rem); }
+.panelora-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  min-height:3.4rem;
+  border-block-end:1px solid var(--panelora-rule);
+}
+.panelora-header div { display:flex; align-items:center; gap:.55rem; }
+.panelora-header img { border-radius:.4rem; }
+.panelora-header a { font-size:.86rem; text-underline-offset:.23em; }
+.panelora-hero {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);
+  align-items:center;
+  gap:clamp(1.35rem,5vw,5rem);
+  padding-block:clamp(1.05rem,4vw,3.3rem);
+  background:radial-gradient(ellipse at 75% 55%,#34243a,var(--panelora-ink) 73%);
+}
+.panelora-intro h1,.panelora-proof h2 {
+  font-weight:680;
+  line-height:1.08;
+  letter-spacing:-.047em;
+  text-wrap:balance;
+  margin:0;
+}
+.panelora-intro h1 { font-size:clamp(2rem,5.9vw,5.6rem); }
+.panelora-campaign:lang(en) :is(h1,h2) { font-family:Georgia,serif; font-weight:700; }
+.panelora-intro p,.panelora-proof p { max-width:37ch; margin:.65rem 0 1rem; color:var(--panelora-muted); line-height:1.5; }
+.panelora-install,.panelora-library button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:2.75rem;
+  padding:.48rem .85rem;
+  border:1px solid var(--panelora-amber);
+  border-radius:.28rem;
+  font:inherit;
+  font-weight:720;
+  background:var(--panelora-amber);
+  color:#201729!important;
+  text-decoration:none;
+  cursor:pointer;
+}
+.panelora-demo { min-width:0; }
+.panelora-reader,.panelora-library { border:1px solid #ad81aa56; border-radius:.42rem; overflow:hidden; background:#10111b; }
+.panelora-toolbar,.panelora-controls { display:flex; align-items:center; gap:.35rem; }
+.panelora-toolbar { justify-content:space-between; flex-wrap:wrap; padding:.28rem .5rem; border-block-end:1px solid var(--panelora-rule); }
+.panelora-toolbar strong { font-size:.92rem; padding-inline:.2rem; }
+.panelora-controls { font-size:.82rem; font-variant-numeric:tabular-nums; }
+.panelora-controls button {
+  font:inherit;
+  line-height:1;
+  min-width:2.75rem;
+  min-height:2.75rem;
+  padding:.32rem .42rem;
+  border:1px solid var(--panelora-rule);
+  border-radius:.22rem;
+  background:#232234;
+  color:var(--panelora-paper);
+  cursor:pointer;
+}
+.panelora-controls button:disabled { opacity:.58; cursor:default; }
+.panelora-art { display:grid; background:#11111c; }
+.panelora-art img { display:block; width:min(100%,23rem); height:auto; margin-inline:auto; }
+.panelora-storage { margin:.4rem 0 0; color:var(--panelora-muted); font-size:.82rem; }
+.panelora-library {
+  display:grid;
+  justify-items:center;
+  align-content:center;
+  min-height:clamp(20rem,40vw,34rem);
+  gap:.5rem;
+  padding:1rem;
+}
+.panelora-library h2,.panelora-library p { margin:0; }
+.panelora-library img { width:clamp(5rem,24vw,9.5rem); height:auto; margin:.3rem 0; border-radius:.2rem; }
+.panelora-proof {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(1.35rem,5vw,5rem);
+  align-items:center;
+  padding-block:clamp(1.35rem,4vw,3.4rem);
+  border-block-start:1px solid var(--panelora-rule);
+}
+.panelora-proof h2 { font-size:clamp(1.6rem,3.8vw,3.6rem); }
+.panelora-handoff { display:flex; align-items:flex-start; flex-wrap:wrap; gap:1rem; }
+.panelora-qr { display:grid; margin:0; gap:.25rem; font-size:.8rem; }
+.panelora-qr img { display:block; object-fit:contain; background:#fff; }
+.panelora-native {
+  display:grid;
+  gap:.5rem;
+  justify-items:center;
+  justify-self:center;
+  font-size:.9rem;
+  text-underline-offset:.2em;
+}
+.panelora-native img { display:block; width:min(100%,13.2rem); height:auto; border:1px solid var(--panelora-rule); border-radius:.35rem; }
+.panelora-campaign :focus-visible { outline:3px solid var(--panelora-amber); outline-offset:3px; }
+@media(max-width:680px) {
+  .panelora-hero,.panelora-proof { grid-template-columns:minmax(0,1fr); }
+  .panelora-intro h1 { text-wrap:unset; }
+  .panelora-intro p { margin:.44rem 0 .65rem; }
+  .panelora-proof h2 { max-width:22ch; }
+  .panelora-qr { display:none; }
+}
