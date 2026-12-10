@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>금연팡 | 금연 타이머·담뱃값 절약 계산기</title>
+<meta name="description" content="금연 시작 시각과 하루 흡연량, 담뱃값을 입력해 금연 시간과 예상 절약액을 확인하세요. 금연팡 Android 앱에는 포포와 3분 SOS가 있습니다.">
+<link rel="canonical" href="https://birdlab.net/apps/quit-pang/">
+<link rel="alternate" hreflang="ko" href="https://birdlab.net/apps/quit-pang/">
+<link rel="alternate" hreflang="en" href="https://birdlab.net/apps/en/quit-pang/">
+<link rel="alternate" hreflang="x-default" href="https://birdlab.net/apps/quit-pang/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="금연팡">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="금연팡 | 금연 타이머·담뱃값 절약 계산기">
+<meta property="og:description" content="금연 시작 시각과 하루 흡연량, 담뱃값을 입력해 금연 시간과 예상 절약액을 확인하세요. 금연팡 Android 앱에는 포포와 3분 SOS가 있습니다.">
+<meta property="og:url" content="https://birdlab.net/apps/quit-pang/">
+<meta property="og:image" content="https://birdlab.net/apps/assets/android/quit-pang-campaign-share-ko.jpg"><meta property="og:image:alt" content="금연 시간과 예상 절약액을 기록하는 금연팡 배너의 하늘색 구름 포포."><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/apps/assets/site.css?v=dfc9fe965f38">
+<link rel="stylesheet" href="/apps/assets/quit-pang-73fd329fb4a6.css"><script defer src="/apps/assets/quit-pang-demo-c272f1ff13fc.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "금연팡", "url": "https://birdlab.net/apps/quit-pang/", "description": "금연 시작 시각과 하루 흡연량, 담뱃값을 입력해 금연 시간과 예상 절약액을 확인하세요. 금연팡 Android 앱에는 포포와 3분 SOS가 있습니다.", "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=net.birdlab.quitpang&hl=ko&gl=KR", "screenshot": ["https://birdlab.net/apps/assets/android/quit-pang-ko-1.webp", "https://birdlab.net/apps/assets/android/quit-pang-ko-5.webp"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<main id="main" class="shell" tabindex="-1">
+<article class="quit-pang">
+  <header class="quit-mast">
+    <div><img src="/apps/assets/android/quit-pang-ko-icon.webp" alt="" width="34" height="34"><strong>금연팡</strong></div>
+    <a href="/apps/en/quit-pang/" lang="en">English</a>
+  </header>
+  <section class="quit-opening">
+    <div class="quit-intro">
+      <div class="quit-heading">
+        <h1>금연한 시간, 아낀 돈</h1>
+        <p>금연한 시간과 담뱃값으로 아낀 돈을 확인하세요. 금연팡에서 구름 친구 포포와 하루씩 기록해요.</p>
+        <a class="quit-install" href="https://play.google.com/store/apps/details?id=net.birdlab.quitpang&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dquit-pang">Google Play에서 설치 <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="quit-popo">
+        <img src="/apps/assets/android/quit-pang-campaign-popo.webp" alt="" width="1000" height="563" fetchpriority="high">
+        <figcaption>포포</figcaption>
+      </figure>
+    </div>
+    <section class="quit-calculator" id="quit-calculator" aria-labelledby="quit-calculator-title" data-quit-calc
+      data-locale="ko-KR" data-currency="KRW" data-price="4500"
+      data-example="예시 입력값"
+      data-own="입력한 값으로 계산"
+      data-error="시작 날짜와 시각, 하루 개비 수, 한 갑 개비 수와 가격을 확인하세요."
+      data-future="시작 시각이 기준 시각보다 늦어 현재 경과와 합계는 0입니다."
+      data-day="일" data-hour="시간" data-minute="분">
+      <div class="quit-calculator-heading">
+        <h2 id="quit-calculator-title">내 금연 기록 미리 보기</h2>
+        <span data-quit-context>예시 입력값</span>
+      </div>
+      <div data-quit-enhanced hidden>
+        <dl class="quit-totals" aria-describedby="quit-estimate">
+          <div><dt>금연한 시간</dt><dd data-quit-elapsed>—</dd></div>
+          <div><dt>예상 절약액</dt><dd data-quit-savings>—</dd></div>
+          <div><dt>안 피운 담배 추정</dt><dd data-quit-skipped>—</dd></div>
+        </dl>
+        <p class="quit-reference">계산 기준 시각 <time data-quit-reference></time></p>
+        <form data-quit-form novalidate autocomplete="off" aria-describedby="quit-estimate quit-privacy">
+          <div class="quit-form-fields">
+            <label for="quit-date">시작 날짜
+              <input id="quit-date" data-quit-date type="date" required>
+            </label>
+            <label for="quit-time">시작 시각
+              <input id="quit-time" data-quit-time type="time" required>
+            </label>
+            <label for="quit-amount">하루 개비 수
+              <input id="quit-amount" data-quit-amount inputmode="numeric" type="number" min="0" max="9999" step="1" required>
+            </label>
+            <label for="quit-size">한 갑 개비 수
+              <input id="quit-size" data-quit-size inputmode="numeric" type="number" min="1" max="9999" step="1" required>
+            </label>
+            <label class="quit-price" for="quit-price">한 갑 가격<span class="quit-unit">KRW</span>
+              <input id="quit-price" data-quit-price inputmode="numeric" type="number" min="0" step="1" required>
+            </label>
+          </div>
+          <div class="quit-form-actions">
+            <button type="submit">계산하기</button>
+            <button type="button" data-quit-reset>예시로 되돌리기</button>
+          </div>
+        </form>
+        <p id="quit-validation" class="quit-form-status" role="status" data-quit-status></p>
+        <p id="quit-estimate">기존 흡연량과 담뱃값이 그대로라고 가정한 추정치입니다.</p>
+        <p id="quit-privacy">입력값은 이 브라우저 화면에서만 계산에 쓰입니다.</p>
+      </div>
+      <noscript><p>브라우저에서 자바스크립트를 켜면 시간과 예상 절약액을 입력해 볼 수 있습니다.</p></noscript>
+    </section>
+  </section>
+  <section class="quit-app-proof" aria-labelledby="quit-proof-heading">
+    <div class="quit-proof-intro">
+      <h2 id="quit-proof-heading">앱에서 이어가는 금연 기록</h2>
+      <p>앱에서는 현재 기록과 지난 도전을 살펴보고, 담배가 당기는 순간을 표시할 수 있어요.</p>
+    </div>
+    <div class="quit-proof-frames">
+      <figure>
+        <a href="/apps/assets/android/quit-pang-ko-1.webp" aria-label="금연팡 홈 화면 크게 보기">
+          <img src="/apps/assets/android/quit-pang-ko-1.webp" width="501" height="890" alt="포포와 금연 시간, 절약액, 안 피운 담배 추정 개비 수를 표시하는 실제 홈 화면" loading="lazy">
+        </a>
+        <figcaption><h3>오늘까지의 기록</h3>
+          <p>홈에서 금연 시간과 예상 절약액을 한눈에 봅니다.</p></figcaption>
+      </figure>
+      <figure>
+        <a href="/apps/assets/android/quit-pang-ko-5.webp" aria-label="금연팡 SOS 화면 크게 보기">
+          <img src="/apps/assets/android/quit-pang-ko-5.webp" width="501" height="890" alt="3분 SOS를 시작하고 흡연 욕구가 생긴 상황을 선택하는 실제 앱 화면" loading="lazy">
+        </a>
+        <figcaption><h3>담배가 당길 때 3분 SOS</h3>
+          <p>앱에서 3분 타이머와 풍선이나 미니게임을 열고, 어떤 상황이었는지 선택해 기록할 수 있습니다.</p></figcaption>
+      </figure>
+    </div>
+    <div class="quit-final">
+      <div><h2>Android에서 기록 시작하기</h2>
+        <a class="quit-install" href="https://play.google.com/store/apps/details?id=net.birdlab.quitpang&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dquit-pang">Google Play에서 설치 <span aria-hidden="true">↗</span></a></div>
+      <figure><img src="/apps/assets/android/quit-pang-play-ko.png" alt="" width="360" height="360" loading="lazy">
+        <figcaption>휴대폰으로 스캔</figcaption></figure>
+    </div>
+  </section>
+</article>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuitPang | Quit Smoking Timer &amp; Savings Calculator</title>
+<meta name="description" content="Enter a quit date, your daily cigarette count and pack price to see smoke-free time and estimated savings. Meet Popo and find the three-minute SOS in the Android app.">
+<link rel="canonical" href="https://birdlab.net/apps/en/quit-pang/">
+<link rel="alternate" hreflang="ko" href="https://birdlab.net/apps/quit-pang/">
+<link rel="alternate" hreflang="en" href="https://birdlab.net/apps/en/quit-pang/">
+<link rel="alternate" hreflang="x-default" href="https://birdlab.net/apps/quit-pang/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QuitPang">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="QuitPang | Quit Smoking Timer &amp; Savings Calculator">
+<meta property="og:description" content="Enter a quit date, your daily cigarette count and pack price to see smoke-free time and estimated savings. Meet Popo and find the three-minute SOS in the Android app.">
+<meta property="og:url" content="https://birdlab.net/apps/en/quit-pang/">
+<meta property="og:image" content="https://birdlab.net/apps/assets/android/quit-pang-campaign-share-en.jpg"><meta property="og:image:alt" content="Popo, the blue cloud, on the QuitPang smoke-free time and savings banner."><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/apps/assets/site.css?v=dfc9fe965f38">
+<link rel="stylesheet" href="/apps/assets/quit-pang-73fd329fb4a6.css"><script defer src="/apps/assets/quit-pang-demo-c272f1ff13fc.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "QuitPang", "url": "https://birdlab.net/apps/en/quit-pang/", "description": "Enter a quit date, your daily cigarette count and pack price to see smoke-free time and estimated savings. Meet Popo and find the three-minute SOS in the Android app.", "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=net.birdlab.quitpang&hl=en&gl=US", "screenshot": ["https://birdlab.net/apps/assets/android/quit-pang-en-1.webp", "https://birdlab.net/apps/assets/android/quit-pang-en-5.webp"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main" class="shell" tabindex="-1">
+<article class="quit-pang">
+  <header class="quit-mast">
+    <div><img src="/apps/assets/android/quit-pang-en-icon.webp" alt="" width="34" height="34"><strong>QuitPang</strong></div>
+    <a href="/apps/quit-pang/" lang="ko">한국어</a>
+  </header>
+  <section class="quit-opening">
+    <div class="quit-intro">
+      <div class="quit-heading">
+        <h1>Count your smoke-free time.</h1>
+        <p>See how long you’ve gone without cigarettes and what you may have saved. Keep a record with Popo in QuitPang.</p>
+        <a class="quit-install" href="https://play.google.com/store/apps/details?id=net.birdlab.quitpang&amp;hl=en&amp;gl=US&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dquit-pang">Get it on Google Play <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="quit-popo">
+        <img src="/apps/assets/android/quit-pang-campaign-popo.webp" alt="" width="1000" height="563" fetchpriority="high">
+        <figcaption>Popo</figcaption>
+      </figure>
+    </div>
+    <section class="quit-calculator" id="quit-calculator" aria-labelledby="quit-calculator-title" data-quit-calc
+      data-locale="en-US" data-currency="USD" data-price="9.50"
+      data-example="Example inputs"
+      data-own="Calculated from your inputs"
+      data-error="Check the start date, start time, cigarettes per day, pack size and price."
+      data-future="The start is later than the calculation time, so the current totals are zero."
+      data-day="d" data-hour="h" data-minute="min">
+      <div class="quit-calculator-heading">
+        <h2 id="quit-calculator-title">Preview your quit record</h2>
+        <span data-quit-context>Example inputs</span>
+      </div>
+      <div data-quit-enhanced hidden>
+        <dl class="quit-totals" aria-describedby="quit-estimate">
+          <div><dt>Smoke-free time</dt><dd data-quit-elapsed>—</dd></div>
+          <div><dt>Estimated savings</dt><dd data-quit-savings>—</dd></div>
+          <div><dt>Estimated cigarettes skipped</dt><dd data-quit-skipped>—</dd></div>
+        </dl>
+        <p class="quit-reference">Calculated as of <time data-quit-reference></time></p>
+        <form data-quit-form novalidate autocomplete="off" aria-describedby="quit-estimate quit-privacy">
+          <div class="quit-form-fields">
+            <label for="quit-date">Quit date
+              <input id="quit-date" data-quit-date type="date" required>
+            </label>
+            <label for="quit-time">Start time
+              <input id="quit-time" data-quit-time type="time" required>
+            </label>
+            <label for="quit-amount">Cigarettes per day
+              <input id="quit-amount" data-quit-amount inputmode="numeric" type="number" min="0" max="9999" step="1" required>
+            </label>
+            <label for="quit-size">Cigarettes per pack
+              <input id="quit-size" data-quit-size inputmode="numeric" type="number" min="1" max="9999" step="1" required>
+            </label>
+            <label class="quit-price" for="quit-price">Price per pack<span class="quit-unit">USD</span>
+              <input id="quit-price" data-quit-price inputmode="decimal" type="number" min="0" step="0.01" required>
+            </label>
+          </div>
+          <div class="quit-form-actions">
+            <button type="submit">Calculate</button>
+            <button type="button" data-quit-reset>Reset example</button>
+          </div>
+        </form>
+        <p id="quit-validation" class="quit-form-status" role="status" data-quit-status></p>
+        <p id="quit-estimate">Estimates assume the same smoking rate and pack price over that time.</p>
+        <p id="quit-privacy">Your entries are used for this calculation on this page only.</p>
+      </div>
+      <noscript><p>Turn on JavaScript to try the time and savings calculator.</p></noscript>
+    </section>
+  </section>
+  <section class="quit-app-proof" aria-labelledby="quit-proof-heading">
+    <div class="quit-proof-intro">
+      <h2 id="quit-proof-heading">Keep your record in QuitPang</h2>
+      <p>Review your current and past attempts, and log the moments when you want a cigarette.</p>
+    </div>
+    <div class="quit-proof-frames">
+      <figure>
+        <a href="/apps/assets/android/quit-pang-en-1.webp" aria-label="Open the full QuitPang home screenshot">
+          <img src="/apps/assets/android/quit-pang-en-1.webp" width="501" height="890" alt="The actual QuitPang home showing Popo, elapsed time, savings and estimated skipped cigarettes" loading="lazy">
+        </a>
+        <figcaption><h3>See your progress</h3>
+          <p>Smoke-free time and estimated savings appear together on the home screen.</p></figcaption>
+      </figure>
+      <figure>
+        <a href="/apps/assets/android/quit-pang-en-5.webp" aria-label="Open the full QuitPang SOS screenshot">
+          <img src="/apps/assets/android/quit-pang-en-5.webp" width="501" height="890" alt="The actual SOS opening screen with optional reasons to record before the three-minute timer" loading="lazy">
+        </a>
+        <figcaption><h3>A three-minute SOS</h3>
+          <p>Open a three-minute timer with a balloon activity or mini-game. You can also log what prompted the craving.</p></figcaption>
+      </figure>
+    </div>
+    <div class="quit-final">
+      <div><h2>Start your record on Android</h2>
+        <a class="quit-install" href="https://play.google.com/store/apps/details?id=net.birdlab.quitpang&amp;hl=en&amp;gl=US&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dquit-pang">Get it on Google Play <span aria-hidden="true">↗</span></a></div>
+      <figure><img src="/apps/assets/android/quit-pang-play-en.png" alt="" width="360" height="360" loading="lazy">
+        <figcaption>Scan on your phone</figcaption></figure>
+    </div>
+  </section>
+</article>
+</main>
+
+</body>
+</html>
