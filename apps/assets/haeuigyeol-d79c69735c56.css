@@ -1,0 +1,147 @@
+.almanac-campaign {
+  --almanac-ink: #162638;
+  --almanac-indigo: #14243b;
+  --almanac-cloud: #f0e6d2;
+  --almanac-paper: #faf3e3;
+  --almanac-paper-dark: #e8dbc3;
+  --almanac-gold: #d9ad71;
+  --almanac-red: #832f28;
+  --almanac-muted: #5c4d40;
+  --almanac-rule: #ab9070;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding: 0 clamp(14px, 4.2vw, 53px) clamp(30px, 6vw, 68px);
+  background: var(--almanac-indigo);
+  color: var(--almanac-cloud);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height: 1.5;
+}
+.almanac-campaign [hidden] { display: none !important; }
+.almanac-campaign :is(h1,h2,h3,p,figure,dl,dd) { margin: 0; }
+.almanac-campaign a { color: inherit; }
+.almanac-campaign :focus-visible { outline: 3px solid #9cd3ed; outline-offset: 3px; }
+.almanac-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 9px;
+  min-height: 63px;
+  border-bottom: 1px solid #9e835f;
+}
+.almanac-mast > div { display: flex; align-items: center; min-width: 0; gap: 8px; }
+.almanac-mast img { border-radius: 7px; flex: 0 0 auto; }
+.almanac-mast strong { font-size: clamp(.95rem, 3.8vw, 1.12rem); }
+.almanac-mast nav a { display: inline-flex; align-items: center; justify-content: center; min-width: 52px; min-height: 44px; font-size: .86rem; text-underline-offset: 4px; }
+.almanac-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(18px, 4vw, 54px);
+  padding: clamp(19px, 4.5vw, 64px) 0 clamp(27px, 5vw, 72px);
+  border-bottom: 1px solid #9e835f;
+}
+.almanac-opening > * { min-width: 0; }
+.almanac-campaign h1, .almanac-calendar h2, .almanac-native h2, .almanac-footer h2 {
+  font-family: "Iowan Old Style", "Noto Serif CJK KR", "Nanum Myeongjo", Batang, Georgia, serif;
+  letter-spacing: -.04em;
+}
+.almanac-campaign h1 { font-size: clamp(1.94rem, 4.92vw, 4.9rem); line-height: 1.04; font-weight: 740; word-break: keep-all; }
+.almanac-intro > p { max-width: 42ch; margin-top: clamp(8px, 2vw, 17px); color: #f2eada; font-size: clamp(.9rem, 1.68vw, 1.14rem); }
+.almanac-install { display: grid; justify-items: start; gap: 5px; }
+.almanac-intro > .almanac-install { margin-top: 12px; }
+.almanac-install > p { font-size: .79rem; font-weight: 680; }
+.almanac-campaign .almanac-store {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+  min-height: 45px;
+  border: 1px solid #e0bf83;
+  border-radius: 3px;
+  padding: 7px 12px;
+  background: #ebc98b;
+  color: #1c2332;
+  font-size: .84rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+.almanac-campaign .almanac-store:hover { background: #f1d8aa; }
+.almanac-sheep {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 441px;
+  aspect-ratio: 3 / 2;
+  margin-top: clamp(14px, 3vw, 30px);
+  object-fit: cover;
+  object-position: 72% center;
+  border: 1px solid #a48964;
+  border-radius: 3px;
+}
+.almanac-calendar {
+  background: var(--almanac-paper);
+  color: var(--almanac-ink);
+  border: 1px solid var(--almanac-gold);
+  border-top: 4px solid var(--almanac-red);
+  border-radius: 4px;
+  padding: clamp(12px, 2.5vw, 26px);
+}
+.almanac-calendar :focus-visible { outline-color: #873b30; }
+.almanac-calendar h2, .almanac-native h2, .almanac-footer h2 { font-size: clamp(1.43rem, 3.68vw, 2.65rem); line-height: 1.1; }
+.almanac-calendar .almanac-calendar-lede { margin: 6px 0 10px; font-size: .86rem; color: var(--almanac-muted); }
+.almanac-months { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 5px; }
+.almanac-months button {
+  display: grid;
+  place-items: center;
+  min-height: 46px;
+  padding: 4px;
+  border: 1px solid #a58f72;
+  border-radius: 2px;
+  color: var(--almanac-ink);
+  background: #fffaf0;
+  font: inherit;
+  font-size: .86rem;
+  font-weight: 720;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.almanac-months button[aria-pressed=true] { color: white; background: var(--almanac-red); border-color: var(--almanac-red); }
+.almanac-months button:hover:not([aria-pressed=true]) { color: var(--almanac-red); background: var(--almanac-paper-dark); }
+.almanac-dates { border-top: 1px solid var(--almanac-rule); margin-top: 12px; padding-top: 9px; }
+.almanac-record-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 5px; }
+.almanac-record-heading h3 { font-size: 1.13rem; }
+.almanac-record-heading span { color: var(--almanac-red); font-weight: 720; font-size: .86rem; }
+.almanac-month-data dl { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 5px 10px; margin-top: 6px; }
+.almanac-month-data dt { font-size: .74rem; color: var(--almanac-muted); }
+.almanac-month-data dd { margin-top: 3px; font-size: clamp(.83rem, 2vw, 1.06rem); font-weight: 710; font-variant-numeric: tabular-nums; }
+.almanac-calendar .almanac-source { margin-top: 8px; font-size: .75rem; color: var(--almanac-muted); }
+.almanac-calendar-next { border-top: 1px solid var(--almanac-rule); display: grid; gap: 5px; margin-top: 10px; padding-top: 8px; }
+.almanac-calendar-next > p { font-size: .82rem; color: var(--almanac-muted); }
+.almanac-calendar-next .almanac-store { color: var(--almanac-paper); background: var(--almanac-indigo); border-color: var(--almanac-indigo); }
+.almanac-calendar-next .almanac-store:hover { background: #243c58; }
+.almanac-native { padding: clamp(25px, 5vw, 62px) 0; }
+.almanac-native header p { margin: 8px 0 15px; max-width: 56ch; font-size: .93rem; }
+.almanac-native-frames { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; gap: 13px; }
+.almanac-native-frames figure { background: var(--almanac-paper); color: var(--almanac-ink); border: 1px solid var(--almanac-gold); border-radius: 3px; padding: clamp(7px, 2vw, 16px); }
+.almanac-native-frames a { display: block; }
+.almanac-native-frames img { display: block; width: 100%; height: auto; max-height: 442px; object-fit: contain; object-position: left; }
+.almanac-native-frames figcaption { margin-bottom: 7px; font-size: .84rem; }
+.almanac-native-frames figcaption strong, .almanac-native-frames figcaption span { display: block; }
+.almanac-native-frames figcaption span { margin-top: 4px; }
+.almanac-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 17px; border-top: 1px solid #9e835f; }
+.almanac-footer h2 { margin-bottom: 8px; }
+.almanac-footer figure { text-align: center; font-size: .77rem; }
+.almanac-footer img { display: block; width: clamp(84px,12vw,144px); height: auto; }
+@media (max-width: 700px) {
+  .almanac-mast { min-height: 52px; }
+  .almanac-opening { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  .almanac-intro { display: contents; }
+  .almanac-campaign h1 { grid-row: 1; }
+  .almanac-intro > p { grid-row: 2; margin: 0; }
+  .almanac-intro > .almanac-install { grid-row: 3; margin-top: 0; }
+  .almanac-calendar { grid-row: 4; }
+  .almanac-sheep { grid-row: 5; max-height: 224px; margin-top: 0; }
+  .almanac-native-frames { grid-template-columns: minmax(0,1fr); }
+  .almanac-native-frames img { max-height: none; }
+}
