@@ -1,0 +1,165 @@
+body:has(.snowball-campaign) { background:#080f25; }
+.snowball-campaign {
+  --snow-ink:#f7f4ed;
+  --snow-muted:#d5e4f7;
+  --snow-orange:#ffc16d;
+  --snow-line:#58739a;
+  color:var(--snow-ink);
+  max-width:78rem;
+  margin-inline:auto;
+  background:#142640;
+}
+.snowball-campaign [hidden] { display:none; }
+.snowball-campaign a:focus-visible,.snowball-campaign button:focus-visible,
+.snowball-campaign canvas:focus-visible {
+  outline:3px solid #ffd38a;
+  outline-offset:4px;
+}
+.snowball-mast {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+  min-height:3.45rem;
+  padding:.55rem clamp(.8rem,3.8vw,3.5rem);
+  background:#0b152e;
+  border-bottom:1px solid #314765;
+}
+.snowball-mast div { display:flex; align-items:center; gap:.55rem; }
+.snowball-mast img { flex:none; border-radius:.35rem; }
+.snowball-mast a { display:grid; place-items:center; min-height:44px; color:var(--snow-ink); text-underline-offset:.2em; }
+.snowball-hero {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);
+  gap:clamp(1rem,4vw,3.4rem);
+  align-items:center;
+  padding:clamp(.8rem,4.2vw,3.8rem) clamp(.78rem,3.8vw,3.5rem);
+  background:linear-gradient(90deg,#192c4a64 0%,#0e1c35bc 49%,#0e1c35 63%),#0e1c35;
+}
+.snowball-intro {
+  position:relative;
+  min-width:0;
+  align-self:stretch;
+  border-radius:.5rem;
+  overflow:hidden;
+  padding:clamp(1.1rem,3vw,2.55rem) clamp(1rem,2.7vw,2.25rem);
+  background:
+    linear-gradient(180deg,#0b162e 0%,#0a183fe0 31%,#0b163a1f 70%,#0b1b3850 100%),
+    url('/apps/assets/android/snowball-rally-campaign-keyart.webp') center 15% / cover,
+    #102142;
+}
+.snowball-intro h1 {
+  margin:0 0 .65rem;
+  font-size:clamp(2.1rem,4.15vw,3.9rem);
+  line-height:1;
+  letter-spacing:-.05em;
+  max-width:16ch;
+  text-wrap:balance;
+}
+.snowball-intro p { margin:0 0 .85rem; color:var(--snow-muted); line-height:1.55; max-width:36ch; }
+.snowball-install {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:.42rem .83rem;
+  border-radius:.3rem;
+  color:#27180e;
+  background:var(--snow-orange);
+  text-decoration:none;
+  font-size:.95rem;
+  font-weight:800;
+}
+.snowball-install:hover { background:#ffdb9f; }
+.snowball-practice {
+  min-width:0;
+  padding:clamp(.55rem,1.45vw,1.15rem);
+  border:1px solid #6886aa;
+  border-radius:.55rem;
+  background:#122745;
+  box-shadow:0 8px 0 #09142b;
+}
+.snowball-practice-heading { display:flex; align-items:center; justify-content:space-between; gap:.5rem; margin-bottom:.55rem; }
+.snowball-practice-heading h2 { margin:0; line-height:1.1; font-size:clamp(1rem,1.9vw,1.47rem); }
+.snowball-practice-heading span { color:#c7ddf9; font-size:.79rem; white-space:nowrap; }
+.snowball-board {
+  aspect-ratio:8/5;
+  overflow:hidden;
+  border:1px solid #6c86b0;
+  border-radius:.25rem;
+  background:#244772 url('/apps/assets/android/snowball-rally-campaign-terrain.webp') center 54% / cover;
+}
+.snowball-board > * { display:block; width:100%; height:100%; }
+.snowball-board > img { object-fit:cover; object-position:center 67%; }
+.snowball-board canvas { touch-action:none; }
+.snowball-board canvas:focus-visible { outline-offset:-4px; }
+.snowball-controls { padding-top:.6rem; }
+.snowball-controls p { margin:0; }
+.snowball-controls > p:first-child { font-size:.84rem; color:var(--snow-muted); }
+.snowball-buttons { display:flex; gap:.4rem; margin-top:.45rem; }
+.snowball-buttons button,.snowball-finish button {
+  min-width:44px;
+  min-height:44px;
+  border:1px solid #a9c5e5;
+  border-radius:.3rem;
+  color:var(--snow-ink);
+  background:#254568;
+  cursor:pointer;
+  font:inherit;
+}
+.snowball-buttons button { font-size:1.25rem; font-weight:700; }
+.snowball-controls .snowball-status { margin-top:.45rem; min-height:2.5em; line-height:1.3; font-size:.89rem; }
+.snowball-finish { display:flex; flex-wrap:wrap; gap:.25rem .65rem; align-items:center; }
+.snowball-finish a { display:inline-flex; align-items:center; min-height:44px; color:var(--snow-orange); font-size:.86rem; font-weight:750; text-underline-offset:.2em; }
+.snowball-finish button { padding-inline:.55rem; font-size:.82rem; }
+.snowball-proof {
+  padding:clamp(1rem,4.2vw,3.25rem) clamp(.78rem,3.8vw,3.5rem);
+  border-top:1px solid #425878;
+  background:#152744;
+  scroll-margin-top:1rem;
+}
+.snowball-run-copy { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.7rem 1.5rem; margin-bottom:1rem; }
+.snowball-run-copy h2 { margin:0 0 .3rem; font-size:clamp(1.45rem,3vw,2.7rem); line-height:1.13; letter-spacing:-.035em; }
+.snowball-run-copy p { color:var(--snow-muted); max-width:55ch; margin:0; }
+.snowball-run-copy > div:first-child { flex:1 1 28rem; }
+.snowball-handoff { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem; }
+.snowball-handoff figure { display:flex; align-items:center; gap:.45rem; margin:0; }
+.snowball-handoff img { width:105px; height:105px; }
+.snowball-handoff figcaption { font-size:.75rem; }
+.snowball-frames {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(.7rem,2vw,1.55rem);
+}
+.snowball-frames figure { margin:0; min-width:0; }
+.snowball-frames a {
+  display:block;
+  overflow:hidden;
+  border-radius:.45rem;
+  border:2px solid #6886aa;
+  max-width:19rem;
+  background:#263f5f;
+}
+.snowball-frames img { display:block; width:100%; height:auto; }
+.snowball-frames figcaption { padding-top:.5rem; line-height:1.35; }
+.snowball-frames figcaption p { margin:.18rem 0 0; color:var(--snow-muted); font-size:.9rem; }
+.snowball-provenance { color:#b6cce5; font-size:.78rem; margin:.85rem 0 0; }
+
+@media (max-width:700px) {
+  .snowball-mast { padding:.35rem .72rem; min-height:0; }
+  .snowball-mast div { gap:.4rem; }
+  .snowball-hero { grid-template-columns:1fr; gap:.75rem; }
+  .snowball-intro {
+    padding:.9rem .72rem 1rem;
+    background:
+      linear-gradient(90deg,#0b162ef2 0%,#0b1635ed 35%,#0b1b389c 78%,#0b1b3890 100%),
+      url('/apps/assets/android/snowball-rally-campaign-keyart.webp') center 57% / cover,
+      #102142;
+  }
+  .snowball-intro h1 { margin-bottom:.42rem; }
+  .snowball-intro p { font-size:.9rem; margin-bottom:.55rem; }
+  .snowball-handoff figure { display:none; }
+  .snowball-frames { grid-template-columns:1fr; }
+  .snowball-frames figure { display:grid; grid-template-columns:minmax(90px,110px) minmax(0,1fr); gap:.65rem; align-items:center; }
+  .snowball-frames figcaption { padding:0; }
+}

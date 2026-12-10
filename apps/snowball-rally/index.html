@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>눈뭉치 대소동 | 한 손으로 피하고 눈뭉치를 던지세요</title>
+<meta name="description" content="한 손으로 피하고 자동으로 던지는 안드로이드 복셀 눈싸움. 웹에서 이동과 자동 투척을 연습하고 귤빛 솔숲의 실제 플레이를 확인하세요.">
+<link rel="canonical" href="https://birdlab.net/apps/snowball-rally/">
+<link rel="alternate" hreflang="ko" href="https://birdlab.net/apps/snowball-rally/">
+<link rel="alternate" hreflang="en" href="https://birdlab.net/apps/en/snowball-rally/">
+<link rel="alternate" hreflang="x-default" href="https://birdlab.net/apps/snowball-rally/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="눈뭉치 대소동">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="눈뭉치 대소동 | 한 손으로 피하고 눈뭉치를 던지세요">
+<meta property="og:description" content="한 손으로 피하고 자동으로 던지는 안드로이드 복셀 눈싸움. 웹에서 이동과 자동 투척을 연습하고 귤빛 솔숲의 실제 플레이를 확인하세요.">
+<meta property="og:url" content="https://birdlab.net/apps/snowball-rally/">
+<meta property="og:image" content="https://birdlab.net/apps/assets/android/snowball-rally-campaign-share-ko.jpg"><meta property="og:image:alt" content="빙판에서 눈뭉치를 던지는 복셀 토끼와 눈뭉치 대소동 제목."><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/apps/assets/site.css?v=dfc9fe965f38">
+<link rel="stylesheet" href="/apps/assets/snowball-556cbcdac351.css"><script defer src="/apps/assets/snowball-demo-db1054c20fb3.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "눈뭉치 대소동", "url": "https://birdlab.net/apps/snowball-rally/", "description": "한 손으로 피하고 자동으로 던지는 안드로이드 복셀 눈싸움. 웹에서 이동과 자동 투척을 연습하고 귤빛 솔숲의 실제 플레이를 확인하세요.", "operatingSystem": "Android", "installUrl": "https://play.google.com/store/apps/details?id=net.birdlab.snowballrally&hl=ko&gl=KR", "screenshot": ["https://birdlab.net/apps/assets/android/snowball-rally-ko-1.webp", "https://birdlab.net/apps/assets/android/snowball-rally-ko-4.webp"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<main id="main" class="shell" tabindex="-1">
+<article class="snowball-campaign">
+  <header class="snowball-mast">
+    <div><img src="/apps/assets/android/snowball-rally-ko-icon.webp" width="32" height="32" alt=""><strong>눈뭉치 대소동</strong></div><a href="/apps/en/snowball-rally/" lang="en">English</a>
+  </header>
+  <section class="snowball-hero">
+    <div class="snowball-intro">
+      <h1>피하는 사이, 눈뭉치는 날아가요</h1>
+      <p>한 손으로 움직여 경고 범위를 벗어나세요. 가까운 상대에게는 눈뭉치가 자동으로 날아갑니다.</p>
+      <a class="snowball-install" href="https://play.google.com/store/apps/details?id=net.birdlab.snowballrally&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dsnowball-rally">Google Play에서 설치</a>
+    </div>
+    <section class="snowball-practice" data-snow-practice
+      data-wait="경고 범위를 벗어난 뒤 상대에게 가까이 가세요."
+      data-clear="경고 범위를 벗어났어요. 가까운 상대에게 다가가세요."
+      data-hit="가장 가까운 상대에게 자동으로 던졌어요."
+      data-ready="가까운 상대에게 던졌어요. 경고 범위도 벗어나 보세요."
+      aria-labelledby="snowball-practice-title">
+      <div class="snowball-practice-heading">
+        <h2 id="snowball-practice-title">눈밭 조작 연습</h2>
+        <span>웹 연습</span>
+      </div>
+      <div class="snowball-board" data-snow-board>
+        <img src="/apps/assets/android/snowball-rally-native-arena.webp" width="600" height="1333" alt="실제 앱 귤빛 솔숲 스테이지" data-snow-fallback>
+        <canvas width="640" height="400" hidden tabindex="0" aria-label="눈밭 이동 영역" aria-describedby="snowball-controls"></canvas>
+      </div>
+      <div class="snowball-controls" data-snow-controls hidden>
+        <p id="snowball-controls">드래그하거나 방향 버튼으로 이동</p>
+        <div class="snowball-buttons"><button type="button" data-snow-direction="left" aria-label="왼쪽으로 이동">←</button><button type="button" data-snow-direction="up" aria-label="위로 이동">↑</button><button type="button" data-snow-direction="down" aria-label="아래로 이동">↓</button><button type="button" data-snow-direction="right" aria-label="오른쪽으로 이동">→</button></div>
+        <p class="snowball-status" role="status" data-snow-status></p>
+        <div class="snowball-finish" data-snow-finish hidden>
+          <a href="#snowball-run">실제 스테이지 완료 보기 ↓</a>
+          <button type="button" data-snow-reset>다시 연습</button>
+        </div>
+      </div>
+    </section>
+  </section>
+  <section class="snowball-proof" id="snowball-run">
+    <div class="snowball-run-copy">
+      <div>
+        <h2>귤빛 솔숲에서 보랏빛 얼음호수까지</h2>
+        <p>실제 Android의 같은 플레이입니다. 귤빛 솔숲에서 세 웨이브를 넘기고 보랏빛 얼음호수에 도착했습니다.</p>
+      </div>
+      <div class="snowball-handoff">
+        <a class="snowball-install" href="https://play.google.com/store/apps/details?id=net.birdlab.snowballrally&amp;hl=ko&amp;gl=KR&amp;referrer=utm_source%3Dbirdlab%26utm_medium%3Dwebsite%26utm_campaign%3Dproduct_campaign%26utm_content%3Dsnowball-rally">Google Play에서 설치</a>
+        <figure>
+          <img src="/apps/assets/android/snowball-rally-play-ko.png" width="360" height="360" alt="" loading="lazy">
+          <figcaption>휴대폰으로 스캔</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="snowball-frames"><figure><a href="/apps/assets/android/snowball-rally-native-arena.webp" aria-label="귤빛 솔숲의 두 번째 웨이브"><img src="/apps/assets/android/snowball-rally-native-arena.webp" width="600" height="1333" alt="귤빛 솔숲의 두 번째 웨이브" loading="lazy"></a><figcaption><strong>귤빛 솔숲의 두 번째 웨이브</strong><p>장애물 사이로 움직이며 가까운 상대를 겨냥합니다.</p></figcaption></figure><figure><a href="/apps/assets/android/snowball-rally-native-clear.webp" aria-label="세 웨이브를 마친 결과"><img src="/apps/assets/android/snowball-rally-native-clear.webp" width="600" height="1333" alt="세 웨이브를 마친 결과" loading="lazy"></a><figcaption><strong>세 웨이브를 마친 결과</strong><p>이 플레이에서 상대 12명과 최고 콤보 6을 기록했습니다.</p></figcaption></figure><figure><a href="/apps/assets/android/snowball-rally-native-next.webp" aria-label="다음 스테이지 · 보랏빛 얼음호수"><img src="/apps/assets/android/snowball-rally-native-next.webp" width="600" height="1333" alt="다음 스테이지 · 보랏빛 얼음호수" loading="lazy"></a><figcaption><strong>다음 스테이지 · 보랏빛 얼음호수</strong><p>결과에서 다음 스테이지를 선택하면 첫 웨이브가 시작됩니다.</p></figcaption></figure></div>
+    <p class="snowball-provenance">Android 테스트 빌드 1.2.1 · 동일 플레이의 영문 화면</p>
+  </section>
+</article>
+</main>
+
+</body>
+</html>
