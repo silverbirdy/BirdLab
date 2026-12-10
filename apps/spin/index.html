@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>룰렛으로 조별 발표 순서를 중복 없이 정하는 법 | Spin</title>
-<meta name="description" content="조 이름을 넣고 뽑힌 항목을 차례로 제외해, 모든 조가 한 번씩 들어가는 발표 순서를 만드세요.">
+<title>조별 발표 순서 추첨기 | Spin</title>
+<meta name="description" content="조 이름을 한 줄에 하나씩 넣고 전체 순서를 한 번에 뽑으세요. 결과 목록을 TXT로 저장할 수 있습니다.">
 <link rel="canonical" href="https://birdlab.net/apps/spin/">
 <link rel="alternate" hreflang="ko" href="https://birdlab.net/apps/spin/">
 <link rel="alternate" hreflang="en" href="https://birdlab.net/apps/en/spin/">
@@ -12,28 +12,105 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Spin">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="룰렛으로 조별 발표 순서를 중복 없이 정하는 법 | Spin">
-<meta property="og:description" content="조 이름을 넣고 뽑힌 항목을 차례로 제외해, 모든 조가 한 번씩 들어가는 발표 순서를 만드세요.">
+<meta property="og:title" content="조별 발표 순서 추첨기 | Spin">
+<meta property="og:description" content="조 이름을 한 줄에 하나씩 넣고 전체 순서를 한 번에 뽑으세요. 결과 목록을 TXT로 저장할 수 있습니다.">
 <meta property="og:url" content="https://birdlab.net/apps/spin/">
-<meta property="og:image" content="https://birdlab.net/apps/assets/spin-share.jpg"><meta property="og:image:alt" content="룰렛으로 조별 발표 순서를 중복 없이 정하는 법 | Spin"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://birdlab.net/apps/assets/spin-campaign-share-ko.jpg"><meta property="og:image:alt" content="조별 발표 순서 추첨기 | Spin"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/apps/assets/site.css?v=dfc9fe965f38">
-<link rel="icon" href="/apps/assets/icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "룰렛으로 조별 발표 순서를 중복 없이 정하는 법", "description": "조 이름을 넣고 뽑힌 항목을 차례로 제외해, 모든 조가 한 번씩 들어가는 발표 순서를 만드세요.", "inLanguage": "ko", "mainEntityOfPage": "https://birdlab.net/apps/spin/", "about": {"@id": "https://birdlab.net/apps/spin/#app"}, "author": {"@type": "Organization", "name": "BirdLab", "url": "https://birdlab.net/"}, "image": "https://birdlab.net/apps/assets/share.png"}, {"@type": ["SoftwareApplication", "WebApplication"], "@id": "https://birdlab.net/apps/spin/#app", "name": "Spin", "description": "참가자 이름을 넣어 룰렛을 돌리고, 뽑힌 사람을 제외해 다음 차례를 정합니다.", "url": "https://spin.birdlab.net/ko/", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "publisher": {"@type": "Organization", "name": "BirdLab", "url": "https://birdlab.net/"}, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}}]}</script>
+<link rel="stylesheet" href="/apps/assets/tool_campaigns-1d88d7a37d35.css?v=1d88d7a37d35">
+<script defer src="/apps/assets/tool-demo.js?v=e3a105a09f64"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "조별 발표 순서 추첨기", "description": "조 이름을 한 줄에 하나씩 넣고 전체 순서를 한 번에 뽑으세요. 결과 목록을 TXT로 저장할 수 있습니다.", "inLanguage": "ko", "mainEntityOfPage": "https://birdlab.net/apps/spin/", "about": {"@id": "https://birdlab.net/apps/spin/#app"}, "author": {"@type": "Organization", "name": "BirdLab", "url": "https://birdlab.net/"}, "image": "https://birdlab.net/apps/assets/spin-campaign-share-ko.jpg"}, {"@type": ["SoftwareApplication", "WebApplication"], "@id": "https://birdlab.net/apps/spin/#app", "name": "Spin", "description": "참가자 이름을 넣어 룰렛을 돌리고, 뽑힌 사람을 제외해 다음 차례를 정합니다.", "url": "https://spin.birdlab.net/ko/", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "publisher": {"@type": "Organization", "name": "BirdLab", "url": "https://birdlab.net/"}, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
-<header class="site-header"><div class="shell bar">
-<a class="brand" href="/apps/spin/">Spin</a>
-<nav aria-label="주 메뉴">
-<a href="/apps/en/spin/" lang="en" hreflang="en">English</a></nav>
-</div></header>
+<header class="site-header"><div class="shell bar"><a class="brand" href="/apps/spin/">Spin</a><nav aria-label="주 메뉴"><a href="/apps/en/spin/" lang=en>English</a></nav></div></header>
 <main id="main" class="shell" tabindex="-1">
-<article class="detail"><div class="detail-top">
-<div><p class="eyebrow">Spin</p><h1>룰렛으로 조별 발표 순서를 중복 없이 정하는 법</h1>
-<p class="lead">조 이름을 넣고 뽑힌 항목을 차례로 제외해, 모든 조가 한 번씩 들어가는 발표 순서를 만드세요.</p><div class="actions"><a href="https://spin.birdlab.net/ko/templates/presentation/" class="primary">Spin · 웹에서 열기</a><a href="#steps" class="secondary">사용 방법</a></div></div>
-<figure class="detail-art detail-art-wide"><img src="/apps/assets/spin-presentation.webp" width="1120" height="581" alt="Spin 발표 순서 추첨기에서 여섯 개 예시 조가 룰렛과 입력 목록에 표시된 화면" decoding="async"></figure></div><section class="steps" id="steps"><h2>사용 방법</h2><section><h3>발표할 조를 한 줄에 하나씩 입력하세요</h3><p>Spin의 발표 순서 템플릿을 열거나 룰렛 입력란에 조 이름을 붙여넣으세요. 예를 들어 1조, 2조, 3조, 4조를 각각 새 줄에 적습니다. 시작 전에 ‘중복 제거’를 누르고 개수를 확인하세요. 서로 다른 두 조가 같은 이름을 쓰면 이름 뒤에 번호를 붙여 구분하세요.</p></section><section><h3>당첨 조를 기록한 뒤 룰렛에서 제외하세요</h3><p>첫 번째 결과를 발표 순서 1번에 적은 다음 ‘당첨 항목 제외’를 누르세요. 남은 조로 룰렛을 다시 돌리고 같은 방식으로 기록합니다. 예를 들어 4조, 2조가 차례로 나오면 발표 순서에 4조, 2조를 먼저 적습니다. 마지막에 한 조만 남으면 그 조를 마지막 칸에 적으세요.</p></section><section><h3>한 번에 전체 순서를 정하는 방법</h3><p>모든 조의 순서가 바로 필요하다면 발표 순서 템플릿의 ‘전체 순서 만들기’ 버튼을 사용하세요. 결과에 모든 조가 한 번씩 포함됐는지 확인하세요.</p></section><section><h3>발표 순서를 별도로 공유하세요</h3><p>추첨을 마치면 기록한 순서를 학급이나 모임 채널에 올리세요. Spin의 공유 링크에는 룰렛에 넣은 항목이 포함되므로, 결과 순서를 전달할 때는 기록한 순서표를 사용하세요. 이름 공개가 부담스러운 자리에서는 처음부터 조 번호로 추첨할 수 있습니다.</p></section>
-<div class="actions"><a href="https://spin.birdlab.net/ko/templates/presentation/" class="primary">Spin · 웹에서 열기</a>
-</div></section>
+<article class="tool-campaign spin-campaign">
+  <section class="spin-stage">
+    <div class="spin-intro">
+      <h1>조별 발표 순서를 한 번에.</h1>
+      <p>조 이름을 한 줄에 하나씩 넣으세요. 전체 순서를 한 번에 정하거나, 발표에 맞춰 한 조씩 뽑을 수 있어요.</p>
+    </div>
+
+<form class="spin-demo" data-result-label="추첨 순서" data-changed="전체 순서를 만들면 여기에 표시됩니다." data-error="조 이름을 두 개 이상 입력하세요." data-duplicate="같은 이름이 반복됩니다. 이름을 구분해 주세요." data-limit="조 이름은 한 줄에 60자까지 입력하세요.">
+  <div class="spin-entry">
+    <div class="spin-example-entry"><p>예시 명단</p><pre>은행나무&#10;별빛&#10;푸른 바다&#10;구름</pre></div>
+    <label for="spin-demo-names" hidden>우리 조 명단</label>
+    <textarea id="spin-demo-names" rows="4" maxlength="800" placeholder="조 이름 한 줄에 하나씩" hidden></textarea>
+  </div>
+  <div class="spin-output"><p class="spin-order-label">추첨 순서</p><output aria-live="polite" for="spin-demo-names">1. 푸른 바다&#10;2. 은행나무&#10;3. 구름&#10;4. 별빛</output>
+  <p class="spin-example-turn"><strong>첫 발표 조 · 푸른 바다</strong><span>한 조씩 뽑을 때, 남은 조 3개</span></p>
+  <div class="spin-result-actions" hidden>
+    <a download="presentation-order.txt">TXT로 저장</a>
+    <button type="button" class="spin-project">발표용으로 크게 보기</button>
+  </div></div>
+  <button type="button" class="spin-clear-example" hidden>우리 조 명단으로 시작</button>
+  <div class="spin-draw-modes" hidden>
+    <button type="submit" disabled>전체 순서 만들기</button>
+    <button type="button" class="spin-live-launch" data-resume="진행 중인 추첨 이어하기" hidden>발표하며 한 조씩 뽑기</button>
+  </div>
+</form>
+<dialog class="spin-projection" aria-labelledby="spin-projection-title">
+  <div><h2 id="spin-projection-title">오늘의 발표 순서</h2>
+    <form method="dialog"><button>닫기</button></form>
+  </div><pre></pre>
+</dialog>
+<dialog class="spin-live" aria-labelledby="spin-live-title"
+        data-ready="첫 조를 뽑아 주세요."
+        data-current="발표 조"
+        data-complete="{count}개 조 발표 순서 확정"
+        data-instruction="한 번 뽑힌 조는 다시 나오지 않아요."
+        data-resumable="닫은 뒤에도 이어서 뽑을 수 있어요."
+        data-order="누적 발표 순서"
+        data-order-complete="확정된 발표 순서"
+        data-remaining="남은 조 {count}개"
+        data-copied="발표 순서를 복사했습니다."
+        data-selected="순서를 선택했습니다. 기기의 복사 기능을 사용하세요."
+        data-first="첫 조 뽑기"
+        data-next="다음 조 뽑기">
+  <header class="spin-live-header">
+    <h2 id="spin-live-title">조별 발표 추첨</h2>
+    <div class="spin-live-header-actions">
+      <button type="button" class="spin-live-view" aria-pressed="false" data-live-present>크게 보기</button>
+      <form method="dialog"><button class="spin-live-close">닫기</button></form>
+    </div>
+    <p data-live-instruction role="status">한 번 뽑힌 조는 다시 나오지 않아요.</p>
+  </header>
+  <div class="spin-live-board">
+    <section class="spin-live-turn" aria-label="현재 차례">
+      <p class="spin-live-progress"><span>추첨 진행</span><strong data-live-progress></strong></p>
+      <div class="spin-live-current" aria-live="polite" aria-atomic="true">
+        <span data-live-rank aria-hidden="true" hidden></span>
+        <div><p data-live-label></p><strong data-live-name></strong></div>
+      </div>
+      <div class="spin-live-actions">
+        <button class="spin-live-draw" type="button" data-live-draw></button>
+      </div>
+    </section>
+    <section class="spin-live-roster" aria-labelledby="spin-live-order-title">
+      <h3 id="spin-live-order-title">누적 발표 순서</h3>
+      <ol></ol><p data-live-empty>아직 뽑힌 조가 없어요.</p>
+      <details class="spin-live-remaining"><summary></summary><ul></ul></details>
+      <div class="spin-live-actions spin-live-finish" hidden>
+        <button class="spin-live-copy" type="button" data-live-copy>발표 순서 복사</button>
+        <a class="spin-live-download" download="presentation-order.txt">TXT로 저장</a>
+        <button class="spin-live-reset" type="button" data-live-restart>다시 시작</button>
+      </div>
+      <p class="spin-live-copy-status" role="status"></p>
+      <textarea class="spin-live-manual" readonly hidden aria-label="복사할 발표 순서"></textarea>
+    </section>
+  </div>
+  <footer class="spin-live-footer">
+    <a class="tool-action spin-full-tool" href="https://spin.birdlab.net/ko/templates/presentation/">이 명단으로 룰렛 추첨 새로 시작</a>
+    <p>발표 순서 템플릿에 같은 명단이 열려요.</p>
+  </footer>
+</dialog>
+
+    <noscript><a class="tool-action" href="https://spin.birdlab.net/ko/templates/presentation/">발표 순서 추첨기 열기</a></noscript>
+  </section>
+  <section class="tool-guide" id="steps" aria-labelledby="steps-heading"><div><h2 id="steps-heading">발표 순서 정하기</h2></div><ol><li><h3>조 이름을 입력하세요</h3><p>서로 다른 조를 한 줄에 하나씩 넣고, 이름 수를 확인하세요.</p></li><li><h3>전체 순서 만들기를 누르세요</h3><p>각 조가 한 번씩 나오는 발표 순서가 바로 만들어집니다.</p></li><li><h3>결과 목록을 저장하세요</h3><p>결과 목록 저장을 눌러 TXT를 받거나, 화면의 순서대로 안내해 주세요.</p></li></ol></section>
+  <section class="tool-close"><div><h2>누가 먼저 할까요?</h2><p>기존 조 이름을 붙여넣으면 바로 시작할 수 있습니다.</p></div><a class="tool-action" href="https://spin.birdlab.net/ko/templates/presentation/">발표 순서 추첨기 열기</a></section>
 </article>
 </main>
 
