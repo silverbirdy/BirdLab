@@ -1,0 +1,389 @@
+:root {
+  color-scheme: dark;
+  background: #161323;
+}
+
+body {
+  background: #161323;
+}
+
+.shell:has(.dalassi-campaign) {
+  width: auto;
+  max-width: none;
+  padding: 0;
+}
+
+.dalassi-campaign {
+  --ink: #faf0da;
+  --muted: #ded1b8;
+  --rule: #62546a;
+  --gold: #e8cb88;
+  --paper: #282137;
+  --serif: "Iowan Old Style", Palatino, "Noto Serif", Georgia, serif;
+  box-sizing: border-box;
+  width: min(calc(100% - 32px), 1140px);
+  margin-inline: auto;
+  padding-bottom: 34px;
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+
+.dalassi-campaign [hidden] {
+  display: none !important;
+}
+
+.dalassi-campaign :where(a, button):focus-visible {
+  outline: 3px solid #fff1bd;
+  outline-offset: 3px;
+}
+
+.dalassi-mast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 64px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.dalassi-mast div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.dalassi-mast img {
+  width: 36px;
+  height: 36px;
+  border-radius: 7px;
+}
+
+.dalassi-mast strong {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 680;
+}
+
+.dalassi-mast a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: .92rem;
+}
+
+.dalassi-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  gap: 14px;
+  margin: 15px 0 0;
+}
+
+.dalassi-intro {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: 476px;
+  min-width: 0;
+  background: #261f34;
+  border: 1px solid var(--rule);
+}
+
+.dalassi-intro img,
+.dalassi-intro::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.dalassi-intro img {
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+.dalassi-intro::after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(0deg, #151222 6%, #151222ae 55%, transparent),
+              linear-gradient(90deg, #151222bd 0%, #15122243 70%, transparent);
+}
+
+.dalassi-intro > div {
+  box-sizing: border-box;
+  width: 100%;
+  padding: clamp(17px, 4.5vw, 42px);
+}
+
+.dalassi-intro h1,
+.dalassi-example h2,
+.dalassi-native h2 {
+  margin: 0;
+  color: var(--ink);
+  font: 660 clamp(2.35rem, 5.3vw, 4.65rem)/1.01 var(--serif);
+  letter-spacing: -.06em;
+}
+
+:lang(ko) .dalassi-intro h1,
+:lang(ko) .dalassi-example h2,
+:lang(ko) .dalassi-native h2 {
+  font-family: system-ui, sans-serif;
+  font-weight: 760;
+  letter-spacing: -.07em;
+}
+
+.dalassi-intro > div > p,
+.dalassi-native-copy > p {
+  max-width: 35ch;
+  margin: 12px 0 16px;
+  color: var(--muted);
+  font-size: clamp(.95rem, 1.8vw, 1.13rem);
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.dalassi-install p {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: .86rem;
+  line-height: 1.35;
+}
+
+.dalassi-store {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 6px 11px;
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  text-decoration: none;
+  color: #23182b;
+  font-size: .91rem;
+  line-height: 1.25;
+  font-weight: 720;
+}
+
+.dalassi-store:hover {
+  background: #f9e5b8;
+}
+
+.dalassi-example {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: clamp(15px, 3.2vw, 31px);
+}
+
+.dalassi-example h2,
+.dalassi-native h2 {
+  font-size: clamp(1.5rem, 3.35vw, 2.45rem);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+
+.dalassi-fixture {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  margin: 9px 0 14px;
+  color: var(--muted);
+  font-size: .83rem;
+  line-height: 1.43;
+}
+
+.dalassi-fixture time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 680;
+}
+
+.dalassi-pillars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.dalassi-pillars button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 44px;
+  min-height: 85px;
+  padding: 4px 2px;
+  border: 1px solid #786980;
+  background: #20192d;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.dalassi-pillars button > span {
+  text-align: center;
+  font: 710 .8rem/1.2 system-ui, sans-serif;
+}
+
+.dalassi-pillars button strong,
+.dalassi-glyphs strong {
+  font-family: "Songti SC", "Batang", "Noto Serif CJK KR", serif;
+  font-size: clamp(1.21rem, 3vw, 2rem);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.dalassi-pillars button[aria-pressed="true"] {
+  background: var(--gold);
+  color: #23182b;
+  border-color: var(--gold);
+}
+
+.dalassi-selection {
+  min-height: 140px;
+  margin: 15px 0 9px;
+  padding: 12px 13px;
+  border: 1px solid var(--rule);
+  background: #21192d;
+}
+
+.dalassi-selection h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 720;
+  color: var(--ink);
+}
+
+.dalassi-record p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: .93rem;
+  line-height: 1.48;
+  word-break: keep-all;
+}
+
+.dalassi-record .dalassi-glyphs {
+  margin: 5px 0 8px;
+  color: var(--gold);
+}
+
+.dalassi-glyphs span {
+  margin-left: 5px;
+  font-size: .87rem;
+}
+
+.dalassi-source {
+  margin: auto 0 0;
+  color: var(--muted);
+  font-size: .79rem;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.dalassi-native {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  gap: 17px 25px;
+  margin-top: 25px;
+  padding-top: 26px;
+  border-top: 1px solid var(--rule);
+}
+
+.dalassi-native figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.dalassi-native > figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+}
+
+.dalassi-native figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: .83rem;
+  line-height: 1.4;
+}
+
+.dalassi-footer {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+}
+
+.dalassi-footer h2 {
+  margin-bottom: 8px;
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+}
+
+.dalassi-footer img {
+  width: 83px;
+  height: 83px;
+  image-rendering: pixelated;
+}
+
+@media (max-width: 780px) {
+  .dalassi-opening,
+  .dalassi-native {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dalassi-mast {
+    min-height: 52px;
+  }
+
+  .dalassi-opening {
+    margin-top: 10px;
+    gap: 10px;
+  }
+
+  .dalassi-intro {
+    min-height: 0;
+  }
+
+  .dalassi-intro img {
+    object-position: 58% center;
+  }
+
+  .dalassi-intro h1 {
+    font-size: clamp(1.9rem, 7vw, 3.9rem);
+  }
+
+  .dalassi-intro > div > p {
+    margin: 8px 0 10px;
+    font-size: .88rem;
+  }
+
+  .dalassi-install p {
+    font-size: .79rem;
+  }
+
+  .dalassi-store {
+    min-height: 44px;
+    font-size: .84rem;
+  }
+
+  .dalassi-pillars button {
+    min-height: 66px;
+  }
+
+  .dalassi-pillars button > span {
+    font-size: .72rem;
+  }
+
+  .dalassi-selection {
+    margin-top: 12px;
+  }
+}
