@@ -1,0 +1,464 @@
+[
+  {
+    "id": 0,
+    "name": "The Fool",
+    "image": "/apps/assets/android/android-tarot-campaign-face-00.webp",
+    "upright": {
+      "keywords": [
+        "New beginnings",
+        "Adventure",
+        "Innocence"
+      ],
+      "theme": "A pure, wide-open beginning"
+    },
+    "reversed": {
+      "keywords": [
+        "Recklessness",
+        "Carelessness",
+        "Lost direction"
+      ],
+      "theme": "Impulse without a compass"
+    }
+  },
+  {
+    "id": 1,
+    "name": "The Magician",
+    "image": "/apps/assets/android/android-tarot-campaign-face-01.webp",
+    "upright": {
+      "keywords": [
+        "Willpower",
+        "Creation",
+        "Focus"
+      ],
+      "theme": "The will that shapes intention into form"
+    },
+    "reversed": {
+      "keywords": [
+        "Wasted potential",
+        "Self-deception",
+        "Scattered focus"
+      ],
+      "theme": "A stretch where talent drifts and dissipates"
+    }
+  },
+  {
+    "id": 2,
+    "name": "The High Priestess",
+    "image": "/apps/assets/android/android-tarot-campaign-face-02.webp",
+    "upright": {
+      "keywords": [
+        "Intuition",
+        "Inner wisdom",
+        "Stillness"
+      ],
+      "theme": "The quiet wisdom of intuition running beneath words"
+    },
+    "reversed": {
+      "keywords": [
+        "Confusion",
+        "Ignored intuition",
+        "Secrets"
+      ],
+      "theme": "A small confusion born from ignoring your intuition"
+    }
+  },
+  {
+    "id": 3,
+    "name": "The Empress",
+    "image": "/apps/assets/android/android-tarot-campaign-face-03.webp",
+    "upright": {
+      "keywords": [
+        "Abundance",
+        "Nurture",
+        "Fertility"
+      ],
+      "theme": "Abundance and warm, attentive care"
+    },
+    "reversed": {
+      "keywords": [
+        "Dependency",
+        "Creative block",
+        "Self-neglect"
+      ],
+      "theme": "A quiet depletion shaped by over-reliance"
+    }
+  },
+  {
+    "id": 4,
+    "name": "The Emperor",
+    "image": "/apps/assets/android/android-tarot-campaign-face-04.webp",
+    "upright": {
+      "keywords": [
+        "Stability",
+        "Authority",
+        "Structure"
+      ],
+      "theme": "Firm structure and steady leadership"
+    },
+    "reversed": {
+      "keywords": [
+        "Rigidity",
+        "Over-control",
+        "Authority abuse"
+      ],
+      "theme": "Rigid control and the misuse of authority"
+    }
+  },
+  {
+    "id": 5,
+    "name": "The Hierophant",
+    "image": "/apps/assets/android/android-tarot-campaign-face-05.webp",
+    "upright": {
+      "keywords": [
+        "Tradition",
+        "Trust",
+        "Guidance"
+      ],
+      "theme": "Trustworthy guidance and the wisdom of tradition"
+    },
+    "reversed": {
+      "keywords": [
+        "Dogma",
+        "Rebellion",
+        "Empty form"
+      ],
+      "theme": "Stepping outside the mold to find your own path"
+    }
+  },
+  {
+    "id": 6,
+    "name": "The Lovers",
+    "image": "/apps/assets/android/android-tarot-campaign-face-06.webp",
+    "upright": {
+      "keywords": [
+        "Harmony",
+        "Choice",
+        "True bond"
+      ],
+      "theme": "Harmony and choice made heart to heart"
+    },
+    "reversed": {
+      "keywords": [
+        "Imbalance",
+        "Conflict",
+        "Wrong choice"
+      ],
+      "theme": "Emotional imbalance and choices that miss the mark"
+    }
+  },
+  {
+    "id": 7,
+    "name": "The Chariot",
+    "image": "/apps/assets/android/android-tarot-campaign-face-07.webp",
+    "upright": {
+      "keywords": [
+        "Forward drive",
+        "Willpower",
+        "Victory"
+      ],
+      "theme": "Bold forward motion toward a goal"
+    },
+    "reversed": {
+      "keywords": [
+        "Lost direction",
+        "Overdrive",
+        "Setback"
+      ],
+      "theme": "Energy spinning in place with no direction"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Strength",
+    "image": "/apps/assets/android/android-tarot-campaign-face-08.webp",
+    "upright": {
+      "keywords": [
+        "Inner courage",
+        "Patience",
+        "Gentle strength"
+      ],
+      "theme": "Inner courage wielded with a gentle hand"
+    },
+    "reversed": {
+      "keywords": [
+        "Self-doubt",
+        "Weakness",
+        "Repressed anger"
+      ],
+      "theme": "Self-belief starting to wobble"
+    }
+  },
+  {
+    "id": 9,
+    "name": "The Hermit",
+    "image": "/apps/assets/android/android-tarot-campaign-face-09.webp",
+    "upright": {
+      "keywords": [
+        "Reflection",
+        "Solitude",
+        "Insight"
+      ],
+      "theme": "Time spent holding a lantern over your own inner world"
+    },
+    "reversed": {
+      "keywords": [
+        "Isolation",
+        "Loneliness",
+        "Disconnection"
+      ],
+      "theme": "Loneliness born from isolation"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Wheel of Fortune",
+    "image": "/apps/assets/android/android-tarot-campaign-face-10.webp",
+    "upright": {
+      "keywords": [
+        "Turning point",
+        "Good fortune",
+        "Flow"
+      ],
+      "theme": "A turning point where the current changes course"
+    },
+    "reversed": {
+      "keywords": [
+        "Unpredictability",
+        "Resistance",
+        "Turmoil"
+      ],
+      "theme": "Resistance to changes you cannot predict"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Justice",
+    "image": "/apps/assets/android/android-tarot-campaign-face-11.webp",
+    "upright": {
+      "keywords": [
+        "Fairness",
+        "Truth",
+        "Balance"
+      ],
+      "theme": "Fair judgment and the weight of truth"
+    },
+    "reversed": {
+      "keywords": [
+        "Unfairness",
+        "Avoidance",
+        "Distortion"
+      ],
+      "theme": "Unfairness and ducking responsibility"
+    }
+  },
+  {
+    "id": 12,
+    "name": "The Hanged Man",
+    "image": "/apps/assets/android/android-tarot-campaign-face-12.webp",
+    "upright": {
+      "keywords": [
+        "New perspective",
+        "Meaningful pause",
+        "Surrender"
+      ],
+      "theme": "A truth that only reveals itself upside down"
+    },
+    "reversed": {
+      "keywords": [
+        "Stagnation",
+        "Pointless delay",
+        "Indecision"
+      ],
+      "theme": "Waiting stretched into something pointless"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Death",
+    "image": "/apps/assets/android/android-tarot-campaign-face-13.webp",
+    "upright": {
+      "keywords": [
+        "Ending",
+        "Rebirth",
+        "Transformation"
+      ],
+      "theme": "The end of something old and the opening of a new chapter"
+    },
+    "reversed": {
+      "keywords": [
+        "Stuck",
+        "Unable to release",
+        "Resistance"
+      ],
+      "theme": "Staying put while refusing to change"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Temperance",
+    "image": "/apps/assets/android/android-tarot-campaign-face-14.webp",
+    "upright": {
+      "keywords": [
+        "Balance",
+        "Moderation",
+        "Blending"
+      ],
+      "theme": "The balance of blending different things into one"
+    },
+    "reversed": {
+      "keywords": [
+        "Extremes",
+        "Imbalance",
+        "Excess"
+      ],
+      "theme": "Energy tipped all the way to one extreme"
+    }
+  },
+  {
+    "id": 15,
+    "name": "The Devil",
+    "image": "/apps/assets/android/android-tarot-campaign-face-15.webp",
+    "upright": {
+      "keywords": [
+        "Bondage",
+        "Temptation",
+        "Awakening seed"
+      ],
+      "theme": "Invisible binds and quiet temptations"
+    },
+    "reversed": {
+      "keywords": [
+        "Awakening from bondage",
+        "Release",
+        "Recognition"
+      ],
+      "theme": "The awakening of breaking free from what held you"
+    }
+  },
+  {
+    "id": 16,
+    "name": "The Tower",
+    "image": "/apps/assets/android/android-tarot-campaign-face-16.webp",
+    "upright": {
+      "keywords": [
+        "Sudden collapse",
+        "Shock",
+        "Breakthrough"
+      ],
+      "theme": "A sudden collapse of the old structure"
+    },
+    "reversed": {
+      "keywords": [
+        "Avoidance",
+        "Fear of change",
+        "Building pressure"
+      ],
+      "theme": "Fear of change and the urge to avoid it"
+    }
+  },
+  {
+    "id": 17,
+    "name": "The Star",
+    "image": "/apps/assets/android/android-tarot-campaign-face-17.webp",
+    "upright": {
+      "keywords": [
+        "Hope",
+        "Healing",
+        "Gentle light"
+      ],
+      "theme": "Hope and healing arriving after the dark"
+    },
+    "reversed": {
+      "keywords": [
+        "Despair",
+        "Lost faith",
+        "Cynicism"
+      ],
+      "theme": "A listlessness born from lost hope"
+    }
+  },
+  {
+    "id": 18,
+    "name": "The Moon",
+    "image": "/apps/assets/android/android-tarot-campaign-face-18.webp",
+    "upright": {
+      "keywords": [
+        "Subconscious",
+        "Intuition",
+        "Mystery"
+      ],
+      "theme": "Wordless messages from the unconscious"
+    },
+    "reversed": {
+      "keywords": [
+        "Clarity emerging",
+        "Fog lifting",
+        "Confusion ends"
+      ],
+      "theme": "Vision returning as the fog begins to lift"
+    }
+  },
+  {
+    "id": 19,
+    "name": "The Sun",
+    "image": "/apps/assets/android/android-tarot-campaign-face-19.webp",
+    "upright": {
+      "keywords": [
+        "Joy",
+        "Success",
+        "Clarity"
+      ],
+      "theme": "Joy and achievement shining out clearly"
+    },
+    "reversed": {
+      "keywords": [
+        "Stagnation",
+        "Delayed success",
+        "Self-pressure"
+      ],
+      "theme": "A stretch where success arrives a little late"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Judgement",
+    "image": "/apps/assets/android/android-tarot-campaign-face-20.webp",
+    "upright": {
+      "keywords": [
+        "Awakening",
+        "Rebirth",
+        "Calling"
+      ],
+      "theme": "A moment of awakening and rebirth"
+    },
+    "reversed": {
+      "keywords": [
+        "Regret",
+        "Self-denial",
+        "Unfinished work"
+      ],
+      "theme": "Regret and self-denial"
+    }
+  },
+  {
+    "id": 21,
+    "name": "The World",
+    "image": "/apps/assets/android/android-tarot-campaign-face-21.webp",
+    "upright": {
+      "keywords": [
+        "Completion",
+        "Integration",
+        "Fulfillment"
+      ],
+      "theme": "The completion of one full journey"
+    },
+    "reversed": {
+      "keywords": [
+        "Incomplete",
+        "One step short",
+        "Missed detail"
+      ],
+      "theme": "The final piece just before completion"
+    }
+  }
+]

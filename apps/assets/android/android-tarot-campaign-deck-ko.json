@@ -1,0 +1,462 @@
+[
+  {
+    "id": 0,
+    "name": "광대",
+    "image": "/apps/assets/android/android-tarot-campaign-face-00.webp",
+    "upright": {
+      "keywords": [
+        "새로운 시작",
+        "모험",
+        "순수"
+      ],
+      "theme": "순수한 시작"
+    },
+    "reversed": {
+      "keywords": [
+        "무모함",
+        "부주의",
+        "방향 상실"
+      ],
+      "theme": "방향을 잃은 충동"
+    }
+  },
+  {
+    "id": 1,
+    "name": "마법사",
+    "image": "/apps/assets/android/android-tarot-campaign-face-01.webp",
+    "upright": {
+      "keywords": [
+        "의지력",
+        "창조",
+        "자원 활용"
+      ],
+      "theme": "뜻을 형태로 빚어내는 의지"
+    },
+    "reversed": {
+      "keywords": [
+        "속임수",
+        "재능 낭비",
+        "조작"
+      ],
+      "theme": "재능이 흩어지는 시간"
+    }
+  },
+  {
+    "id": 2,
+    "name": "여사제",
+    "image": "/apps/assets/android/android-tarot-campaign-face-02.webp",
+    "upright": {
+      "keywords": [
+        "직관",
+        "내면의 지혜",
+        "잠재의식"
+      ],
+      "theme": "말없이 흐르는 직관의 지혜"
+    },
+    "reversed": {
+      "keywords": [
+        "비밀",
+        "혼란",
+        "직관 무시"
+      ],
+      "theme": "직관을 외면한 작은 혼란"
+    }
+  },
+  {
+    "id": 3,
+    "name": "여황제",
+    "image": "/apps/assets/android/android-tarot-campaign-face-03.webp",
+    "upright": {
+      "keywords": [
+        "풍요",
+        "모성",
+        "자연"
+      ],
+      "theme": "풍요와 따뜻한 보살핌"
+    },
+    "reversed": {
+      "keywords": [
+        "의존",
+        "과잉보호",
+        "창조력 고갈"
+      ],
+      "theme": "의존이 만들어낸 조용한 고갈"
+    }
+  },
+  {
+    "id": 4,
+    "name": "황제",
+    "image": "/apps/assets/android/android-tarot-campaign-face-04.webp",
+    "upright": {
+      "keywords": [
+        "권위",
+        "안정",
+        "리더십"
+      ],
+      "theme": "확고한 구조와 안정적 리더십"
+    },
+    "reversed": {
+      "keywords": [
+        "독재",
+        "경직",
+        "과도한 통제"
+      ],
+      "theme": "경직된 통제와 권위의 남용"
+    }
+  },
+  {
+    "id": 5,
+    "name": "교황",
+    "image": "/apps/assets/android/android-tarot-campaign-face-05.webp",
+    "upright": {
+      "keywords": [
+        "전통",
+        "가르침",
+        "신뢰"
+      ],
+      "theme": "신뢰할 수 있는 가르침과 전통의 지혜"
+    },
+    "reversed": {
+      "keywords": [
+        "독단",
+        "형식주의",
+        "반항"
+      ],
+      "theme": "틀에서 벗어나 자기만의 길 찾기"
+    }
+  },
+  {
+    "id": 6,
+    "name": "연인",
+    "image": "/apps/assets/android/android-tarot-campaign-face-06.webp",
+    "upright": {
+      "keywords": [
+        "사랑",
+        "조화",
+        "선택"
+      ],
+      "theme": "마음이 통하는 조화와 선택"
+    },
+    "reversed": {
+      "keywords": [
+        "불균형",
+        "갈등",
+        "잘못된 선택"
+      ],
+      "theme": "감정의 불균형과 어긋나는 선택"
+    }
+  },
+  {
+    "id": 7,
+    "name": "전차",
+    "image": "/apps/assets/android/android-tarot-campaign-face-07.webp",
+    "upright": {
+      "keywords": [
+        "승리",
+        "의지",
+        "전진"
+      ],
+      "theme": "목표를 향한 당찬 전진"
+    },
+    "reversed": {
+      "keywords": [
+        "방향 상실",
+        "공격성",
+        "좌절"
+      ],
+      "theme": "방향을 잃고 헛도는 에너지"
+    }
+  },
+  {
+    "id": 8,
+    "name": "힘",
+    "image": "/apps/assets/android/android-tarot-campaign-face-08.webp",
+    "upright": {
+      "keywords": [
+        "용기",
+        "인내",
+        "내면의 힘"
+      ],
+      "theme": "부드럽게 쓰는 내면의 용기"
+    },
+    "reversed": {
+      "keywords": [
+        "자기 의심",
+        "나약함",
+        "불안"
+      ],
+      "theme": "흔들리는 자기 믿음"
+    }
+  },
+  {
+    "id": 9,
+    "name": "은둔자",
+    "image": "/apps/assets/android/android-tarot-campaign-face-09.webp",
+    "upright": {
+      "keywords": [
+        "성찰",
+        "지혜",
+        "고독"
+      ],
+      "theme": "등불을 들고 내면을 비추는 시간"
+    },
+    "reversed": {
+      "keywords": [
+        "고립",
+        "외로움",
+        "과도한 은둔"
+      ],
+      "theme": "고립이 만들어내는 외로움"
+    }
+  },
+  {
+    "id": 10,
+    "name": "운명의 수레바퀴",
+    "image": "/apps/assets/android/android-tarot-campaign-face-10.webp",
+    "upright": {
+      "keywords": [
+        "행운",
+        "변화",
+        "전환점"
+      ],
+      "theme": "흐름의 방향이 바뀌는 전환점"
+    },
+    "reversed": {
+      "keywords": [
+        "불운",
+        "저항",
+        "예측 불가"
+      ],
+      "theme": "예측 불가한 변화에 대한 저항"
+    }
+  },
+  {
+    "id": 11,
+    "name": "정의",
+    "image": "/apps/assets/android/android-tarot-campaign-face-11.webp",
+    "upright": {
+      "keywords": [
+        "공정",
+        "진실",
+        "균형"
+      ],
+      "theme": "공정한 판단과 진실의 무게"
+    },
+    "reversed": {
+      "keywords": [
+        "불공정",
+        "편견",
+        "책임 회피"
+      ],
+      "theme": "불공정함과 책임 회피"
+    }
+  },
+  {
+    "id": 12,
+    "name": "매달린 사람",
+    "image": "/apps/assets/android/android-tarot-campaign-face-12.webp",
+    "upright": {
+      "keywords": [
+        "희생",
+        "새로운 관점",
+        "기다림"
+      ],
+      "theme": "거꾸로 보아야 드러나는 진실"
+    },
+    "reversed": {
+      "keywords": [
+        "지연",
+        "저항",
+        "무의미한 희생"
+      ],
+      "theme": "무의미하게 길어진 기다림"
+    }
+  },
+  {
+    "id": 13,
+    "name": "죽음",
+    "image": "/apps/assets/android/android-tarot-campaign-face-13.webp",
+    "upright": {
+      "keywords": [
+        "변환",
+        "끝과 시작",
+        "전환"
+      ],
+      "theme": "낡은 것의 끝과 새로운 장의 시작"
+    },
+    "reversed": {
+      "keywords": [
+        "변화 거부",
+        "정체",
+        "집착"
+      ],
+      "theme": "변화를 거부하며 머무르는 자리"
+    }
+  },
+  {
+    "id": 14,
+    "name": "절제",
+    "image": "/apps/assets/android/android-tarot-campaign-face-14.webp",
+    "upright": {
+      "keywords": [
+        "균형",
+        "조화",
+        "절제"
+      ],
+      "theme": "서로 다른 것을 한 몸으로 섞는 균형"
+    },
+    "reversed": {
+      "keywords": [
+        "극단",
+        "불균형",
+        "과잉"
+      ],
+      "theme": "극단으로 쏠려버린 에너지"
+    }
+  },
+  {
+    "id": 15,
+    "name": "악마",
+    "image": "/apps/assets/android/android-tarot-campaign-face-15.webp",
+    "upright": {
+      "keywords": [
+        "유혹",
+        "물질",
+        "속박"
+      ],
+      "theme": "눈에 보이지 않는 속박과 유혹"
+    },
+    "reversed": {
+      "keywords": [
+        "해방",
+        "각성",
+        "집착에서 벗어남"
+      ],
+      "theme": "속박에서 풀려나는 각성"
+    }
+  },
+  {
+    "id": 16,
+    "name": "탑",
+    "image": "/apps/assets/android/android-tarot-campaign-face-16.webp",
+    "upright": {
+      "keywords": [
+        "급격한 변화",
+        "해체",
+        "각성"
+      ],
+      "theme": "기존 구조의 갑작스러운 붕괴"
+    },
+    "reversed": {
+      "keywords": [
+        "변화 회피",
+        "재앙 지연",
+        "두려움"
+      ],
+      "theme": "변화에 대한 두려움과 회피"
+    }
+  },
+  {
+    "id": 17,
+    "name": "별",
+    "image": "/apps/assets/android/android-tarot-campaign-face-17.webp",
+    "upright": {
+      "keywords": [
+        "희망",
+        "영감",
+        "치유"
+      ],
+      "theme": "어둠 뒤에 찾아오는 희망과 치유"
+    },
+    "reversed": {
+      "keywords": [
+        "절망",
+        "불신",
+        "희망 상실"
+      ],
+      "theme": "희망을 잃은 무기력"
+    }
+  },
+  {
+    "id": 18,
+    "name": "달",
+    "image": "/apps/assets/android/android-tarot-campaign-face-18.webp",
+    "upright": {
+      "keywords": [
+        "불안",
+        "환상",
+        "잠재의식"
+      ],
+      "theme": "무의식이 보내는 비언어적 메시지"
+    },
+    "reversed": {
+      "keywords": [
+        "두려움 극복",
+        "명확성 회복"
+      ],
+      "theme": "안개가 걷히며 드러나는 시야"
+    }
+  },
+  {
+    "id": 19,
+    "name": "태양",
+    "image": "/apps/assets/android/android-tarot-campaign-face-19.webp",
+    "upright": {
+      "keywords": [
+        "성공",
+        "기쁨",
+        "활력"
+      ],
+      "theme": "환하게 드러나는 기쁨과 성취"
+    },
+    "reversed": {
+      "keywords": [
+        "지연된 성공",
+        "과도한 낙관"
+      ],
+      "theme": "성공이 살짝 늦어지는 시간"
+    }
+  },
+  {
+    "id": 20,
+    "name": "심판",
+    "image": "/apps/assets/android/android-tarot-campaign-face-20.webp",
+    "upright": {
+      "keywords": [
+        "재탄생",
+        "깨달음",
+        "결단"
+      ],
+      "theme": "깨달음과 재탄생의 순간"
+    },
+    "reversed": {
+      "keywords": [
+        "자기 부정",
+        "후회",
+        "판단 거부"
+      ],
+      "theme": "후회와 자기 부정"
+    }
+  },
+  {
+    "id": 21,
+    "name": "세계",
+    "image": "/apps/assets/android/android-tarot-campaign-face-21.webp",
+    "upright": {
+      "keywords": [
+        "완성",
+        "성취",
+        "통합"
+      ],
+      "theme": "하나의 여정이 닫히는 완성"
+    },
+    "reversed": {
+      "keywords": [
+        "미완성",
+        "지연",
+        "성취감 부족"
+      ],
+      "theme": "완성 직전의 마지막 한 조각"
+    }
+  }
+]

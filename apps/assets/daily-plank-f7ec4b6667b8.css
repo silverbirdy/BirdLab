@@ -1,0 +1,269 @@
+main.shell:has(> .daily-plank-campaign) { width: 100%; max-width: none; }
+.daily-plank-campaign {
+  --plank-bg: #fff4e8;
+  --plank-cream: #fffaf2;
+  --plank-ink: #271f1c;
+  --plank-muted: #665249;
+  --plank-orange: #ff7346;
+  --plank-deep: #9c351a;
+  --plank-rule: #dcb9a8;
+  color: var(--plank-ink);
+  background: var(--plank-bg);
+  font: 1rem/1.5 system-ui, "Apple SD Gothic Neo", sans-serif;
+}
+.daily-plank-campaign [hidden] { display: none !important; }
+.daily-plank-campaign :where(h1, h2, h3, p, ul, figure) { margin: 0; }
+.daily-plank-campaign button { font: inherit; cursor: pointer; }
+.daily-plank-campaign :where(a, button):focus-visible { outline: 3px solid #a84324; outline-offset: 3px; }
+.daily-plank-mast, .daily-plank-hero, .daily-plank-proof, .daily-plank-footer-inner {
+  width: min(calc(100% - 80px), 1260px);
+  margin-inline: auto;
+}
+.daily-plank-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 73px;
+  border-bottom: 1px solid #d4ab99;
+  gap: 9px;
+}
+.daily-plank-mast div, .daily-plank-mast nav { display: flex; align-items: center; gap: clamp(7px, 2vw, 24px); }
+.daily-plank-mast div { gap: 8px; }
+.daily-plank-mast img { border-radius: 8px; }
+.daily-plank-mast strong { font-weight: 820; font-size: 1.24rem; letter-spacing: -.05em; line-height: 1.1; }
+.daily-plank-mast nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 3px;
+  color: #58372b;
+  text-decoration: none;
+  font-size: .86rem;
+}
+.daily-plank-mast nav a:hover { text-decoration: underline; }
+.daily-plank-hero {
+  display: grid;
+  grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
+  gap: clamp(25px, 5.1vw, 71px);
+  align-items: start;
+  padding: clamp(25px, 4.8vw, 63px) 0 clamp(35px, 5.9vw, 77px);
+}
+.daily-plank-intro { padding-top: clamp(4px, 4.55vw, 61px); }
+.daily-plank-intro .daily-plank-kicker { color: var(--plank-deep); font-weight: 730; font-size: .87rem; }
+.daily-plank-intro h1 {
+  font-size: clamp(2.75rem, 5.1vw, 5.08rem);
+  font-weight: 870;
+  line-height: .96;
+  letter-spacing: -.077em;
+  margin-top: 14px;
+  word-break: keep-all;
+  text-wrap: initial;
+}
+:lang(ko) .daily-plank-intro h1 { line-height: 1.08; }
+.daily-plank-intro h1 em { font-style: normal; color: #a83a1f; }
+.daily-plank-intro h1 + p { color: var(--plank-muted); font-size: clamp(1rem, 1.44vw, 1.15rem); max-width: 36ch; margin-top: 20px; }
+.daily-plank-install {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 7px 14px;
+  border: 1px solid #a35540;
+  border-radius: 5px;
+  color: #672b1c;
+  background: #fff9ed;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 750;
+  font-size: .92rem;
+}
+.daily-plank-install:hover { background: #ffe3d2; }
+.daily-plank-intro .daily-plank-install { margin-top: 19px; }
+.daily-plank-timer {
+  min-width: 0;
+  padding: clamp(12px, 2.3vw, 27px);
+  border: 1px solid #a36f5b;
+  border-top: 4px solid #cf5332;
+  background: var(--plank-cream);
+  scroll-margin-top: 11px;
+}
+.daily-plank-timer-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  margin-bottom: 13px;
+  border-bottom: 1px solid var(--plank-rule);
+}
+.daily-plank-timer-heading h2 { font-size: clamp(1.25rem, 2.4vw, 1.92rem); font-weight: 790; letter-spacing: -.046em; line-height: 1.13; }
+.daily-plank-timer-heading > span { color: var(--plank-muted); font-size: .78rem; }
+.daily-plank-display {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2px 8px;
+  border: 1px solid #e9bcaa;
+  background: #ffe5d3;
+  padding: clamp(8px, 2.1vw, 19px) clamp(10px, 3vw, 23px);
+  overflow: hidden;
+}
+.daily-plank-digits { min-width: 0; position: relative; z-index: 1; }
+.daily-plank-digits span { font-size: .87rem; font-weight: 700; color: #744333; }
+.daily-plank-digits output {
+  display: block;
+  font-size: clamp(3.15rem, 8vw, 7.5rem);
+  line-height: .94;
+  font-weight: 860;
+  letter-spacing: -.076em;
+  font-variant-numeric: tabular-nums;
+}
+[data-daily-plank-final="true"] .daily-plank-digits output { color: var(--plank-deep); }
+.daily-plank-display img { height: auto; width: clamp(93px, 17.2vw, 215px); }
+.daily-plank-display progress {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 8px;
+  margin: 7px 0 3px;
+  appearance: none;
+  background: #d7aea0;
+  border: 0;
+  border-radius: 100px;
+  overflow: hidden;
+}
+.daily-plank-display progress::-webkit-progress-bar { background: #d7aea0; }
+.daily-plank-display progress::-webkit-progress-value { background: #ac3f24; }
+.daily-plank-display progress::-moz-progress-bar { background: #ac3f24; }
+.daily-plank-controls { display: grid; gap: 8px; margin-top: 10px; }
+.daily-plank-controls button {
+  display: inline-grid;
+  place-items: center;
+  min-height: 45px;
+  padding: 4px 7px;
+  border: 1px solid #b18471;
+  border-radius: 4px;
+  color: var(--plank-ink);
+  font-size: .86rem;
+  background: var(--plank-cream);
+  text-align: center;
+  font-weight: 690;
+}
+.daily-plank-controls button:hover:not(:disabled) { border-color: #9c351a; background: #ffe5d0; }
+.daily-plank-controls button:disabled { opacity: .49; cursor: default; }
+.daily-plank-actions { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .72fr) minmax(0, .72fr); gap: 5px; }
+.daily-plank-actions .daily-plank-primary {
+  min-height: 48px;
+  border-color: #9c351a;
+  background: var(--plank-orange);
+  color: #29150f;
+  font-size: .97rem;
+  font-weight: 770;
+}
+.daily-plank-actions .daily-plank-primary:hover:not(:disabled) { background: #ff986f; }
+.daily-plank-choices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+.daily-plank-choices button[aria-pressed="true"] { border-color: #a4472b; background: #fce0d0; color: #792e19; }
+.daily-plank-custom { display: flex; flex-wrap: wrap; gap: 4px 9px; align-items: center; justify-content: space-between; }
+.daily-plank-stepper { display: flex; align-items: center; }
+.daily-plank-stepper button { width: 44px; font-size: 1.25rem; line-height: 1; font-weight: 700; }
+.daily-plank-stepper output {
+  display: grid;
+  min-height: 44px;
+  min-width: 58px;
+  place-items: center;
+  color: #623c30;
+  font-size: .88rem;
+  font-weight: 720;
+  font-variant-numeric: tabular-nums;
+}
+.daily-plank-custom .daily-plank-quick {
+  color: #792e19;
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: transparent;
+}
+.daily-plank-status { color: var(--plank-muted); min-height: 1.4em; font-size: .83rem; line-height: 1.4; margin-top: 7px; }
+.daily-plank-completion {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 7px;
+  padding: 4px 8px;
+  color: #733624;
+  background: #fff0dd;
+  border-left: 3px solid #bf5a35;
+  font-size: .83rem;
+}
+.daily-plank-completion img { width: 46px; height: 46px; }
+.daily-plank-completion ul { padding: 0; list-style: none; }
+.daily-plank-timer-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 7px 11px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--plank-rule);
+}
+.daily-plank-timer-footer p { max-width: 36ch; font-size: .77rem; line-height: 1.37; color: var(--plank-muted); }
+.daily-plank-timer-footer .daily-plank-install { font-size: .85rem; }
+.daily-plank-proof {
+  display: grid;
+  grid-template-columns: minmax(0, .70fr) minmax(0, 1.30fr);
+  align-items: center;
+  gap: clamp(23px, 5vw, 64px);
+  border-top: 1px solid #caa28f;
+  padding-block: clamp(31px, 6vw, 73px);
+}
+.daily-plank-proof h2, .daily-plank-footer h2 {
+  font-size: clamp(1.92rem, 4vw, 3.45rem);
+  font-weight: 830;
+  letter-spacing: -.066em;
+  line-height: 1.04;
+  word-break: keep-all;
+}
+.daily-plank-proof-copy p { max-width: 46ch; margin-top: 12px; color: var(--plank-muted); }
+.daily-plank-proof-frames { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, 1.9vw, 17px); }
+.daily-plank-proof-frames figure {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  background: #fbdfce;
+  padding: clamp(5px, 1.5vw, 14px);
+  border: 1px solid var(--plank-rule);
+  text-align: center;
+}
+.daily-plank-proof-frames a { width: min(100%, 193px); }
+.daily-plank-proof-frames img { width: 100%; height: auto; border-radius: 5px; }
+.daily-plank-proof-frames figcaption { margin-top: 7px; font-size: .81rem; font-weight: 700; line-height: 1.38; }
+.daily-plank-footer { background: #f7dac8; }
+.daily-plank-footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 9px; padding-block: 27px; }
+.daily-plank-footer h2 { font-size: clamp(1.57rem, 3.5vw, 2.6rem); }
+.daily-plank-footer .daily-plank-install { margin-top: 14px; }
+.daily-plank-footer figure { flex: 0 0 auto; text-align: center; color: #684332; font-size: .73rem; }
+.daily-plank-footer img { width: 101px; height: auto; margin-bottom: 4px; }
+@media (max-width: 1060px) {
+  .daily-plank-mast, .daily-plank-hero, .daily-plank-proof, .daily-plank-footer-inner { width: calc(100% - 46px); }
+  .daily-plank-hero { gap: 24px; }
+}
+@media (max-width: 705px) {
+  .daily-plank-mast, .daily-plank-hero, .daily-plank-proof, .daily-plank-footer-inner { width: calc(100% - 28px); }
+  .daily-plank-mast { min-height: 60px; }
+  .daily-plank-mast img { width: 29px; height: 29px; }
+  .daily-plank-mast strong { font-size: 1.16rem; }
+  .daily-plank-hero { display: block; padding-block: 18px 34px; }
+  .daily-plank-intro { padding-top: 0; margin-bottom: 21px; }
+  .daily-plank-intro h1 { margin-top: 6px; font-size: clamp(2.31rem, 8vw, 4.08rem); }
+  .daily-plank-intro h1 + p { margin-top: 10px; font-size: .96rem; }
+  .daily-plank-intro .daily-plank-install { margin-top: 12px; }
+  .daily-plank-digits output { font-size: clamp(3.15rem, 13vw, 5.1rem); }
+  .daily-plank-proof { grid-template-columns: minmax(0, 1fr); }
+  .daily-plank-footer img { width: 78px; }
+}
+@media (max-width: 410px) {
+  .daily-plank-proof-frames { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .daily-plank-proof-frames figure:first-child { grid-column: 1 / -1; grid-template-columns: 107px 1fr; gap: 9px; align-items: center; text-align: left; }
+  .daily-plank-proof-frames figure:first-child figcaption { justify-self: start; }
+}
